@@ -1,0 +1,11 @@
+{
+  "utc": "2026-11-30T12:44:25.803380+00:00",
+  "regenerated_all_new_documents": {
+    "train": 480,
+    "dev": 160
+  },
+  "tallied_arms": 8,
+  "rank_rows": 6400,
+  "all_four_measures_each_arm_verified": true,
+  "source_manifest_entries": 63
+}

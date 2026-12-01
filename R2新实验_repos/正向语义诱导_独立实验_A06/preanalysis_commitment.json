@@ -1,0 +1,14 @@
+{
+  "utc": "2026-11-30T14:57:03.243491+00:00",
+  "study": "A06",
+  "official_raw_sha256": "35fc7ba1a703a0dc499c8de174b051721ce560e93775a4954493344bbf3b570e",
+  "pre_registration_access": "author schema, source ID formats and aggregate two-evidence label counts in official training member; no model evaluation",
+  "files": {
+    "source/corpus.py": "2e88a1daf18416bbf99a93f34bb58010b75880449bc85ab28d71ce01981b1669",
+    "source/model.py": "e28f63636c23ec5c78817ee2f25251adc69e628e684c14a9412f3bd7dbbc9cce",
+    "source/pipeline.py": "28a8de226b2d2d79a8d28e4c2b55cce3e911d086eee057e6e44a1d70051acb9c",
+    "source/score.py": "77b58047cd99252e99035fae7393322fcd8947915962a58fb8d342c28c0b59d2",
+    "source/worker.py": "fb58fe1ba62e6a265633dd61c8f07ebfaefc302377c3a4cbfdaabcbb841063da",
+    "protocol.md": "cca4b8cba42bd44c656ceedfc928a575a34d3a5f4e066671ce5ac681ec3220ee"
+  }
+}

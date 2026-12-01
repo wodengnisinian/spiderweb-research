@@ -1,0 +1,12 @@
+{
+  "old_marginal": [
+    1.3462395777230152,
+    1.4337808304830273
+  ],
+  "new_joint_plus_marginal": [
+    1.3462395777230152,
+    1.0
+  ],
+  "pool_factorization": true,
+  "positive_response_tests": 8
+}

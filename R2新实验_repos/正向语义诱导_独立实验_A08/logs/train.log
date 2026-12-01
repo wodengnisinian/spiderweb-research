@@ -1,0 +1,7 @@
+/tmp/spiderweb_prospective_20261201_A08_b16f08e3/source/matching.py:128: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  a=torch.eye(2,device="cuda").to_sparse_csr()
+2311 seconds 3.0 lambda 0.6259
+2539 seconds 2.9 lambda 0.5791
+2767 seconds 2.9 lambda 0.6202
+2999 seconds 2.9 lambda 0.6117
+3203 seconds 2.9 lambda 0.5936

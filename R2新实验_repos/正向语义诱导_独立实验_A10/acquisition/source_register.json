@@ -1,0 +1,45 @@
+{
+  "utc": "2026-12-01T02:40:07.041906+00:00",
+  "url": "https://evidence-inference.ebm-nlp.com/v2.0.tar.gz",
+  "raw_sha256": "6abe0d4ec0d331834981c0171c3c79d47515761867f82f1dc6066e43863a1586",
+  "bytes": 36528800,
+  "top_directories": {
+    "annotations_merged.csv": 1,
+    "prompts_merged.csv": 1,
+    "README.md": 1,
+    "splits": 10,
+    "txt_files": 4454
+  },
+  "important_files": [
+    [
+      "annotations_merged.csv",
+      6457296
+    ],
+    [
+      "prompts_merged.csv",
+      1498509
+    ]
+  ],
+  "headers": {
+    "annotations_merged.csv": [
+      "UserID",
+      "PromptID",
+      "PMCID",
+      "Valid Label",
+      "Valid Reasoning",
+      "Label",
+      "Annotations",
+      "Label Code",
+      "In Abstract",
+      "Evidence Start",
+      "Evidence End"
+    ],
+    "prompts_merged.csv": [
+      "PromptID",
+      "PMCID",
+      "Outcome",
+      "Intervention",
+      "Comparator"
+    ]
+  }
+}

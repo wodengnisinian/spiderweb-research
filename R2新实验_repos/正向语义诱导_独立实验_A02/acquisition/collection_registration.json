@@ -1,0 +1,13 @@
+{
+  "utc": "2026-11-30T12:27:40.731638+00:00",
+  "collection_sha256": "092887562ec2c62055f5d313ab4e1ada96000daba2ba2dd50d5decbc8c9522bf",
+  "protocol_sha256": "ddfd4b9232c555beaf33c425ab2e6274b3ecc699cd24732ed0b8079cfb041860",
+  "source": "https://www.rfc-editor.org/api/v1/errata.json",
+  "hash_salt": "SpiderWeb/A02/2026-11-30/fresh-rfc-only",
+  "selection_limit": 210,
+  "cohort_targets": {
+    "fit": 80,
+    "confirm_1": 40,
+    "confirm_2": 40
+  }
+}

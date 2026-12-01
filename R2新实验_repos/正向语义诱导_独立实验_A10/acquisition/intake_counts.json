@@ -1,0 +1,31 @@
+{
+  "source_field_counts": {
+    "train": {
+      "author_ids": 743,
+      "articles_with_fields": 743,
+      "pairs_fields_only": 2260,
+      "articles_with_pairs": 546
+    },
+    "validation": {
+      "author_ids": 92,
+      "articles_with_fields": 92,
+      "pairs_fields_only": 259,
+      "articles_with_pairs": 62
+    },
+    "test": {
+      "author_ids": 94,
+      "articles_with_fields": 94,
+      "pairs_fields_only": 314,
+      "articles_with_pairs": 71
+    }
+  },
+  "training_offset_sample": {
+    "annot": 400,
+    "nonnegative": 395,
+    "quote_found": 312,
+    "exact": 10,
+    "normalized": 11,
+    "end_inclusive": 11
+  },
+  "scope": "No held-out annotation values evaluated. Pair counts depend only on the author question fields."
+}

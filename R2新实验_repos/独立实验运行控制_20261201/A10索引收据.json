@@ -1,0 +1,56 @@
+{
+  "timestamp_beijing": "2026-12-01T11:40:02.360911+08:00",
+  "previous": {
+    "research_log.md": "502e3407c926e835b56d7dadf3ba25aeaf8579e9238e14225e9370d5c26fdd64",
+    "research_state.json": "a2964fa9a6d675eb11eafe00e7df456ce06abc6b941a4c537beccbc3049dc203",
+    "实验与原文档的对照.md": "e1d0e3082cad83241e587bef48828e6b0534836f771c191dd23f9ab2e8af25c5",
+    "实验总结果.csv": "b61eca792793be9aadc19580f2592dae628b8cd719f5ff757eb7150451d01c36",
+    "算法公式演变记录.md": "694869571fcbe117923d8f287905415818680b5189f4f65e86f22053cd9dcf28"
+  },
+  "A10_updated_index": {
+    "research_log.md": "f81d894b81a63194ee1c791ef2072b30f48f44bfe3721589efe649a351643c5e",
+    "research_state.json": "4ab114b44303feea747d66e9f0ca3cd4747db5eec4881664bc84aebc038c26dd",
+    "实验与原文档的对照.md": "b74e5832de59b5a99ed300b77428737758c963ba3f5aa4228331829bd0744172",
+    "实验总结果.csv": "d51de217a06f40cd99638d968bbefbd08ad155350c12874ca37d8ce032a20884",
+    "算法公式演变记录.md": "13dffc9be6fb661057550cbe5b4dc0c122883109a7fdfebec1dd4dfd129999f2"
+  },
+  "closeout_artifacts": {
+    "实验收尾报告_20261201.md": "91e40f10d28674515fe206eef09db01d347f648f485731864611a64ca0ac3ce1",
+    "正向语义诱导_独立实验_A10/实验报告.md": "34f344bae46ae9f5dd456d814bb996fa84bacdd8e11993e2429886866c7b3b92",
+    "正向语义诱导_独立实验_A10/manifest.json": "e4329fcc9c85f56b69991dedd7f77c12fb08ed408ce7e5f9ee7a1cac23802c85",
+    "正向语义诱导_独立实验_A10/registration.json": "ab4c710f3c03d8258a319b1f52ea35bd8379844675b3c38b84053c41a8e74102",
+    "正向语义诱导_独立实验_A10/decision.json": "f65eb567ebe119035402a102644d1099460cbb8c7da005609ba670a66483f587",
+    "正向语义诱导_独立实验_A10/desktop_verification.json": "d4e31d7db965aba3a02b227fb4dd018a4e85c3e7378bddc60a5ebe959b098155",
+    "正向语义诱导_独立实验_A10/desktop/window_diagnosis.json": "c3d330590a623ed8cc8d5c3c0b6f2fad7c302e99944fc65ffc9b399f18294e35",
+    "正向语义诱导_独立实验_A10/desktop/trace_comparison.json": "bd5ba38d87236d54d852444f5a326295b00cb081665731e43781f1ccd0394ef5",
+    "正向语义诱导_独立实验_A10/desktop/replay_differences.json": "536813f25b08b074a082ed4aec203f2984e577c19561030fdaca651482965ed3",
+    "正向语义诱导_独立实验_A10/desktop/closeout_server.json": "dccfe7619dd056b6243c44ee26c0e8bc6df7425792e4718bee5a43f394ee81fb",
+    "正向语义诱导_独立实验_A10/closeout_integrity.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "独立实验运行控制_20261201/十轮输入与权重清单对照.json": "47fc50bc4159c3977bb198211cdbf5e7f4fd75295130880ca2a9be994d956b9c",
+    "独立实验运行控制_20261201/核查十轮清单.py": "e8302b63ab8a192d5d90af7f2a520a4a32ad1bc1925663541694e740c05916a3",
+    "独立实验运行控制_20261201/登记A10及收尾.py": "f3a15b95ebe3500ceb6860e2cf517c7d5f76ceaadaa120523cf5848aff2d5067",
+    "正向语义诱导_独立实验_A10/desktop/closeout_server.py": "3b4909fee9d874090ebe77a0ac35fe698dee9f57ff0ff7b25e345eab74e3efac",
+    "正向语义诱导_独立实验_A10/desktop/compare_trace.py": "2ab6294f3a22dd5b994dcf2697ae882cc52978237f75fa7094eb84ef071fea80",
+    "正向语义诱导_独立实验_A10/desktop/numerical_trace.py": "fb960ab68a7e78e75738c7b48166c6687f0d9df3c5b791b78d5193327f016588",
+    "正向语义诱导_独立实验_A10/desktop/replay_differences.py": "0575cb375b613b5694320a8a7265cddc2457fa8019b67834512295127c7f4693",
+    "正向语义诱导_独立实验_A10/desktop/source_replay.py": "29388bca8a00762dd0a2eb4b3b4176a6f144bd0295e86f4c4fd9eaa7aa82cbd2",
+    "正向语义诱导_独立实验_A10/desktop/trace_linux_cpu.npz": "5d38e6d0845a5e48d8396663419a32ce23f35f0cfe89612c96cc6512eddb92ec",
+    "正向语义诱导_独立实验_A10/desktop/trace_linux_gpu.npz": "0f6ddeb950c5cdad4f197ad097f3881718b5e6d46225e184ab6f1dfbb0233120",
+    "正向语义诱导_独立实验_A10/desktop/trace_windows_cpu.npz": "53f4968f61132c43aae2afea34966838bb8db3414ad05c825fbb70c6ea2ee8c1",
+    "正向语义诱导_独立实验_A10/desktop/verify.py": "2a577fc715e4d1d71270d2672478a2ef96d9eb70befc94210e2b449b53c60c45",
+    "正向语义诱导_独立实验_A10/desktop/window_diagnosis.py": "d85a0bfec899d9c24e437c7131b77b9b09b9ed257089bb2c60697c81ddafe4bf",
+    "正向语义诱导_独立实验_A10/desktop/拟合中日志快照_1113.log": "d4df679d37691f05688139add52266e921c9b18d95e3211726b736f4be67d541",
+    "正向语义诱导_独立实验_A11/acquisition/essay_source.json": "e99399e3a9fbb412f89078843761667425024b176d545645d990fef420bd5d6c",
+    "正向语义诱导_独立实验_A11/acquisition/raw/ArgumentAnnotatedEssays-2.0.zip": "7d592ccdebfcce580b2d3d9bb53c93da691cbb3ac2741e8d403a7d1599e60de7",
+    "正向语义诱导_独立实验_A11/acquisition/材料可行性登记.md": "3286bfce0f3ae8ce50baea5af41808e9745bf4f7832886b56aaef12a6a6d01e0"
+  },
+  "unopened_confirmation_package_digests": {
+    "confirm_early": "d4859c59bd924bd95a5850dbe02b2d95326726966fdf474cc769dd35a3221078",
+    "confirm_late": "97a0274d0ea4a428d3a789720f0693b72e0e47c1a12c380a5820dca380db2fdb"
+  },
+  "registered_rounds": 10,
+  "A10_csv_rows_added": 20,
+  "active_research_jobs": 0,
+  "A11_formal_run": false,
+  "ssh_at_closeout": "retained_on_user_request"
+}

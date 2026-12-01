@@ -1,0 +1,29 @@
+{
+  "utc": "2026-12-01T01:21:40.168700+00:00",
+  "url": "https://stanfordnlp.github.io/contract-nli/resources/contract-nli.zip",
+  "zip_bytes": 65362913,
+  "zip_sha256": "e03fc77bbf8b53e2976a250e81d8a294bc3d5e5fb014521e477dee9340d6287b",
+  "members": {
+    "train": {
+      "archive_path": "contract-nli/train.json",
+      "raw_bytes": 7608211,
+      "raw_sha256": "dbceb356cd6203b35b27be94a5fa85e499a81c34c42c89ad53060b39f0257ba5",
+      "gzip_bytes": 1678380,
+      "gzip_sha256": "5dba6b9ba1a1f59b13228a13413c7769b2385ff8ad1a9f282d4fdc9de4b88dae"
+    },
+    "dev": {
+      "archive_path": "contract-nli/dev.json",
+      "raw_bytes": 1183107,
+      "raw_sha256": "310af7d661d2ab50ee3700169cef524c75f39fb296bbf5a515c229eb0f42e68e",
+      "gzip_bytes": 266455,
+      "gzip_sha256": "79009c32b3bbff4446762651a869cfaa98e088bf5bea7d18ab24289a42ba880a"
+    },
+    "test": {
+      "archive_path": "contract-nli/test.json",
+      "raw_bytes": 2260203,
+      "raw_sha256": "460267b56052a2dc5aead98eb35eadef9e6734d5723d37b4a9790e410f812387",
+      "gzip_bytes": 505229,
+      "gzip_sha256": "1bb8e4b8f9a5206efff38874866245eb0284d9962e7dacbe85a33bca0a412207"
+    }
+  }
+}

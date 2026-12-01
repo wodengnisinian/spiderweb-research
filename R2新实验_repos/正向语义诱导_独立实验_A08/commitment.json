@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-01T01:51:20.352562+00:00",
+  "round": "A08",
+  "files": {
+    "source/assess.py": "fa8f6b71809ff4f3423b90a8c5f1cae723c1eb51cf9952dc0de1451de64c6c72",
+    "source/fit_rank.py": "c617ddbe210cde5245bec776a79766e0d0c363bec8d29e4e5c11b307a9afb7c0",
+    "source/io_tools.py": "4b7b1153d1518bbccf4845d70fdbb54df8a2833998e251b3f7589d8acd90c52a",
+    "source/matching.py": "dc21adb9156acea4c179fde8daeaae9e2da3a15ed59535c78d964dda2ed557bd",
+    "source/run.py": "6c27142a7f194e9951a2dc2266691586ccd9018d0b05832de4f80f9081b151e9",
+    "source/select_papers.py": "086e2ba87af901be4ce90de58aace9cb0b9b5b73aec49e7d26347f3bfc78a705",
+    "acquisition/fetch.py": "fde9ff8a4fe2b0afcb0633f8603b796a536a17cbbd84868e671fcc7264c930bf",
+    "acquisition/register.py": "4e8c5d532209dbac7d7363ca43937c8bef3a683548abc253b2ee38c65379542d",
+    "protocol.md": "374b9083c69628643cb8d7ee8b568fa0e5e3946c157ddfa09ca6b7d539a6b50a",
+    "acquisition/train_dev_source.json": "a78231c9406bd336df554c28b9cf2d981fe703b59fab50ac0b56bb0640e9b70b"
+  }
+}

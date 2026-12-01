@@ -1,0 +1,42 @@
+{
+  "synthetic_plumbing_only": true,
+  "device": "cuda",
+  "models": {
+    "pool": {
+      "params": 169124,
+      "finite_gradients": true,
+      "reload_exact": true
+    },
+    "maxsim": {
+      "params": 169124,
+      "finite_gradients": true,
+      "reload_exact": true
+    },
+    "uniform": {
+      "params": 169124,
+      "finite_gradients": true,
+      "reload_exact": true
+    },
+    "additive": {
+      "params": 169124,
+      "finite_gradients": true,
+      "reload_exact": true
+    },
+    "r2": {
+      "params": 169124,
+      "finite_gradients": true,
+      "reload_exact": true
+    },
+    "lex_only": {
+      "params": 169124,
+      "finite_gradients": true,
+      "reload_exact": true
+    }
+  },
+  "math": {
+    "minimum_local_positive_gradient": 0.03223281573901312,
+    "finite_difference_error": 3.13443365679289e-06,
+    "pooled_factorization_error": 3.3306690738754696e-16,
+    "equal_unary_distinguished": true
+  }
+}

@@ -1,0 +1,1 @@
+{'stage': 'bank', 'probe': False, 'documents': 1999, 'queries': 7492, 'documents_with_pairs': 1579, 'documents_with_switches': 1416, 'pair_categories': {'disjoint': 7842, 'nested': 1048, 'identical': 1410, 'overlap': 449}, 'queries_with_multiwindow_gold': 7413}

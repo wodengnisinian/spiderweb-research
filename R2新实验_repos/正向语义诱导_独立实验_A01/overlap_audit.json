@@ -1,0 +1,18 @@
+{
+  "between_splits": {
+    "train": {
+      "id": 0,
+      "cards": 0,
+      "questions": 0,
+      "nonce": 0
+    },
+    "dev": {
+      "id": 0,
+      "cards": 0,
+      "questions": 0,
+      "nonce": 0
+    }
+  },
+  "grammar_verified_all": true,
+  "researcher_has_seen_prior_project_summaries": true
+}

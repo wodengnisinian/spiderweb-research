@@ -1,0 +1,79 @@
+{
+  "utc": "2026-11-30T15:13:25.897760+00:00",
+  "first_pass_audit_sha256": "7ef2b13f1b506aeade4977ae90fc4d5365704bdffd679c96d3367d1fea28a06d",
+  "original_A01_audit_sha256": "f53b61ce198a8ffe33a5b77dddf9420bc198794ed97109de15a59ee794cd3c29",
+  "A01_registration_sha256": "526e4b9c1b6269ed2eff29b264483c3eb2b2d5bd5bcbfc992dab337a439e3c1c",
+  "numpy": "2.2.6",
+  "verified_generic_runtime_entries": 17,
+  "unresolved_paths": 0,
+  "entries": [
+    {
+      "entry": "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy-2.2.6.dist-info/direct_url.json",
+      "classification": "registered NumPy package installation metadata"
+    },
+    {
+      "entry": "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/_core/tests/__pycache__/_natype.cpython-312.pyc",
+      "classification": "registered A01 NumPy source/bytecode"
+    },
+    {
+      "entry": "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/_core/tests/_natype.py",
+      "classification": "registered A01 NumPy source/bytecode"
+    },
+    {
+      "entry": "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/random/__init__.py",
+      "classification": "registered A01 NumPy source/bytecode"
+    },
+    {
+      "entry": "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/random/__pycache__/__init__.cpython-312.pyc",
+      "classification": "registered A01 NumPy source/bytecode"
+    },
+    {
+      "entry": "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/random/__pycache__/_pickle.cpython-312.pyc",
+      "classification": "registered A01 NumPy source/bytecode"
+    },
+    {
+      "entry": "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/random/_pickle.py",
+      "classification": "registered A01 NumPy source/bytecode"
+    },
+    {
+      "entry": "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/testing/__init__.py",
+      "classification": "registered A01 NumPy source/bytecode"
+    },
+    {
+      "entry": "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/testing/__pycache__/__init__.cpython-312.pyc",
+      "classification": "registered A01 NumPy source/bytecode"
+    },
+    {
+      "entry": "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/testing/__pycache__/overrides.cpython-312.pyc",
+      "classification": "registered A01 NumPy source/bytecode"
+    },
+    {
+      "entry": "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/testing/_private/__init__.py",
+      "classification": "registered A01 NumPy source/bytecode"
+    },
+    {
+      "entry": "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/testing/_private/__pycache__/__init__.cpython-312.pyc",
+      "classification": "registered A01 NumPy source/bytecode"
+    },
+    {
+      "entry": "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/testing/_private/__pycache__/extbuild.cpython-312.pyc",
+      "classification": "registered A01 NumPy source/bytecode"
+    },
+    {
+      "entry": "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/testing/_private/__pycache__/utils.cpython-312.pyc",
+      "classification": "registered A01 NumPy source/bytecode"
+    },
+    {
+      "entry": "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/testing/_private/extbuild.py",
+      "classification": "registered A01 NumPy source/bytecode"
+    },
+    {
+      "entry": "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/testing/_private/utils.py",
+      "classification": "registered A01 NumPy source/bytecode"
+    },
+    {
+      "entry": "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/testing/overrides.py",
+      "classification": "registered A01 NumPy source/bytecode"
+    }
+  ]
+}

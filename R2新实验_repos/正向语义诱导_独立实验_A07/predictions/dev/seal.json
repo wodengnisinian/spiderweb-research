@@ -1,0 +1,91 @@
+{
+  "utc": "2026-12-01T01:37:14.527172+00:00",
+  "files": {
+    "1091_canonical.jsonl.gz": "ceb6d5d3b6069798a05bf79e9e7ccad9e9c4862c214ef2b684cf1c8454bc4aca",
+    "1091_alias.jsonl.gz": "b3d7c22c524424390ad30f59be684ade3737b1c4f18fb267fb05b0d68166dacc",
+    "1289_canonical.jsonl.gz": "769ab84189960b89b95571eb2c2088fd256e356e64a4b2f616e1575ddcca0e9b",
+    "1289_alias.jsonl.gz": "47be9fbfa536704243667302a447116f5c7580b481b60076eef93c09460a5d97",
+    "1451_canonical.jsonl.gz": "20cd89bc98f852a7370e86a29c350be32ae0c6042e0febc33e237038505c336a",
+    "1451_alias.jsonl.gz": "8b99355700e9346339a475ecd91c6db9d39bc7111bd1b16cd339881f3d2a2cda",
+    "1697_canonical.jsonl.gz": "42543581c4f74056684a55670c33880668595278e3db849ff7838b9928ec6228",
+    "1697_alias.jsonl.gz": "b0f455ad776e21057e1935a0ed07f441e91d1fa854e86326ed6b933dbedf658d",
+    "1879_canonical.jsonl.gz": "d0974caf5b6db7b488c6857378cc51f0919c315c3df89823e32ee4f083abc87a",
+    "1879_alias.jsonl.gz": "e4c41cbb29622222598285c1d55f75ac66b8a53c61a46dc55eb04e34b76a1784"
+  },
+  "seeds": [
+    1091,
+    1289,
+    1451,
+    1697,
+    1879
+  ],
+  "wordings": [
+    "canonical",
+    "alias"
+  ],
+  "arms": [
+    "bm25",
+    "base",
+    "pool",
+    "maxsim",
+    "uniform",
+    "raw",
+    "no_style",
+    "r2",
+    "same_flat",
+    "same_donor"
+  ],
+  "fit_seal": "23553f8b2702892d68c4d3f845e73c0b2b316c226889cd5daf10620961778ae7",
+  "access": {
+    "role": "predict",
+    "stage": "dev",
+    "opened_round_paths": {
+      "checkpoints/1091.json": 2,
+      "checkpoints/1091.npz": 2,
+      "checkpoints/1289.json": 2,
+      "checkpoints/1289.npz": 2,
+      "checkpoints/1451.json": 2,
+      "checkpoints/1451.npz": 2,
+      "checkpoints/1697.json": 2,
+      "checkpoints/1697.npz": 2,
+      "checkpoints/1879.json": 2,
+      "checkpoints/1879.npz": 2,
+      "checkpoints/seal.json": 2,
+      "checkpoints/shared.npz": 2,
+      "checkpoints/vocabulary.jsonl.gz": 2,
+      "data/dev/inputs.jsonl.gz": 1,
+      "predictions/dev/1091_alias.jsonl.gz": 1,
+      "predictions/dev/1091_alias.jsonl.gz.writing": 1,
+      "predictions/dev/1091_canonical.jsonl.gz": 1,
+      "predictions/dev/1091_canonical.jsonl.gz.writing": 1,
+      "predictions/dev/1289_alias.jsonl.gz": 1,
+      "predictions/dev/1289_alias.jsonl.gz.writing": 1,
+      "predictions/dev/1289_canonical.jsonl.gz": 1,
+      "predictions/dev/1289_canonical.jsonl.gz.writing": 1,
+      "predictions/dev/1451_alias.jsonl.gz": 1,
+      "predictions/dev/1451_alias.jsonl.gz.writing": 1,
+      "predictions/dev/1451_canonical.jsonl.gz": 1,
+      "predictions/dev/1451_canonical.jsonl.gz.writing": 1,
+      "predictions/dev/1697_alias.jsonl.gz": 1,
+      "predictions/dev/1697_alias.jsonl.gz.writing": 1,
+      "predictions/dev/1697_canonical.jsonl.gz": 1,
+      "predictions/dev/1697_canonical.jsonl.gz.writing": 1,
+      "predictions/dev/1879_alias.jsonl.gz": 1,
+      "predictions/dev/1879_alias.jsonl.gz.writing": 1,
+      "predictions/dev/1879_canonical.jsonl.gz": 1,
+      "predictions/dev/1879_canonical.jsonl.gz.writing": 1
+    },
+    "denied": []
+  },
+  "compute": {
+    "device": "cuda",
+    "runtime": {
+      "torch": "2.10.0+cu128",
+      "cuda_build": "12.8",
+      "gpu": "Quadro RTX 8000"
+    },
+    "fallback": "",
+    "project_calls": 1200,
+    "peak_cuda_bytes": 15681536
+  }
+}

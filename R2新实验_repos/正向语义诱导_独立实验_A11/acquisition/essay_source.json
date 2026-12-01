@@ -1,0 +1,30 @@
+{
+  "utc": "2026-12-01T03:30:44.453318+00:00",
+  "source": "https://tudatalib.ulb.tu-darmstadt.de/server/api/core/bitstreams/1ae1718d-7e65-42ba-9e84-dbf52fe92f56/content",
+  "repository_metadata": "https://tudatalib.ulb.tu-darmstadt.de/server/api/core/bitstreams/1ae1718d-7e65-42ba-9e84-dbf52fe92f56",
+  "official_file": "ArgumentAnnotatedEssays-2.0.zip",
+  "bytes": 2064482,
+  "repository_checksum": {
+    "checkSumAlgorithm": "MD5",
+    "value": "15378d2a50d16d0f7963fb0bca2461be"
+  },
+  "sha256": "7d592ccdebfcce580b2d3d9bb53c93da691cbb3ac2741e8d403a7d1599e60de7",
+  "outer_members": [
+    "ArgumentAnnotatedEssays-2.0/",
+    "ArgumentAnnotatedEssays-2.0/.DS_Store",
+    "__MACOSX/",
+    "__MACOSX/ArgumentAnnotatedEssays-2.0/",
+    "__MACOSX/ArgumentAnnotatedEssays-2.0/._.DS_Store",
+    "ArgumentAnnotatedEssays-2.0/brat-project-final.zip",
+    "ArgumentAnnotatedEssays-2.0/guideline.pdf",
+    "__MACOSX/ArgumentAnnotatedEssays-2.0/._guideline.pdf",
+    "ArgumentAnnotatedEssays-2.0/license.pdf",
+    "__MACOSX/ArgumentAnnotatedEssays-2.0/._license.pdf",
+    "ArgumentAnnotatedEssays-2.0/prompts.csv",
+    "ArgumentAnnotatedEssays-2.0/README.txt",
+    "__MACOSX/ArgumentAnnotatedEssays-2.0/._README.txt",
+    "ArgumentAnnotatedEssays-2.0/train-test-split.csv",
+    "__MACOSX/ArgumentAnnotatedEssays-2.0/._train-test-split.csv"
+  ],
+  "scope": "Initial inventory reads directory metadata; official test annotations are unopened."
+}

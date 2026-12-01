@@ -1,0 +1,26 @@
+{
+  "utc": "2026-11-30T13:25:41.250153+00:00",
+  "scope": "post-hoc A03 fit only, out-of-fold association features",
+  "counts": {
+    "questions": 3966,
+    "dominated": 943,
+    "wrong_predictions": 6796,
+    "wrong_with_dominance": 4715
+  },
+  "fit_dates": 32,
+  "fit_documents": 341,
+  "day_weighted": {
+    "r2_hit": 0.6643027630995197,
+    "bm25_hit": 0.6575517153914407,
+    "maxsim_hit": 0.6727374387151848,
+    "winner_changed_shuffle_window": 0.002266292735042735,
+    "winner_changed_null_semantics": 0.02929023450507826,
+    "winner_changed_drop_semantics": 0.02348302233067858,
+    "winner_changed_rotate_alpha": 0.07598519437475404,
+    "dominant_wrong_node": 0.23533176638527017,
+    "one_window_gold": 0.5292402811484251,
+    "one_window_candidates": 0.5262865752952195,
+    "fraction_query_terms_with_associations": 0.8123841464647716,
+    "local_score_spread_vs_bm25_spread": 0.6988108613333652
+  }
+}

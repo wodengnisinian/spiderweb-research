@@ -1,0 +1,22 @@
+{
+  "utc": "2026-11-30T12:49:12.850638+00:00",
+  "documents": 40,
+  "questions": 51,
+  "attempted": 50,
+  "eligible_rfc_in_index": 187,
+  "reasons": {
+    "short_clean_note": 1588,
+    "missing_unique_numeric_section": 924,
+    "original_too_short_to_check": 49,
+    "original_not_anchored": 1,
+    "long_verbatim_overlap": 8,
+    "missing_section": 8,
+    "no_eligible_question": 5,
+    "duplicate_section": 33,
+    "fewer_than_eight_nodes": 5,
+    "duplicate_question": 1
+  },
+  "group": "confirm_1",
+  "max_candidates_sampled": 210,
+  "split_salt": "SpiderWeb/A02/2026-11-30/fresh-rfc-only"
+}

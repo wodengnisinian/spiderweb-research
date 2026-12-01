@@ -1,0 +1,33 @@
+{
+  "utc": "2026-12-01T02:25:09.008078+00:00",
+  "manifest_files": 57,
+  "source_checks": {
+    "bank": {
+      "documents": 107,
+      "questions": 3221
+    },
+    "readout": {
+      "documents": 33,
+      "questions": 896
+    },
+    "dev": {
+      "documents": 27,
+      "questions": 700
+    }
+  },
+  "metric_replay": {
+    "dev": {
+      "rankings": 35000,
+      "max_error": 0.0
+    }
+  },
+  "cpu_replay": {
+    "dev": {
+      "rankings": 35000,
+      "full_identical": 35000,
+      "top1_identical": 35000
+    }
+  },
+  "max_projected_gradient": 8.405417847856533e-08,
+  "confirmation_opened": false
+}

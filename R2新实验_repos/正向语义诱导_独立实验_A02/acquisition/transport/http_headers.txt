@@ -1,0 +1,14 @@
+HTTP/1.1 200 OK
+Date: Mon, 30 Nov 2026 12:38:31 GMT
+Content-Type: application/json;charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Content-Encoding: gzip
+ETag: "7879faba94f770432cdecedfff409da4-2"
+Cf-R2-Served: 1
+set-cookie: __cf_bm=SUfJd10U.kn.GpkRjhjuiObVwStAqY3yDPCSlq0w0Ds-1796042311.1311471-1.0.1.1-Qt2cZyxj.zrFSfMyf02.HGhEKeqsBeHar.cmyEPEu6wjDdP27KVSDG06ENpb74emfODu8tY93V_TumuE4iw7QgDdRZ2kqoDCFL5XGDwcTMi1RtepgK1YX.3qZKa2Z..v; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=rfc-editor.org; Expires=Mon, 30 Nov 2026 13:08:31 GMT
+Server: cloudflare
+CF-RAY: a629e8dc8aeefd21-SIN
+alt-svc: h3=":443"; ma=86400
+

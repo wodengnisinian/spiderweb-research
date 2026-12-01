@@ -1,0 +1,21 @@
+{
+  "stage": "bank",
+  "utc": "2026-12-01T01:52:44.630912+00:00",
+  "member": "train",
+  "authors_member_sha256": "9458bfe76074a8fa8d1685af02bcc73537aa6d338ad20591dfaff1946bc88bf4",
+  "papers": 411,
+  "questions": 1267,
+  "removed": {
+    "assigned_papers": 707,
+    "no_text_annotation": 282,
+    "fewer_than_two_eligible_questions": 292,
+    "nonunique_or_nontext_evidence": 304,
+    "fewer_than_eight_nodes": 4,
+    "short_or_repeated_question": 5
+  },
+  "hashes": {
+    "visible": "cdd05a50c4f0de0351c36cd27a2199159ccd3e4c1180cec290bc27f82e69b194",
+    "gold": "3e4d4e1751ffb59d16c1d335c8dce44183e6edafab0673fe9746f5a7baf50e65",
+    "origin": "8ebf57ba48374a46217b695ff9f30ad3dcb7a54f309bbd187ba34f6272ca57c6"
+  }
+}

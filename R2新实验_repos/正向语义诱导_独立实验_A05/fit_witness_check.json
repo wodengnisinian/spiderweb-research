@@ -1,0 +1,14 @@
+{
+  "articles": 220,
+  "queries": 7032,
+  "paragraphs": 9210,
+  "official_answer_offsets_checked": 7032,
+  "cross_split_near_paragraph_pairs": 0,
+  "cross_split_exact_overlap": {
+    "title": 0,
+    "paragraph": 0,
+    "question": 0,
+    "question_id": 0
+  },
+  "utc": "2026-11-30T14:38:59.551582+00:00"
+}

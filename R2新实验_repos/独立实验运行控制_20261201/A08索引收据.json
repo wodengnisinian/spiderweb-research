@@ -1,0 +1,19 @@
+{
+  "A07_index": {
+    "research_log.md": "bab1f0aa093d8023a814c3ef3bc9b5ea77b4d4e49051fcdaa29251c4411bad85",
+    "research_state.json": "4851be7bf12487bb7381f55a73fda6a399dd1f8459442e51928e917c8eeded11",
+    "实验与原文档的对照.md": "f3c6f15eac26f439a571c3079611e221f492b6f1b476db1b6bfbd1c232735fe5",
+    "实验总结果.csv": "2b7f5d47ea6d36f92e4ab5f739cf92e44f2bba1ccc9f5ae7a84738368899b64e",
+    "算法公式演变记录.md": "c92f45fe10f7759d1b3694a8fb384ea2265e84c4f15f6b51edb2b808c086839e"
+  },
+  "A08_updated_index": {
+    "research_log.md": "5d5db87c495ae618a3ace83e036023b95a74edcb3f39737ab0e3bee0cdab9df3",
+    "research_state.json": "122b4d083d137294c89332b86d6363965898ad925646ccb2bbdbca549cde9a86",
+    "实验与原文档的对照.md": "a029e2602e805a05e39f89a0afbe03d399a86537a160850b14f513b9ee4fa41c",
+    "实验总结果.csv": "85acfceba69cc95695c7b850e83f54d54ad503fa1a92a563ab6b462d438eb7c6",
+    "算法公式演变记录.md": "0acd8393a13b2d4c214411fac39f7195bd5c77942263079acb83976ff4aaf46d"
+  },
+  "A08_report": "c42910d7bf78f46ba9eb8d6305ccc652155c10b0dfa9b9650b3329fca9a929ca",
+  "gradient_audit": "bcf8b7c1ed41f7cda1f5ab3e3c11bda3befd0a2fee005d8892f7ce51a5d91ead",
+  "desktop": "938a3c00288489bb94279a88372cd577b34d7399bf0c76eab3fc3dbd91fbfcfc"
+}

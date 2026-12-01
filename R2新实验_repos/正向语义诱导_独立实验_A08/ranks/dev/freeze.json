@@ -1,0 +1,48 @@
+{
+  "utc": "2026-12-01T01:53:43.717809+00:00",
+  "files": {
+    "2311.jsonl.gz": "801e994e3592ca83332ecd0725debdea9b53a12d884e20ab0468f2a12a0707f8",
+    "2539.jsonl.gz": "9c1823d59426f75f16ed3db664078dd5b9cbeed94d816e498371e55fd3d88637",
+    "2767.jsonl.gz": "0fc1a447b02f937849944b00150b31a7e50dfeb5f5dbfd56d581eec7686bb20f",
+    "2999.jsonl.gz": "000899cf6a81e6141f388f2cc6a86944d2a134014a5a8bf740d22c4ddf8fcd05",
+    "3203.jsonl.gz": "d16fb706101d00a4511912ecbf1fb88d4c779b77529ce405c791cc58511631cf"
+  },
+  "train_freeze": "da3acadfe368e94033aff577f41554ea23fd0e3535a138016ed08596c0cc5d6e",
+  "access": {
+    "phase": "rank",
+    "stage": "dev",
+    "files": {
+      "weights/freeze.json": 2,
+      "weights/2311.json": 2,
+      "weights/2311.npz": 2,
+      "weights/2539.json": 2,
+      "weights/2539.npz": 2,
+      "weights/2767.json": 2,
+      "weights/2767.npz": 2,
+      "weights/2999.json": 2,
+      "weights/2999.npz": 2,
+      "weights/3203.json": 2,
+      "weights/3203.npz": 2,
+      "weights/idf.npz": 2,
+      "weights/words.jsonl.gz": 2,
+      "samples/dev/visible.jsonl.gz": 1,
+      "ranks/dev/2311.jsonl.gz.writing": 1,
+      "ranks/dev/2311.jsonl.gz": 1,
+      "ranks/dev/2539.jsonl.gz.writing": 1,
+      "ranks/dev/2539.jsonl.gz": 1,
+      "ranks/dev/2767.jsonl.gz.writing": 1,
+      "ranks/dev/2767.jsonl.gz": 1,
+      "ranks/dev/2999.jsonl.gz.writing": 1,
+      "ranks/dev/2999.jsonl.gz": 1,
+      "ranks/dev/3203.jsonl.gz.writing": 1,
+      "ranks/dev/3203.jsonl.gz": 1
+    },
+    "refused": []
+  },
+  "compute": {
+    "device": "Quadro RTX 8000",
+    "calls": 3580,
+    "torch": "2.10.0+cu128",
+    "peak_cuda_allocated": 4481024
+  }
+}

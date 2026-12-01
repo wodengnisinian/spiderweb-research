@@ -1,0 +1,1 @@
+dev {'pass': False, 'checks': {'sample': True, 'core_bm25': True, 'core_base': False, 'core_pool': False, 'core_maxsim': False, 'core_free': False, 'intervention_same_free': True, 'intervention_same_donor': True, 'intervention_same_lex': True}} {'papers': 179, 'questions': 560}

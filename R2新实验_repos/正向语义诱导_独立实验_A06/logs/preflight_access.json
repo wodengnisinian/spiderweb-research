@@ -1,0 +1,14 @@
+{
+  "utc": "2026-11-30T14:57:27.885456+00:00",
+  "opened": [
+    "preanalysis_commitment.json",
+    "preflight_receipt.json.saving",
+    "protocol.md",
+    "source/corpus.py",
+    "source/model.py",
+    "source/pipeline.py",
+    "source/score.py",
+    "source/worker.py"
+  ],
+  "rejected": []
+}

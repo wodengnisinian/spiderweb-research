@@ -1,0 +1,11 @@
+{
+  "utc": "2026-11-30T12:46:55.663383+00:00",
+  "urls": "exact URLs from registered source/prepare.py",
+  "index_sha256": "2431543d818b7c103b4b90596ddef8d3279abbdee2bfbd03784c708c02c82e65",
+  "index_bytes": 12010267,
+  "index_records": 8215,
+  "selection_source_sha256": "4084a28b6b23fa690aa737807f80fb4ef7785344b71426488b44678b023df163",
+  "alternate_network": "authorized compute server HTTPS; gzip over SSH",
+  "transport_script_sha256": "440028d748964e689ea654a7b27a86f6956dce04bd5c12c23a0c06b20d73bb80",
+  "group": "fit"
+}

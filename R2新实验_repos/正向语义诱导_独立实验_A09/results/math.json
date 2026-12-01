@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-01T02:21:43.708450+00:00",
+  "tests": {
+    "gradient_central": 2.7105900857193888e-11,
+    "toy_projected_gradient": 6.238241034850489e-10,
+    "positive": true,
+    "nonlinear_mixed_difference": 0.0031302854256910484,
+    "role_swap_changes_score": true,
+    "same_body_degeneracy": true
+  },
+  "access": {
+    "role": "check",
+    "stage": "",
+    "opened": {},
+    "denied": []
+  }
+}

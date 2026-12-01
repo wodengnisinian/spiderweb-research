@@ -1,0 +1,16 @@
+{
+  "registered_utc": "2026-11-30T14:14:07.915015+00:00",
+  "study": "A05",
+  "formal_material_loaded": false,
+  "trial_budget": "one predefined formula, five paired seeds",
+  "files": {
+    "protocol.md": "b2dc55bf4c2c84751512ec405dc851d60fedac59405a1399e7ec370c7d9149e8",
+    "source/corpus.py": "2e587a45d672fbfe42df6bb76471e7b3417fff1968ffa56c6372d90c84d0322d",
+    "source/features.py": "8388147d8946825801323869192a6479534054a0b684d334a8365c0ba0749778",
+    "source/pipeline.py": "13307f6d5730f1141ab17c969542318edbf3a68cfe007a2a74d5a84381d76351",
+    "source/ranker.py": "5f91c3b5f6f9150edef3c4f8abe3ce850447db91bb6270074930478331a7b98d",
+    "source/scoring.py": "a2b289d58a831c84f14920ff688b8b9c376c483e6dd790b258f46c962e1bae2a",
+    "source/worker.py": "551415aed191651dc54462885afdea149e7c260f3529399648bc75d814b8bb25",
+    "来源说明.md": "e6c5bbc832bc311e9e1bf958b8ca3c2a5f456941f1271da77594627f33166e4f"
+  }
+}

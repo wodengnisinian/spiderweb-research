@@ -1,0 +1,55 @@
+/tmp/spiderweb_prospective_20261201_A07_e591a37c/source/retrieval.py:71: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  test = torch.eye(2, dtype=torch.float32, device="cuda").to_sparse_csr()
+compute {'device': 'cuda', 'runtime': {'torch': '2.10.0+cu128', 'cuda_build': '12.8', 'gpu': 'Quadro RTX 8000'}, 'fallback': '', 'project_calls': 0, 'peak_cuda_bytes': 6144}
+Traceback (most recent call last):
+  File "/tmp/spiderweb_prospective_20261201_A07_e591a37c/source/worker.py", line 131, in <module>
+    fit(p)
+  File "/tmp/spiderweb_prospective_20261201_A07_e591a37c/source/worker.py", line 59, in fit
+    state = clusters(positives,doc_ids,styles,seed)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/spiderweb_prospective_20261201_A07_e591a37c/source/retrieval.py", line 167, in clusters
+    km = KMeans(n_clusters=3,init="k-means++",n_init=1,random_state=seed,max_iter=200,algorithm="lloyd").fit(x)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/miniconda/envs/torch/lib/python3.12/site-packages/sklearn/base.py", line 1336, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/miniconda/envs/torch/lib/python3.12/site-packages/sklearn/cluster/_kmeans.py", line 1516, in fit
+    labels, inertia, centers, n_iter_ = kmeans_single(
+                                        ^^^^^^^^^^^^^^
+  File "/data/miniconda/envs/torch/lib/python3.12/site-packages/sklearn/utils/parallel.py", line 208, in wrapper
+    controller = _get_threadpool_controller()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/miniconda/envs/torch/lib/python3.12/site-packages/sklearn/utils/parallel.py", line 192, in _get_threadpool_controller
+    _threadpool_controller = ThreadpoolController()
+                             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/miniconda/envs/torch/lib/python3.12/site-packages/threadpoolctl.py", line 818, in __init__
+    self._load_libraries()
+  File "/data/miniconda/envs/torch/lib/python3.12/site-packages/threadpoolctl.py", line 976, in _load_libraries
+    self._find_libraries_with_dl_iterate_phdr()
+  File "/data/miniconda/envs/torch/lib/python3.12/site-packages/threadpoolctl.py", line 988, in _find_libraries_with_dl_iterate_phdr
+    libc = self._get_libc()
+           ^^^^^^^^^^^^^^^^
+  File "/data/miniconda/envs/torch/lib/python3.12/site-packages/threadpoolctl.py", line 1239, in _get_libc
+    libc = ctypes.CDLL(find_library("c"), mode=_RTLD_NOLOAD)
+                       ^^^^^^^^^^^^^^^^^
+  File "/data/miniconda/envs/torch/lib/python3.12/ctypes/util.py", line 354, in find_library
+    _get_soname(_findLib_gcc(name)) or _get_soname(_findLib_ld(name))
+                ^^^^^^^^^^^^^^^^^^
+  File "/data/miniconda/envs/torch/lib/python3.12/ctypes/util.py", line 120, in _findLib_gcc
+    temp = tempfile.NamedTemporaryFile()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/miniconda/envs/torch/lib/python3.12/tempfile.py", line 564, in NamedTemporaryFile
+    prefix, suffix, dir, output_type = _sanitize_params(prefix, suffix, dir)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/miniconda/envs/torch/lib/python3.12/tempfile.py", line 126, in _sanitize_params
+    dir = gettempdir()
+          ^^^^^^^^^^^^
+  File "/data/miniconda/envs/torch/lib/python3.12/tempfile.py", line 315, in gettempdir
+    return _os.fsdecode(_gettempdir())
+                        ^^^^^^^^^^^^^
+  File "/data/miniconda/envs/torch/lib/python3.12/tempfile.py", line 308, in _gettempdir
+    tempdir = _get_default_tempdir()
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/miniconda/envs/torch/lib/python3.12/tempfile.py", line 223, in _get_default_tempdir
+    raise FileNotFoundError(_errno.ENOENT,
+FileNotFoundError: [Errno 2] No usable temporary directory found in ['/tmp', '/var/tmp', '/usr/tmp', '/tmp/spiderweb_prospective_20261201_A07_e591a37c']

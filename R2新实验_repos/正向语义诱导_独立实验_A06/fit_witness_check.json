@@ -1,0 +1,14 @@
+{
+  "works": 69,
+  "passages": 158,
+  "questions": 960,
+  "sentences": 2415,
+  "official_sentence_indices_checked": 1920,
+  "same_origin_ids_with_duplicate_equal_text": 0,
+  "cross_stage_overlap": {
+    "work": 0,
+    "passage": 0,
+    "question": 0,
+    "id": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "sealed_utc": "2026-11-30T12:24:35.776156+00:00",
+  "weights": {
+    "checkpoints/pool_101.npz": "d961d7056d0741fb356710e354b60639a94184648c1d7913483123cac825d17a",
+    "checkpoints/pool_211.npz": "b98dc9a76bdf360220576be62f016d66f038156cf08cfe3410e26ae0c2ce63f6",
+    "checkpoints/pool_307.npz": "6a1ab1a45612978ed8f8444690081860142993f6b9168d4b39e4f0088b578ba5",
+    "checkpoints/pool_401.npz": "16b34abc4cd6813e877517b1fde406c6043e22031a1e8864b325cd48a7255580",
+    "checkpoints/pool_503.npz": "e129a61a721bedf761694e16e9c9a6d69edf7a7250f319153ee016e0cd083aeb",
+    "checkpoints/r2_101.npz": "8da2dda224527adc47758ed1de839395145d0e767287f87aa9606e7ef1049dc7",
+    "checkpoints/r2_211.npz": "9ffeb9c0a6eba482c38791542dff500a5db2c04538872d246425ee60fb19fafb",
+    "checkpoints/r2_307.npz": "f2e5e279aafc7a63269ebab521bee67afeaa99ec803a07139d6feab99a200b02",
+    "checkpoints/r2_401.npz": "df2bf5371906f45c90e8872878fb07aa9fd2a7c0ce6c0b3d0644afb530dccc98",
+    "checkpoints/r2_503.npz": "3369e8b4b69ea423cf3ffcb3c7896bb48b411ecb1c524a8dc48e61e2f40c1a6a",
+    "checkpoints/uniform_multi_101.npz": "fce56a2118ac66e0df7566d5d835b3f6d27e032159df083e00223be0c1e677dd",
+    "checkpoints/uniform_multi_211.npz": "52090abbc8395c58bac8d32e9a73d72bd921cab071c2f88796af0911939862f4",
+    "checkpoints/uniform_multi_307.npz": "3d116957dda48c5dfd342d9a3b410ee7f4214a99499920e4deb552e6d5a745b8",
+    "checkpoints/uniform_multi_401.npz": "507c5e5973cf30ba06bbce9fcef13b932f80586826380f5432424452353fc455",
+    "checkpoints/uniform_multi_503.npz": "0d854f3ca6597da3f68b13769105ca991812769993bfff60e9691279bca80007",
+    "checkpoints/vocabulary.json": "681c6a3292030a81405d6afded37736315985931a130891e7e1b3c565470761c",
+    "checkpoints/weighted_101.npz": "e4a685496e2101ffdf74739a69bacfd8072707660f928032e232b469a8d47f9d",
+    "checkpoints/weighted_211.npz": "ee8d9233c8c74d22b2a1dcbeb57413a7f43525fd3a21a6d10f5bac3fc0419999",
+    "checkpoints/weighted_307.npz": "c34ac2c0c55d2e3d97375af5798b4a80545ebac61b74241eb980cf7bc7a07ecd",
+    "checkpoints/weighted_401.npz": "528a59ea3872966926f6842e2132268fed490a2a78b8ca69cd010a4be0ee0cf1",
+    "checkpoints/weighted_503.npz": "ae5742e799a4829abac39047ef4066fd4a8335320194b1e333145211fe2a0fcb"
+  },
+  "sources": {
+    "protocol.md": "aea34625ee7217df3b398fc6b265775121dbcdfa2b44607fa14e9049f459105e",
+    "source/assessment.py": "4c525726127975324db6f26989214000b1964721530ee4aaa162da46814ade3a",
+    "source/corpus.py": "04b964897baa9f1d23b5ebd1b4ec18f18bb6e46760dbb88ce8230b35a9af6a4f",
+    "source/experiment.py": "117d60fd2d5bc5cfd5b16e5d2a4235004d5877022bad263f1e76f5569d4c1341",
+    "source/model.py": "66ec33f2c8c0a53c26d05a3f7a4e70b1bcf978423cb505ec0ddfdcd077f8cf7d"
+  },
+  "training_files": {
+    "data/train/generation.json": "3cb80410515db2a3ce0e8364d869bfa6706541a359611335113a7f31992e1684",
+    "data/train/inputs.jsonl": "9cf8ae075555b96ea7ba95c3f844e2063f44944d2b41e15cbdbf38a9c0bcb93c",
+    "data/train/labels.jsonl": "4b67f57c33e948ababb878c7167789617694108433ad0aaa285e94307988a496"
+  }
+}

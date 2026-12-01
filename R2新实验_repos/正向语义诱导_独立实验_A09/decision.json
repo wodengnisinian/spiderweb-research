@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-01T02:22:18.332143+00:00",
+  "gates": {
+    "dev": false
+  },
+  "confirmed": false,
+  "confirmation_opened": false,
+  "protocol_hash": "fd78ea4df2ff42040d0a3175bbc8de909f5c2fc98cb366b0df328f6978c57ccf"
+}

@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-01T02:22:08.989356+00:00",
+  "stage": "dev",
+  "documents": 27,
+  "questions": 700,
+  "domains": {
+    "ssa": 6,
+    "va": 21
+  },
+  "exclusions": {
+    "repeated_doc": 21,
+    "ambiguous_gold": 78,
+    "cross_stage_gold": 219,
+    "cross_stage_query": 44
+  },
+  "source": "a9c0d76ea1c5455c3041cf2fb92fccdb0d78d2d2123058af9f20c34e8a1e48e3",
+  "files": {
+    "text": "ea0f01155567e4b9243e813319f1d3ad840cb804d5dc21da4fd00031e527e4b4",
+    "gold": "6421990da7ca13527fd5e8522cb291dc128f1f936e08b380c1258fffa2c81090",
+    "origin": "aa57ce42e945d5b13c0a424dd600fcf5d507021dd63a7289a1b2258e0a30031c"
+  }
+}

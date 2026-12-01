@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-01T03:14:55.343630+00:00",
+  "stages": {
+    "dev": false
+  },
+  "confirmation_opened": false,
+  "supported_in_round": false,
+  "protocol_seal": "ab4c710f3c03d8258a319b1f52ea35bd8379844675b3c38b84053c41a8e74102"
+}

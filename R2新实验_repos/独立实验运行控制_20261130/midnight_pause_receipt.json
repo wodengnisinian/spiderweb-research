@@ -1,0 +1,7 @@
+{
+  "utc": "2026-11-30T16:00:00.002949+00:00",
+  "state": "paused",
+  "cutoff_utc": "2026-11-30T16:00:00+00:00",
+  "affected_own_job_groups": [],
+  "policy": "refuse new launches until explicit user resumption"
+}

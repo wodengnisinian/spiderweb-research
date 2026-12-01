@@ -1,0 +1,19 @@
+{
+  "utc": "2026-11-30T13:16:11.740490+00:00",
+  "remote_files": 231,
+  "recount_completed": true,
+  "verified_overlap": {
+    "fit": {
+      "ids": 0,
+      "questions_exact_or_jaccard85": 0,
+      "answers_exact_or_jaccard85": 0
+    },
+    "dev": {
+      "ids": 0,
+      "questions_exact_or_jaccard85": 0,
+      "answers_exact_or_jaccard85": 0
+    }
+  },
+  "report_sha256": "50e633ba123d06fb37a382e7a17885d1be8814b7a8cefe99217fd0029bdb1113",
+  "verifier_sha256": "043604df43a9c49e02ad075dff30767e735194bb7118177b3ac23ad628bbefa0"
+}

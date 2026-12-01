@@ -1,0 +1,26 @@
+{
+  "utc": "2026-12-01T01:34:02.048248+00:00",
+  "stage": "bank",
+  "member": "train",
+  "original_sha256": "dbceb356cd6203b35b27be94a5fa85e499a81c34c42c89ad53060b39f0257ba5",
+  "documents": 222,
+  "groups": 218,
+  "queries": 1967,
+  "cold_questions": 0,
+  "cold_keys": [
+    "nda-1",
+    "nda-12",
+    "nda-17"
+  ],
+  "exclusions": {
+    "assigned": 226,
+    "cold_fit_excluded": 328,
+    "fewer_than_two_questions": 2,
+    "previous_group_id_url_or_text": 2
+  },
+  "files": {
+    "inputs": "5ba8c190bee47e3f2ddfd6bbddcc4657f10eab96506d4107a9e49007e2060bec",
+    "labels": "2cf1f4b55ee9882b7a3646aa17822f18dbd4b84445bb44e318fac4ecc5e7d0c6",
+    "provenance": "9e17d1966546f4965be678759e52533789d5b741f1e38d16c2f798b2be696a5e"
+  }
+}

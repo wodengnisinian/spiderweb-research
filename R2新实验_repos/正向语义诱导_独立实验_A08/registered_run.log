@@ -1,0 +1,31 @@
+2026-12-01T01:52:32.407136+00:00 start numeric
+/tmp/spiderweb_prospective_20261201_A08_b16f08e3/source/matching.py:128: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  a=torch.eye(2,device="cuda").to_sparse_csr()
+2026-12-01T01:52:37.238247+00:00 end numeric
+2026-12-01T01:52:37.238488+00:00 start acquire_bank
+bank 411 1267
+2026-12-01T01:52:44.830267+00:00 end acquire_bank
+2026-12-01T01:52:44.830504+00:00 start acquire_readout
+readout 105 276
+2026-12-01T01:52:51.766001+00:00 end acquire_readout
+2026-12-01T01:52:51.766209+00:00 start train
+/tmp/spiderweb_prospective_20261201_A08_b16f08e3/source/matching.py:128: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  a=torch.eye(2,device="cuda").to_sparse_csr()
+2311 seconds 3.0 lambda 0.6259
+2539 seconds 2.9 lambda 0.5791
+2767 seconds 2.9 lambda 0.6202
+2999 seconds 2.9 lambda 0.6117
+3203 seconds 2.9 lambda 0.5936
+2026-12-01T01:53:22.680967+00:00 end train
+2026-12-01T01:53:22.681208+00:00 start acquire_dev
+dev 179 560
+2026-12-01T01:53:31.726352+00:00 end acquire_dev
+2026-12-01T01:53:31.726588+00:00 start rank_dev
+/tmp/spiderweb_prospective_20261201_A08_b16f08e3/source/matching.py:128: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  a=torch.eye(2,device="cuda").to_sparse_csr()
+predictions frozen dev 179 5
+2026-12-01T01:53:44.482846+00:00 end rank_dev
+2026-12-01T01:53:44.483114+00:00 start assess_dev
+dev {'pass': False, 'checks': {'sample': True, 'core_bm25': True, 'core_base': False, 'core_pool': False, 'core_maxsim': False, 'core_free': False, 'intervention_same_free': True, 'intervention_same_donor': True, 'intervention_same_lex': True}} {'papers': 179, 'questions': 560}
+2026-12-01T01:53:48.560813+00:00 end assess_dev
+sealed {'dev': False} 55

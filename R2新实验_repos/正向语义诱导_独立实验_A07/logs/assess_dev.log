@@ -1,0 +1,1 @@
+decision dev False {'queries': 562, 'documents': 60, 'groups': 60} {'bm25': 0.38586, 'base': -0.00087, 'pool': -0.00021, 'maxsim': 0.00023, 'uniform': -0.00037, 'raw': -8e-05, 'no_style': -4e-05, 'same_flat': -0.0005, 'same_donor': 0.00011}

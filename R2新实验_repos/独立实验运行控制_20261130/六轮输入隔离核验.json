@@ -1,0 +1,254 @@
+{
+  "utc": "2026-11-30T15:08:48.717961+00:00",
+  "rounds": {
+    "A01": {
+      "source": "本轮合成登记卡",
+      "manifest_items": 63,
+      "manifest_sha256": "a0f62164d02a1fae5d9c1cb6e3b29da7204f3af042bafc9bc062b26c76feccfd",
+      "independent_receipt_sha256": "79513fe19ba6b6d8cbef806092637689a330daeb31ead7c187d99d0fccb0748d",
+      "whole_input_tables": 2,
+      "complete_weight_files": 20,
+      "model_file_access": [
+        {
+          "receipt": "input_access_audit.json",
+          "paths_recorded": 149,
+          "denied_events": 0
+        }
+      ]
+    },
+    "A02": {
+      "source": "官方核实 RFC 勘误",
+      "manifest_items": 291,
+      "manifest_sha256": "70c2a0b98c1b7cdf5c474126854c514806802f6f3b4c940423239ae93ef74c58",
+      "independent_receipt_sha256": "8447b06c41b0b5915d6a374256abeb9c3e5c4dc13efb5ba4a774dc40508bf65d",
+      "whole_input_tables": 3,
+      "complete_weight_files": 25,
+      "model_file_access": [
+        {
+          "receipt": "fit_access_audit.json",
+          "paths_recorded": 36,
+          "denied_events": 0
+        },
+        {
+          "receipt": "score_access_audit.json",
+          "paths_recorded": 44,
+          "denied_events": 0
+        }
+      ]
+    },
+    "A03": {
+      "source": "英国议会书面问题与答复",
+      "manifest_items": 231,
+      "manifest_sha256": "8b4922efaedeef02d80293802e3d5e42e27bc0affff5330b8d78d75b17d0e30e",
+      "independent_receipt_sha256": "c6d44e22882fec155c9e87d8c98404182368c6ae8582eb1c727a5f460e18d48f",
+      "whole_input_tables": 2,
+      "complete_weight_files": 2,
+      "model_file_access": [
+        {
+          "receipt": "logs/dev_access.json",
+          "paths_recorded": 16,
+          "denied_events": 0
+        },
+        {
+          "receipt": "logs/fit_access.json",
+          "paths_recorded": 14,
+          "denied_events": 0
+        }
+      ]
+    },
+    "A04": {
+      "source": "美国法典显式引用",
+      "manifest_items": 394,
+      "manifest_sha256": "48a03390b1b99693dddd3d38b7ed35bc5506aeb2792aad0ec535a6757ee38b18",
+      "independent_receipt_sha256": "e58cc95321fa24af539094b2290f45d820f561c70be7fbd6917bdaafaa5b3421",
+      "whole_input_tables": 2,
+      "complete_weight_files": 30,
+      "model_file_access": [
+        {
+          "receipt": "logs/dev_access.json",
+          "paths_recorded": 93,
+          "denied_events": 0
+        },
+        {
+          "receipt": "logs/fit_access.json",
+          "paths_recorded": 316,
+          "denied_events": 0
+        }
+      ]
+    },
+    "A05": {
+      "source": "SQuAD v1.1 答案位置",
+      "manifest_items": 296,
+      "manifest_sha256": "4efb5a2e27c6086c71e4cd4a5a80e4e9fba56bd86a332ff62534e83ad52e8577",
+      "independent_receipt_sha256": "56ccf07f8804ac654e3d80dd9444949079a00efb58b005b75cd89b1fc7cf4907",
+      "whole_input_tables": 2,
+      "complete_weight_files": 30,
+      "model_file_access": [
+        {
+          "receipt": "logs/dev_access.json",
+          "paths_recorded": 146,
+          "denied_events": 0
+        },
+        {
+          "receipt": "logs/fit_access.json",
+          "paths_recorded": 227,
+          "denied_events": 0
+        },
+        {
+          "receipt": "logs/preflight_access.json",
+          "paths_recorded": 17,
+          "denied_events": 0
+        }
+      ]
+    },
+    "A06": {
+      "source": "MultiRC v2 明示两句证据，排除全部 Wiki 材料及 9/11 报告",
+      "manifest_items": 436,
+      "manifest_sha256": "878002adeb2af5e84e537aacb01349c9c8c756d0d7fb429b68c42941c4417ef9",
+      "independent_receipt_sha256": "8f254bbba44fb6d6af850bec9403d48deafb0785adfef108bceeb6f56b08a9af",
+      "whole_input_tables": 2,
+      "complete_weight_files": 35,
+      "model_file_access": [
+        {
+          "receipt": "logs/dev_access.json",
+          "paths_recorded": 159,
+          "denied_events": 0
+        },
+        {
+          "receipt": "logs/fit_access.json",
+          "paths_recorded": 364,
+          "denied_events": 0
+        },
+        {
+          "receipt": "logs/preflight_access.json",
+          "paths_recorded": 8,
+          "denied_events": 0
+        }
+      ]
+    }
+  },
+  "cross_round_sha256_matches": {
+    "whole_input_tables": {
+      "A01__A02": [],
+      "A01__A03": [],
+      "A01__A04": [],
+      "A01__A05": [],
+      "A01__A06": [],
+      "A02__A03": [],
+      "A02__A04": [],
+      "A02__A05": [],
+      "A02__A06": [],
+      "A03__A04": [],
+      "A03__A05": [],
+      "A03__A06": [],
+      "A04__A05": [],
+      "A04__A06": [],
+      "A05__A06": []
+    },
+    "trained_state_files": {
+      "A01__A02": [],
+      "A01__A03": [],
+      "A01__A04": [],
+      "A01__A05": [],
+      "A01__A06": [],
+      "A02__A03": [],
+      "A02__A04": [],
+      "A02__A05": [],
+      "A02__A06": [],
+      "A03__A04": [],
+      "A03__A05": [],
+      "A03__A06": [],
+      "A04__A05": [],
+      "A04__A06": [],
+      "A05__A06": []
+    }
+  },
+  "unexpected_research_paths_in_model_access_logs": [
+    [
+      "A01",
+      "input_access_audit.json",
+      "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy-2.2.6.dist-info/direct_url.json"
+    ],
+    [
+      "A01",
+      "input_access_audit.json",
+      "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/_core/tests/__pycache__/_natype.cpython-312.pyc"
+    ],
+    [
+      "A01",
+      "input_access_audit.json",
+      "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/_core/tests/_natype.py"
+    ],
+    [
+      "A01",
+      "input_access_audit.json",
+      "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/random/__init__.py"
+    ],
+    [
+      "A01",
+      "input_access_audit.json",
+      "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/random/__pycache__/__init__.cpython-312.pyc"
+    ],
+    [
+      "A01",
+      "input_access_audit.json",
+      "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/random/__pycache__/_pickle.cpython-312.pyc"
+    ],
+    [
+      "A01",
+      "input_access_audit.json",
+      "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/random/_pickle.py"
+    ],
+    [
+      "A01",
+      "input_access_audit.json",
+      "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/testing/__init__.py"
+    ],
+    [
+      "A01",
+      "input_access_audit.json",
+      "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/testing/__pycache__/__init__.cpython-312.pyc"
+    ],
+    [
+      "A01",
+      "input_access_audit.json",
+      "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/testing/__pycache__/overrides.cpython-312.pyc"
+    ],
+    [
+      "A01",
+      "input_access_audit.json",
+      "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/testing/_private/__init__.py"
+    ],
+    [
+      "A01",
+      "input_access_audit.json",
+      "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/testing/_private/__pycache__/__init__.cpython-312.pyc"
+    ],
+    [
+      "A01",
+      "input_access_audit.json",
+      "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/testing/_private/__pycache__/extbuild.cpython-312.pyc"
+    ],
+    [
+      "A01",
+      "input_access_audit.json",
+      "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/testing/_private/__pycache__/utils.cpython-312.pyc"
+    ],
+    [
+      "A01",
+      "input_access_audit.json",
+      "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/testing/_private/extbuild.py"
+    ],
+    [
+      "A01",
+      "input_access_audit.json",
+      "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/testing/_private/utils.py"
+    ],
+    [
+      "A01",
+      "input_access_audit.json",
+      "runtime//tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy/testing/overrides.py"
+    ]
+  ],
+  "scope": "Aggregate manifests and per-process access receipts only. No source datasets or checkpoint values are supplied to any other round. Whole-file fingerprints establish file identity, not semantic disjointness of every sentence in the world."
+}

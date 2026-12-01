@@ -1,0 +1,24 @@
+{
+  "utc": "2026-11-30T14:14:23.146422+00:00",
+  "stage": "preflight",
+  "opened": [
+    "preanalysis_commitment.json",
+    "preflight_receipt.json.new.2458",
+    "protocol.md",
+    "runtime_cache/tmplpto1ihg",
+    "runtime_cache/tmplpto1ihg/lex_only.pt",
+    "runtime_cache/tmplpto1ihg/maxsim.pt",
+    "runtime_cache/tmplpto1ihg/mean.pt",
+    "runtime_cache/tmplpto1ihg/pool.pt",
+    "runtime_cache/tmplpto1ihg/r2.pt",
+    "runtime_cache/tmplpto1ihg/uniform.pt",
+    "source/corpus.py",
+    "source/features.py",
+    "source/pipeline.py",
+    "source/ranker.py",
+    "source/scoring.py",
+    "source/worker.py",
+    "来源说明.md"
+  ],
+  "denied": []
+}

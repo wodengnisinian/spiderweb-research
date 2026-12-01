@@ -1,0 +1,46 @@
+{
+  "utc": "2026-11-30T12:48:06.173020+00:00",
+  "weights": {
+    "checkpoints/contexts.npy": "d72712ba0a643d4ce528598b125c882fa87553dde9ed545ba7f347a8548d3710",
+    "checkpoints/language.json": "4c19f55fbd81a8b43638f26c29149fe33f38e63b14e2961d54aeb6c48eed9355",
+    "checkpoints/lex_only_r2_173.npy": "678f251cf491bcc9ac5ac14a940861459a313c1f50dc57d2f58c08c9bf6e2480",
+    "checkpoints/lex_only_r2_269.npy": "a65294e83795aa5038afd3dac05680a7e100254425f966462241c8200664a948",
+    "checkpoints/lex_only_r2_389.npy": "765f0cc3ddd43edca118d2714dca7ba78545b110aec1af7d6f0ad88a48a8e515",
+    "checkpoints/lex_only_r2_487.npy": "3f8dd24eb3ef4e9e60f1831bdebcfa16d0b8cbad3ab9cfdabc504c94a5678bcb",
+    "checkpoints/lex_only_r2_61.npy": "d6253bc50e6df4580c6817bc79d98227e9f3c848f0902bbb370048014881b3c5",
+    "checkpoints/pool_173.npy": "2da4c020979fb241f85cc6f3f1be0569157d5656fd7e0b3fe202c368eed86a57",
+    "checkpoints/pool_269.npy": "61646f4f598078c748676454aadf12c15b81d8e3fe6f3aa8d9ed5b262d41872a",
+    "checkpoints/pool_389.npy": "8da331fe3bd1d8849905c9702573e0b338cf69a1198fceb6b5a71939136b74e1",
+    "checkpoints/pool_487.npy": "5df383516f6e6e129134744e667ed206aff2813bc18b45fd1027d2002840692f",
+    "checkpoints/pool_61.npy": "8c6275790fc48302de5ba02478d59a89b3925372511b61aab3862b45d39f0aea",
+    "checkpoints/r2_173.npy": "c8f20dfa1b2801a21da9df33922cc283aa7fab0b7c553cd8743fb662094b70c1",
+    "checkpoints/r2_269.npy": "6e3688a57652b316a8d962109e84fa27143c754bc8f8bc3c3ccbca2091d79676",
+    "checkpoints/r2_389.npy": "cf103cc6912420bfdaf66c5ff0ee77d521d4987334789c916742f7f062c3d464",
+    "checkpoints/r2_487.npy": "75fdf9dde3724bc1a623eb75874fffb3da7e2feebef9fdbefa897ee05fd905ee",
+    "checkpoints/r2_61.npy": "4af703f0df80d1d607340974dba0fe54bfe2318a77eee38f0abbdc420e31eb3e",
+    "checkpoints/uniform_multi_173.npy": "f371d29b6a9e49bbb77f124e36d42dbeb2b1485107c7b8da0f12d4f1852b6162",
+    "checkpoints/uniform_multi_269.npy": "2490fda7eae7392770f45562b01777180fda83f0b7c9c5e887b23db7498e43dc",
+    "checkpoints/uniform_multi_389.npy": "1fc6a6299f26ba8ba836325a388be8e34084ec38c9c3a45d1418f687ffe48686",
+    "checkpoints/uniform_multi_487.npy": "5cd6890dc60edefec6bb9102b66aa97f9f116239f562613f72e9d3eadcfd7026",
+    "checkpoints/uniform_multi_61.npy": "9eef9de1b15429dfccb9f602ec59a21980462fe3bd43998898d43bf6ec492cb1",
+    "checkpoints/weighted_173.npy": "66041706add25b1a30ca7ff3c199542bc039ebcea3b512ee89d497d946edc435",
+    "checkpoints/weighted_269.npy": "2c797fe853a563e8304beda07fb4f070402e7748216a5ffd0c1ca49a628c3ac5",
+    "checkpoints/weighted_389.npy": "2353b181a810d801c8927a3856e82a0ebfa6ef372577221d93c6f0ddecf718e2",
+    "checkpoints/weighted_487.npy": "b4e844d42e1fba217b4394f8c72d908f4e6b48b5ff9268de770d153ffe6032ea",
+    "checkpoints/weighted_61.npy": "98cdc2ec2d3b132c0011127a9ad86a327d772af78f04bf9164b930956f206404"
+  },
+  "code": {
+    "protocol.md": "ddfd4b9232c555beaf33c425ab2e6274b3ecc699cd24732ed0b8079cfb041860",
+    "scoring_plan.md": "ce0aa85955c25ffa7b4506f8236f63897a7e61006cfe024cdcc9af3d1f2c0ab2",
+    "source/prepare.py": "4084a28b6b23fa690aa737807f80fb4ef7785344b71426488b44678b023df163",
+    "source/ranker.py": "b4e197f198c269105f118e523d6a81da0f7a4eeb98a0a7fa0fd8c9cd2276e382",
+    "source/run.py": "d72921a0f102a3047e819b27fd93636931caaa392efb81c08850e6d8e482b3a9"
+  },
+  "fit_data": {
+    "data/fit/inputs.jsonl": "d7838a4446932dd680e1caa5ffdecd97a250a3c388944f9a1dd9bc8499262476",
+    "data/fit/labels.jsonl": "0456c707e6f404c7da594c7d033c43c51f3ed3581f612ca7950a7e47fed82ba0"
+  },
+  "fit_docs": 80,
+  "fit_queries": 98,
+  "seconds": 14.312070839107037
+}

@@ -1,0 +1,29 @@
+{
+  "utc": "2026-11-30T13:21:12.494406+00:00",
+  "remote_directory": "/tmp/spiderweb_deadline_20261130_93c84fb1",
+  "controller_sha256": "1cf3e9ec3701de89c571fc63edeafe1c68b56a83889f3a2f413aa689861f80f5",
+  "selftest": {
+    "before_deadline_runs": true,
+    "no_early_pause": true,
+    "deadline_stops_own_group": true,
+    "late_launch_refused": true
+  },
+  "health_at_install": {
+    "utc": "2026-11-30T13:21:07.654440+00:00",
+    "cutoff_utc": "2026-11-30T16:00:00+00:00",
+    "watcher": {
+      "pid": 2231,
+      "started_utc": "2026-11-30T13:21:07.463088+00:00",
+      "cutoff_utc": "2026-11-30T16:00:00+00:00"
+    },
+    "watcher_process": {
+      "state": "S",
+      "group": 2229,
+      "session": 2229,
+      "start_ticks": 375771525
+    },
+    "paused": false,
+    "completed": false,
+    "jobs": []
+  }
+}

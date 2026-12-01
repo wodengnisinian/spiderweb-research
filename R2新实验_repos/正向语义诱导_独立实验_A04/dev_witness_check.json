@@ -1,0 +1,34 @@
+{
+  "raw_citation_witnesses_verified": 646,
+  "candidate_nodes_verified": 2072,
+  "nonstandard_nodes": 0,
+  "same_chapter_id_collisions": 1,
+  "chapters_with_nonstandard_or_ambiguous_candidates": [
+    "/us/usc/t38/ptii/ch11"
+  ],
+  "queries_in_these_chapters": 14,
+  "queries_with_nonstandard_source": 0,
+  "queries_with_nonstandard_target": 0,
+  "queries_with_either_nonstandard": 0,
+  "affected_queries": [],
+  "nonstandard_paths": [
+    {
+      "title": 38,
+      "chapter": "/us/usc/t38/ptii/ch11",
+      "identifier": "/us/usc/t38/s1167",
+      "xml_locations": [
+        [
+          [],
+          false
+        ],
+        [
+          [],
+          false
+        ]
+      ]
+    }
+  ],
+  "audit_utc": "2026-11-30T14:01:38.727070+00:00",
+  "chapters": 57,
+  "source_archives": 5
+}

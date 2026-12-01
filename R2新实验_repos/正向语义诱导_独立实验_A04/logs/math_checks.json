@@ -1,0 +1,6 @@
+{
+  "minimum_local_positive_gradient": 0.07228248667839438,
+  "finite_difference_error": 3.168174892015374e-06,
+  "pooled_factorization_error": 3.3306690738754696e-16,
+  "equal_unary_distinguished": true
+}

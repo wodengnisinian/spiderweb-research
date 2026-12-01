@@ -1,0 +1,20 @@
+{
+  "utc": "2026-11-30T14:57:29.117262+00:00",
+  "stage": "fit",
+  "counts": {
+    "passages": 158,
+    "questions": 960,
+    "sentences": 2415,
+    "works": 69
+  },
+  "passages_by_source": {
+    "society": 33,
+    "science": 78,
+    "history": 17,
+    "gutenberg": 25,
+    "fiction": 5
+  },
+  "raw_sha256": "35fc7ba1a703a0dc499c8de174b051721ce560e93775a4954493344bbf3b570e",
+  "inputs_sha256": "afc29652da0d9f4a62768c44248c16450ceaa6265bcc378ff575bdd29a8e1142",
+  "labels_sha256": "5ac5137cc68e5e0a4b35c8967917f6168360e39972c2b292254f0dad96b570f6"
+}

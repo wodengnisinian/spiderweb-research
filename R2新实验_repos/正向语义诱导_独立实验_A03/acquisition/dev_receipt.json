@@ -1,0 +1,35 @@
+{
+  "utc": "2026-11-30T13:14:45.775654+00:00",
+  "group": "dev",
+  "totals": {
+    "official_records": 5968,
+    "documents": 161,
+    "questions": 1897,
+    "nodes": 3742
+  },
+  "dates": [
+    "2026-03-02",
+    "2026-03-03",
+    "2026-03-04",
+    "2026-03-05",
+    "2026-03-09",
+    "2026-03-10",
+    "2026-03-11",
+    "2026-03-12",
+    "2026-03-16",
+    "2026-03-17",
+    "2026-03-18",
+    "2026-03-19"
+  ],
+  "exclusions": {
+    "cross_split_answer": 166,
+    "long_verbatim_overlap": 28,
+    "cross_split_question": 26,
+    "small_groups": 87,
+    "short_or_reference_only": 787,
+    "status_or_attachment": 9,
+    "ambiguous_question": 2
+  },
+  "inputs_sha256": "cea4f6d2c60786cd3f8974b5ec5c0048bb7960d0e68ba80788ebcb4fcd1ae6e5",
+  "labels_sha256": "e04a48db82e7f0f2d48ef63b56abb3788811085f30624e4f09faaeb34537b796"
+}

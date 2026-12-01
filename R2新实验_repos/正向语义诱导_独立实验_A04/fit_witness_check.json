@@ -1,0 +1,74 @@
+{
+  "raw_citation_witnesses_verified": 2469,
+  "candidate_nodes_verified": 7874,
+  "nonstandard_nodes": 1,
+  "same_chapter_id_collisions": 2,
+  "chapters_with_nonstandard_or_ambiguous_candidates": [
+    "/us/usc/t25/ch46",
+    "/us/usc/t5/ptiii/sptb/ch35",
+    "/us/usc/t5/ptiii/sptd/ch57"
+  ],
+  "queries_in_these_chapters": 36,
+  "queries_with_nonstandard_source": 1,
+  "queries_with_nonstandard_target": 0,
+  "queries_with_either_nonstandard": 1,
+  "affected_queries": [
+    {
+      "chapter": "/us/usc/t25/ch46",
+      "document": "d9bcf4b4da68a1f665170420",
+      "query": 6,
+      "source": "/us/usc/t25/s1",
+      "target": "/us/usc/t25/s5321",
+      "source_nonstandard": true,
+      "target_nonstandard": false
+    }
+  ],
+  "nonstandard_paths": [
+    {
+      "title": 5,
+      "chapter": "/us/usc/t5/ptiii/sptb/ch35",
+      "identifier": "/us/usc/t5/s3598",
+      "xml_locations": [
+        [
+          [],
+          false
+        ],
+        [
+          [],
+          false
+        ]
+      ]
+    },
+    {
+      "title": 5,
+      "chapter": "/us/usc/t5/ptiii/sptd/ch57",
+      "identifier": "/us/usc/t5/s5757",
+      "xml_locations": [
+        [
+          [],
+          false
+        ],
+        [
+          [],
+          false
+        ]
+      ]
+    },
+    {
+      "title": 25,
+      "chapter": "/us/usc/t25/ch46",
+      "identifier": "/us/usc/t25/s1",
+      "xml_locations": [
+        [
+          [
+            "/us/usc/t25/s5329"
+          ],
+          false
+        ]
+      ]
+    }
+  ],
+  "audit_utc": "2026-11-30T13:56:11.505295+00:00",
+  "chapters": 240,
+  "source_archives": 11
+}

@@ -1,0 +1,27 @@
+{
+  "bank": {
+    "documents_before_filter": 124,
+    "compressed_sha256": "69f7945fbd232efff217fbb9d32d65c723943c54ec6af2169ed2180019cbd41e",
+    "raw_sha256": "d26ea83109e19891b2801ad7ec4bc7cd38762410bf76edf7981e434b95e2b0ee"
+  },
+  "readout": {
+    "documents_before_filter": 39,
+    "compressed_sha256": "dba67a855a88e5c3a5b7cbd0e5b61f2b5c31124209fa545867badb68e90c38d5",
+    "raw_sha256": "0ee8aa2a4150466104ddec382fdaa2c30d69d775cac423665ba1e5390a2cf864"
+  },
+  "dev": {
+    "documents_before_filter": 48,
+    "compressed_sha256": "a9c0d76ea1c5455c3041cf2fb92fccdb0d78d2d2123058af9f20c34e8a1e48e3",
+    "raw_sha256": "0f7631f4d1b2fb3b7dd07ec28c39cf4c4fb7ea9024ed9fad344958d4e766760b"
+  },
+  "confirm_dmv": {
+    "documents_before_filter": 127,
+    "compressed_sha256": "555c6ba024c1bf14f62af5daf61c0483195335a308037f99fd2c3e48c4c5ec1a",
+    "raw_sha256": "75238c6c0801718a98a5e667896bec82bfb1aa30402e940564c059e26ba238c7"
+  },
+  "confirm_student": {
+    "documents_before_filter": 77,
+    "compressed_sha256": "513bea6c9a5b6784953758c66fbf5e12583a4944e6cc2bd35e9cb9fad95dc4bb",
+    "raw_sha256": "7ea5063fc95fdf7c97cf61ec21acac3dec07b03c1daebaa4df72ebe2fbe258a1"
+  }
+}

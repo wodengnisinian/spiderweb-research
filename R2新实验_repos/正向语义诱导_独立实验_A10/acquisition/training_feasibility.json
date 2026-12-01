@@ -1,0 +1,26 @@
+{
+  "utc": "2026-12-01T02:54:11.337640+00:00",
+  "stage": "bank",
+  "probe": true,
+  "documents": 219,
+  "queries": 801,
+  "documents_with_pairs": 172,
+  "documents_with_switches": 156,
+  "pair_categories": {
+    "disjoint": 697,
+    "nested": 94,
+    "identical": 128,
+    "overlap": 49
+  },
+  "queries_with_multiwindow_gold": 794,
+  "counts": {
+    "annotation_offset_verified": 1440,
+    "annotation_not_aligned": 74,
+    "annotation_short": 5,
+    "no_verified_evidence": 24,
+    "annotation_unique_verbatim": 5,
+    "annotation_unique_word_punctuation": 18,
+    "small_document": 3
+  },
+  "input_package_sha": "9bbab3366ea716076883610af99cba8eb45cc54ef56828c9dcbc10ce31db4f88"
+}

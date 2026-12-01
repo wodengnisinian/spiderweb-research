@@ -1,0 +1,1 @@
+{"r2_top1": 0.9918302817145983, "without_pair_top1": 0.8184794925153257, "rotated_dense_top1": 0.5782503474814197, "bm25_top1": 0.41698294359569743, "adding_pair_breaks_correct_top1": 0.0014278083232541878, "adding_pair_fixes_top1": 0.17477861089631913, "pair_unary_within_question_pearson_median": 0.9812392592430115}

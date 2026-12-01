@@ -1,0 +1,60 @@
+{
+  "utc": "2026-12-01T03:22:08.607604+00:00",
+  "phase": "post-score diagnostic, outside gate",
+  "seed": 5801,
+  "articles_sampled": 120,
+  "questions": 432,
+  "eligible_gold_block_instances": 386,
+  "hard_distractor_queries": 432,
+  "results": {
+    "outcome_window_AUC": {
+      "papers": 106,
+      "paper_weighted_mean": 0.7523584905660379,
+      "descriptive_ci": [
+        0.7091971305031446,
+        0.7950864779874214
+      ]
+    },
+    "report_window_AUC": {
+      "papers": 106,
+      "paper_weighted_mean": 0.6069182389937107,
+      "descriptive_ci": [
+        0.5490172955974842,
+        0.6633264544025156
+      ]
+    },
+    "joint_window_AUC": {
+      "papers": 106,
+      "paper_weighted_mean": 0.6569182389937107,
+      "descriptive_ci": [
+        0.5994889937106919,
+        0.7115202437106919
+      ]
+    },
+    "gold_aligned_minus_free": {
+      "papers": 120,
+      "paper_weighted_mean": 0.0006811570010833284,
+      "descriptive_ci": [
+        -0.0038478425636409397,
+        0.004743871503909855
+      ]
+    },
+    "lexical_distractor_aligned_minus_free": {
+      "papers": 120,
+      "paper_weighted_mean": -0.003036431454945264,
+      "descriptive_ci": [
+        -0.008714716782206759,
+        0.0016226214809049002
+      ]
+    },
+    "extra_space_separation": {
+      "papers": 120,
+      "paper_weighted_mean": 0.003717588456028592,
+      "descriptive_ci": [
+        -0.0019692285703079857,
+        0.009486438850565946
+      ]
+    }
+  },
+  "units": "Within a gold block, compare each marked window to each unmarked window, ties=0.5. Average blocks per question, then per paper. Local score difference uses the registered middle threshold before document standardization."
+}

@@ -1,0 +1,28 @@
+2026-12-01T03:08:05.085771+00:00 start numerical
+
+2026-12-01T03:08:09.415132+00:00 end numerical
+2026-12-01T03:08:09.415378+00:00 start acquire_bank
+{'stage': 'bank', 'probe': False, 'documents': 1999, 'queries': 7492, 'documents_with_pairs': 1579, 'documents_with_switches': 1416, 'pair_categories': {'disjoint': 7842, 'nested': 1048, 'identical': 1410, 'overlap': 449}, 'queries_with_multiwindow_gold': 7413}
+2026-12-01T03:08:38.173310+00:00 end acquire_bank
+2026-12-01T03:08:38.173473+00:00 start acquire_readout
+{'stage': 'readout', 'probe': False, 'documents': 612, 'queries': 2280, 'documents_with_pairs': 482, 'documents_with_switches': 429, 'pair_categories': {'identical': 465, 'disjoint': 2216, 'nested': 355, 'overlap': 136}, 'queries_with_multiwindow_gold': 2271}
+2026-12-01T03:09:09.582368+00:00 end acquire_readout
+2026-12-01T03:09:09.582491+00:00 start train
+training vocabulary 16000
+trained report language {'window_samples': 56749, 'positive_windows': 18931, 'iterations': 6, 'warnings': []}
+fit seed 5801 seconds 33.3 R2 coefficients [0.1874925271690477, 0.09342252785494455, 0.09287548093939335]
+fit seed 6029 seconds 34.8 R2 coefficients [0.1748679524791738, 0.09502847186215656, 0.09745367845027306]
+fit seed 6257 seconds 34.3 R2 coefficients [0.18641800601879102, 0.12675978844320637, 0.06735258693996986]
+fit seed 6473 seconds 34.2 R2 coefficients [0.17846290620798805, 0.08702882839173152, 0.08233916962051709]
+fit seed 6719 seconds 35.2 R2 coefficients [0.20943097026766946, 0.10644460031154963, 0.06915256246781518]
+2026-12-01T03:13:32.481404+00:00 end train
+2026-12-01T03:13:32.481636+00:00 start acquire_dev
+{'stage': 'dev', 'probe': False, 'documents': 333, 'queries': 1204, 'documents_with_pairs': 256, 'documents_with_switches': 221, 'pair_categories': {'identical': 237, 'disjoint': 1105, 'nested': 169, 'overlap': 66}, 'queries_with_multiwindow_gold': 1202}
+2026-12-01T03:14:05.252995+00:00 end acquire_dev
+2026-12-01T03:14:05.253230+00:00 start rank_dev
+ranked dev 5
+2026-12-01T03:14:49.107255+00:00 end rank_dev
+2026-12-01T03:14:49.107488+00:00 start assess_dev
+decision dev False {'articles': 333, 'examples': 1204} {'articles': 221, 'examples': 1171}
+2026-12-01T03:14:55.340705+00:00 end assess_dev
+sealed {'dev': False} 65

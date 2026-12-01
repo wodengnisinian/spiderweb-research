@@ -1,0 +1,16 @@
+{
+  "utc": "2026-11-30T13:43:57.166914+00:00",
+  "condition": "before dev acquisition and before model fitting; no previous samples or checkpoints",
+  "files": {
+    "protocol.md": "746e7b5de8282fbe1800b4c930e5c43c7c4e1e9193baff7551669adb2fd9a9bc",
+    "model_spec.md": "e940160465fc6b360a69bf2c592c5cbeb793555225995cc431f6c57c4b397025",
+    "source/corpus.py": "cfc2bc51d585c262d96ee3451605c8234fba14cda41143ec42837ad7c6a9b494",
+    "source/encoding.py": "609e55d439219d23b292243c0881c41e0c977a0418115bf36630d0d10deecafe",
+    "source/model.py": "579b71e328773168c00574e49907fe83fb73609ac4fdc7774c736cfecb06c7ff",
+    "source/pipeline.py": "7b7eb7039cbf2f6d1e7ce1eae08aabbe35d9c7895b97fd480debac2808fc86e2",
+    "source/preflight.py": "5a3312fd2dfe27614266c8d35554805c59966a791e4b92b86e1d7911d07705e9",
+    "source/probe.py": "c5f06d53989a96a72d1d4da50e0b0977ecad202941cd9b7237688a4ffff41924",
+    "source/stats.py": "fa13e28d7be9919c41c479e692463e6d85aecf7635a838ab1e1e43735789ca02",
+    "source/worker.py": "e1e8eb9fdece25b864874d92ef23a258834a0bb090ec0737fb7b39fa9cc864ed"
+  }
+}

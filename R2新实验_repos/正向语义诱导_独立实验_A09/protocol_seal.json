@@ -1,0 +1,17 @@
+{
+  "utc": "2026-12-01T02:20:59.171822+00:00",
+  "files": {
+    "acquisition/fetch_doc2dial.py": "04ea248443fc627bd7608c6aa3221d99563061dae6ab22598cacf442a080554c",
+    "acquisition/pack_domains.py": "c303d07809f8c1ab819496f626de59287b0e48580b1abc65997edba2150b445c",
+    "acquisition/register.py": "46685dbabae5a0896f4d08b820d2c1f112e7d4491d9e7fb7c43931408d6d54dd",
+    "source/collect.py": "fec0c4dadaf002b72c935508c97f91ebfd16fedc1811db0cf342ad8d1dc19cf8",
+    "source/library.py": "7ea29026620ffdd529fc50ea9084051b347644eb9206496c36bcde5aebbd2382",
+    "source/process.py": "63c14029b349a4042932997f151bc6d5e1439927c2f7052eb346d43fcf8cd136",
+    "source/response.py": "a945508fd6f335431915b7c02d0c2c0fbe76d4a9ac131dd7501f6c0ca3b7d6e1",
+    "source/run.py": "46491665230aba0b48faf6284def5cd0ef8fb055b4b651419ffda00cf41211bb",
+    "source/score.py": "842dbda44cd937e31e5d5b8c59d3cda3a7cce0c92515c5f694066e7aac0b2931",
+    "protocol.md": "fcc546096eaaed1fdc81c13d350a534034ae5f7eedfd0eb043b7aeaef5a6db91",
+    "acquisition/source.json": "564cb051fa24b1d57d12e39bdebb0f2bc1f0841565e1d66a4960a1325c0fbc2d",
+    "acquisition/package_hashes.json": "fb8f0f83166305d4154b09be07c791bd6eb7167b2442d10a66021ec6f8d934d4"
+  }
+}

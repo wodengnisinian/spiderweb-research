@@ -1,0 +1,24 @@
+{
+  "utc": "2026-12-01T03:07:13.760568+00:00",
+  "files": {
+    "source/assessment.py": "3a5fce9073f4f81467296fe3e2663302d0d2734d76e9f0f3a17fae63483ad050",
+    "source/collect.py": "02a8e130896366e9d189c2f94798ce4d0ae6b6fc18d1bda7e8be5b5a65a430e5",
+    "source/execute.py": "2ccaf0dd09ef73c1b5da2972976cde78a66cc01902245a57b5b98917d9b8d842",
+    "source/fit_loss.py": "c22df14cf767cd3f5c7e1f8ca154b0f44cfa51dc1ea6788c27b9f542f36cdba2",
+    "source/io_core.py": "26bb2e69fdafe90d2697d6993fbba50783ecc29a1f92799971e0b65c1c2fbcb1",
+    "source/representation.py": "495e4b123e8523c157bfc169a6f3278e0815e5bafa96bc0c78ceedd6712d665f",
+    "source/signatures.py": "0d37a960c7cb6154f53e385a4fd0f67aff5199e465d170fd68fe6b0733e6f2db",
+    "source/text_units.py": "367e98e606642f45f6bdb4c24337c77c25fdbb57cd8b353640350739c25e76dd",
+    "source/worker.py": "adc4ea1dc179fe346b4530045c240d2221ffe69fa2cded24c39efad69fffb9a0",
+    "acquisition/fetch.py": "985d2c724299bb79a284ab1e912da00dc01d73054623501365df3bf16dfb7890",
+    "acquisition/intake.py": "29cc57b51a6fbbd78efb8138d3045d08217f097f54aafb42699e159e57d1d357",
+    "acquisition/register.py": "8d76211bb4c4d1c7d0d4404e57d446cd1844e3614b9adc339cbd879126b081e8",
+    "acquisition/steward.py": "542d95b69ca6468662da2b698307c93022337a89ed94badb568515310b3ce0cb",
+    "protocol.md": "5034e8597575d99b122b6c4a32cae393c0149fe830ae9c46f64ca0d2f5200ffa",
+    "acquisition/case_definition.md": "5a31b38e7d56ba3595f4934d28f891d7381a4e08a176c77178c5d6f6c30ad4ef",
+    "acquisition/source_register.json": "8881b4fb63afe8e33c1df185095c15cfc47c404cc54e8243b8d49bcf28ae0ae6",
+    "acquisition/intake_counts.json": "dfb26bc3b9afe566e248d980689e2f744326cd515c20cf0773a74b5c87eb9471",
+    "acquisition/blind_inventory.json": "34f5109a1131e7b6f41aef79f24b8616e09da18f82991f679dbf252710175275",
+    "acquisition/training_feasibility.json": "e1e97e62f3936c61a826d5257e19cbb7c6ad7df4e0ae4f2f5af7e2347b194ae9"
+  }
+}

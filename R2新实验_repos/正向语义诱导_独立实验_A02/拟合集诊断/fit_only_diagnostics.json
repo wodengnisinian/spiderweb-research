@@ -1,0 +1,126 @@
+{
+  "utc": "2026-11-30T12:52:13.513644+00:00",
+  "scope": "A02 fit only, descriptive post-hoc diagnostic",
+  "fit_documents": 80,
+  "fit_questions": 98,
+  "fit_top1_r2": 0.4125,
+  "fit_top1_bm25": 0.4,
+  "dominated_questions": 22,
+  "document_averaged_monotone_top1_ceiling": 0.78125,
+  "all_seed_wrong_predictions": 290,
+  "errors_with_dominating_competitor": 110,
+  "same_question_gate_rotation_changes_winner": 0.051250000000000004,
+  "mean_gate_total_variation_from_uniform": 0.13911565787159683,
+  "witnesses": [
+    {
+      "fit_id": "rfc-7233",
+      "question_index": 0,
+      "dominant_competitors": 2
+    },
+    {
+      "fit_id": "rfc-2324",
+      "question_index": 1,
+      "dominant_competitors": 2
+    },
+    {
+      "fit_id": "rfc-8764",
+      "question_index": 0,
+      "dominant_competitors": 1
+    },
+    {
+      "fit_id": "rfc-8373",
+      "question_index": 0,
+      "dominant_competitors": 1
+    },
+    {
+      "fit_id": "rfc-8152",
+      "question_index": 0,
+      "dominant_competitors": 12
+    },
+    {
+      "fit_id": "rfc-3455",
+      "question_index": 0,
+      "dominant_competitors": 15
+    },
+    {
+      "fit_id": "rfc-8955",
+      "question_index": 0,
+      "dominant_competitors": 8
+    },
+    {
+      "fit_id": "rfc-4296",
+      "question_index": 0,
+      "dominant_competitors": 2
+    },
+    {
+      "fit_id": "rfc-8773",
+      "question_index": 0,
+      "dominant_competitors": 2
+    },
+    {
+      "fit_id": "rfc-9484",
+      "question_index": 0,
+      "dominant_competitors": 2
+    },
+    {
+      "fit_id": "rfc-5176",
+      "question_index": 0,
+      "dominant_competitors": 1
+    },
+    {
+      "fit_id": "rfc-9110",
+      "question_index": 0,
+      "dominant_competitors": 26
+    },
+    {
+      "fit_id": "rfc-9250",
+      "question_index": 0,
+      "dominant_competitors": 3
+    },
+    {
+      "fit_id": "rfc-7273",
+      "question_index": 1,
+      "dominant_competitors": 3
+    },
+    {
+      "fit_id": "rfc-3986",
+      "question_index": 0,
+      "dominant_competitors": 1
+    },
+    {
+      "fit_id": "rfc-6716",
+      "question_index": 0,
+      "dominant_competitors": 28
+    },
+    {
+      "fit_id": "rfc-2244",
+      "question_index": 0,
+      "dominant_competitors": 1
+    },
+    {
+      "fit_id": "rfc-4025",
+      "question_index": 0,
+      "dominant_competitors": 1
+    },
+    {
+      "fit_id": "rfc-7854",
+      "question_index": 1,
+      "dominant_competitors": 1
+    },
+    {
+      "fit_id": "rfc-5545",
+      "question_index": 0,
+      "dominant_competitors": 5
+    },
+    {
+      "fit_id": "rfc-5545",
+      "question_index": 1,
+      "dominant_competitors": 3
+    },
+    {
+      "fit_id": "rfc-5385",
+      "question_index": 0,
+      "dominant_competitors": 8
+    }
+  ]
+}

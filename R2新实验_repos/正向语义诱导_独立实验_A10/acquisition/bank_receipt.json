@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-01T03:08:34.659156+00:00",
+  "stage": "bank",
+  "probe": false,
+  "documents": 1999,
+  "queries": 7492,
+  "documents_with_pairs": 1579,
+  "documents_with_switches": 1416,
+  "pair_categories": {
+    "disjoint": 7842,
+    "nested": 1048,
+    "identical": 1410,
+    "overlap": 449
+  },
+  "queries_with_multiwindow_gold": 7413,
+  "counts": {
+    "annotation_offset_verified": 13594,
+    "annotation_not_aligned": 825,
+    "annotation_unique_verbatim": 45,
+    "no_verified_evidence": 261,
+    "annotation_unique_word_punctuation": 210,
+    "annotation_short": 39,
+    "small_document": 13
+  },
+  "input_package_sha": "9bbab3366ea716076883610af99cba8eb45cc54ef56828c9dcbc10ce31db4f88",
+  "files": {
+    "input": "5dbe8452f2540b88b5671b95711d9df11fc41a57d139a4eafe7c4e7a71b904fb",
+    "labels": "e324b1c7987ffd3f00aa8bbf924e6c25748b6fe82e810e0bd750be19d8e1154a",
+    "origin": "9381b3e8efeb6977b8ab0ef27826b7b7edd8a066a58b307192c9edeed561a07c"
+  }
+}

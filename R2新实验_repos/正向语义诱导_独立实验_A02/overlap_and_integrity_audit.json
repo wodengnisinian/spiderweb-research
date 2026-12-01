@@ -1,0 +1,27 @@
+{
+  "utc": "2026-11-30T12:50:42.419094+00:00",
+  "overlap": {
+    "fit": {
+      "card": 0,
+      "query": 0,
+      "rfc": 0
+    },
+    "confirm_1": {
+      "card": 0,
+      "query": 0,
+      "rfc": 0
+    },
+    "confirm_2": {
+      "card": 0,
+      "query": 0,
+      "rfc": 0
+    }
+  },
+  "precommit_code_unchanged": true,
+  "checkpoints_unchanged": true,
+  "blind_prediction_seals_verified": [
+    "confirm_1",
+    "confirm_2"
+  ],
+  "fit_documents": 80
+}

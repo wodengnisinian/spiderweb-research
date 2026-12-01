@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-01T01:37:20.289590+00:00",
+  "decisions": {
+    "dev": false
+  },
+  "confirmation_opened": false,
+  "goal_supported_in_round": false,
+  "preregistration_sha256": "21e2079ea5a36ba33c515df324ffe35d9941d2d6d922a3f54afacee876a3c678",
+  "execution_amendment": "attempts/before_threadpool_prewarm/record.json"
+}

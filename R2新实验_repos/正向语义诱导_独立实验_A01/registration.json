@@ -1,0 +1,41 @@
+{
+  "registered_utc": "2026-11-30T12:24:04.873433+00:00",
+  "sources": {
+    "protocol.md": "aea34625ee7217df3b398fc6b265775121dbcdfa2b44607fa14e9049f459105e",
+    "source/assessment.py": "4c525726127975324db6f26989214000b1964721530ee4aaa162da46814ade3a",
+    "source/corpus.py": "04b964897baa9f1d23b5ebd1b4ec18f18bb6e46760dbb88ce8230b35a9af6a4f",
+    "source/experiment.py": "117d60fd2d5bc5cfd5b16e5d2a4235004d5877022bad263f1e76f5569d4c1341",
+    "source/model.py": "66ec33f2c8c0a53c26d05a3f7a4e70b1bcf978423cb505ec0ddfdcd077f8cf7d"
+  },
+  "isolated_python": true,
+  "numpy": "2.2.6",
+  "python": "3.12.3 (main, Mar  3 2026, 12:15:18) [GCC 13.3.0]",
+  "executable": "/usr/bin/python3",
+  "host": "mynbmenxewwpswol-echo-58dd9d75d9-gw2ks",
+  "machine": "x86_64",
+  "system": "linux",
+  "threads": 1,
+  "algorithm": "conditional smooth conjunction A01",
+  "fresh_training": true,
+  "weight_inputs": [],
+  "external_data_inputs": [],
+  "seeds": [
+    101,
+    211,
+    307,
+    401,
+    503
+  ],
+  "epochs": 12,
+  "batch_docs": 16,
+  "learning_rate": 0.008,
+  "resource_limit_seconds": 7200,
+  "resource_limit_bytes": 2147483648,
+  "permitted_library_roots": [
+    "/usr/lib",
+    "/usr/lib",
+    "/tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy",
+    "/tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages/numpy.libs",
+    "/tmp/spiderweb_prospective_20261130_A01_e814a290_lib/packages"
+  ]
+}

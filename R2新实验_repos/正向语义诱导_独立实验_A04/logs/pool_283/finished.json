@@ -1,0 +1,8 @@
+{
+  "seed": 283,
+  "arm": "pool",
+  "parameters": 616900,
+  "initial_hash": "e682df1a5b6f5b4d6856acb1180c8d83160b923a7a17216b706d6ef8f281225d",
+  "reload_equal": true,
+  "utc": "2026-11-30T13:49:45.587221+00:00"
+}

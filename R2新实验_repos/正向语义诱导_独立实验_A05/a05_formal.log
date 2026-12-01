@@ -1,0 +1,25 @@
+2026-11-30T14:14:19.147366+00:00 preflight worker.py
+2026-11-30T14:14:23.146223+00:00 A05 preflight passed Quadro RTX 8000
+2026-11-30T14:14:23.881778+00:00 fit corpus.py
+Traceback (most recent call last):
+  File "/tmp/spiderweb_prospective_20261130_A05_907b813c/source/corpus.py", line 228, in <module>
+    collect(sys.argv[1])
+  File "/tmp/spiderweb_prospective_20261130_A05_907b813c/source/corpus.py", line 198, in collect
+    raw, receipt = download("dev" if stage=="confirm_b" else "train")
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/spiderweb_prospective_20261130_A05_907b813c/source/corpus.py", line 68, in download
+    raise RuntimeError(result.stderr.decode(errors="replace")[-250:])
+RuntimeError: curl: (28) Operation timed out after 180002 milliseconds with 4510946 out of 30288272 bytes received
+
+Traceback (most recent call last):
+  File "/tmp/spiderweb_prospective_20261130_A05_907b813c/source/pipeline.py", line 83, in <module>
+    main()
+  File "/tmp/spiderweb_prospective_20261130_A05_907b813c/source/pipeline.py", line 51, in main
+    collect("fit")
+  File "/tmp/spiderweb_prospective_20261130_A05_907b813c/source/pipeline.py", line 41, in collect
+    phase("corpus.py",stage)
+  File "/tmp/spiderweb_prospective_20261130_A05_907b813c/source/pipeline.py", line 37, in phase
+    subprocess.run([exe,"-I","-B","-u","-X","utf8",str(ROOT/"source"/script),stage],check=True,cwd=ROOT)
+  File "/data/miniconda/envs/torch/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/usr/bin/python3', '-I', '-B', '-u', '-X', 'utf8', '/tmp/spiderweb_prospective_20261130_A05_907b813c/source/corpus.py', 'fit']' returned non-zero exit status 1.

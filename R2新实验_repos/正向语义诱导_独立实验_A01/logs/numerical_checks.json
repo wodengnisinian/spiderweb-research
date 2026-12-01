@@ -1,0 +1,19 @@
+{
+  "pool": {
+    "max_abs_gradient_error": 1.7934129875607496e-11,
+    "node_permutation": true
+  },
+  "uniform_multi": {
+    "max_abs_gradient_error": 2.6957214238620963e-11,
+    "node_permutation": true
+  },
+  "weighted": {
+    "max_abs_gradient_error": 2.6746882486605728e-11,
+    "node_permutation": true
+  },
+  "r2": {
+    "max_abs_gradient_error": 2.3581275820916403e-11,
+    "node_permutation": true
+  },
+  "pool_factorization_error": 6.938893903907228e-17
+}

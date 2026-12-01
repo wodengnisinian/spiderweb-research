@@ -1,0 +1,21 @@
+{
+  "utc": "2026-12-01T02:07:55.584776+00:00",
+  "url": "https://doc2dial.github.io/file/doc2dial_v1.0.1.zip",
+  "raw_bytes": 6221970,
+  "raw_sha256": "94499fa5259f69018d2458cb948552e7a05f424711a95a562bb9e816a515dc23",
+  "members": {
+    "docs": {
+      "member": "doc2dial_doc.json",
+      "bytes": 46216432,
+      "sha256": "547ed8ee5bfd7babdadfb6246b1b3fc5fa107a4abdef972bc63c9b717000f56f",
+      "gzip_sha256": "c7e0e27786b9412ed0f640b7d3f6d0769910abccba9f9272145fca905edeeac8"
+    },
+    "dialogue": {
+      "member": "doc2dial_dial_train.json",
+      "bytes": 29657809,
+      "sha256": "c5e66816b28137ae4ba82e310cdc691b7608b123eda23f1f8f7021f3df8a4dff",
+      "gzip_sha256": "b0d9bdee43f76e1df7a3dd0dda0adb733058d8abe18c1f1ac60f46a72fa041a4"
+    }
+  },
+  "scope": "original training dialogues only, prospectively partitioned by source document"
+}

@@ -1,0 +1,13 @@
+{
+  "archive_sha256": "413023d22c5784453fb51214343aa96102c359fa46f35b5dee84a95c31f0408a",
+  "remote_root": "/tmp/spiderweb_prospective_20261130_A02_b31d6972",
+  "files": [
+    "scoring_registration.json",
+    "fit_logs.json",
+    "fit_access_audit.json",
+    "checkpoint_seal.json",
+    "checkpoints",
+    "fit_console.log",
+    "fit_exit.txt"
+  ]
+}

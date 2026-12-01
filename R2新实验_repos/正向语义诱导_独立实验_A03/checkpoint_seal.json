@@ -1,0 +1,35 @@
+{
+  "utc": "2026-11-30T13:13:34.606454+00:00",
+  "code": {
+    "protocol.md": "44d328b9f2b3565b510299a138316e85ef03ec53c51f3bb1cd92531f339ebbce",
+    "source/collect.py": "20f758b8d9cae90b9054e4b529388d8a57043191f77841cb33aab6fd31dc6bc2",
+    "source/evaluate.py": "33ef68e9c99ec49205e72457ab8e8eeaf7b3a0cf717303e4819536400745cf47",
+    "source/features.py": "15fd29185f461cb1b7dd9cb0c076523e36f363fe8a94c33163864819a981300a",
+    "source/pipeline.py": "44c37a693153d2da8af7440700e6cee9936ffc589e86bb6a193961bd130b4b01",
+    "source/run.py": "62c2f2fca5e1b0f2ac854e239f957dc1e32e012313259fc1af4a40e81c4d8dc7"
+  },
+  "fit_data": {
+    "inputs.jsonl": "03fee7a0f7dcc5853c30edf97abfa4bed769724b7166b4a94c2d4d973f227003",
+    "labels.jsonl": "a8ac59ffd699e2b230ed1c5fed2def43f34c6787d13044ac2fb28f665b3059b5"
+  },
+  "weights": {
+    "association.json.gz": "c46b5e24cb2fa833683df79c92be99ceca904c56c5df6c25e173de365477d6f1",
+    "heads.json": "33b1364dcccbc57937acdc6e89267c380047a28d12853ca21657e6cdc6cf73f8"
+  },
+  "fit_dates": 32,
+  "fit_docs": 341,
+  "fit_questions": 3966,
+  "seeds": [
+    73,
+    191,
+    281,
+    397,
+    509
+  ],
+  "readouts": 35,
+  "reloaded_equal": true,
+  "python": "3.12.3 (main, Mar  3 2026, 12:15:18) [GCC 13.3.0]",
+  "numpy": "2.2.6",
+  "hostname": "mynbmenxewwpswol-echo-58dd9d75d9-gw2ks",
+  "cross_fitting": "alternating unique fit dates; each training feature uses the opposite dates' true and null association tables"
+}

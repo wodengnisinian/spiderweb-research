@@ -1,0 +1,8 @@
+/tmp/spiderweb_prospective_20261201_A07_e591a37c/source/retrieval.py:71: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  test = torch.eye(2, dtype=torch.float32, device="cuda").to_sparse_csr()
+prewarmed runtime {'device': 'cuda', 'runtime': {'torch': '2.10.0+cu128', 'cuda_build': '12.8', 'gpu': 'Quadro RTX 8000'}, 'fallback': '', 'project_calls': 0, 'peak_cuda_bytes': 6144}
+fit seed 1091 lambda R2 0.28635 seconds 17.52
+fit seed 1289 lambda R2 0.27898 seconds 12.24
+fit seed 1451 lambda R2 0.31731 seconds 12.22
+fit seed 1697 lambda R2 0.29562 seconds 12.02
+fit seed 1879 lambda R2 0.32132 seconds 12.02

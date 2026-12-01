@@ -1,0 +1,34 @@
+{
+  "utc": "2026-11-30T14:57:27.880457+00:00",
+  "math": {
+    "minimum_partial_derivative": 0.35,
+    "unsorted_evidence_label_invariant": true,
+    "candidate_permutation_equivariant": true,
+    "strict_top_two_separation_example": [
+      [
+        0.14,
+        0.31,
+        0.55
+      ],
+      [
+        0.675,
+        0.31,
+        0.015
+      ]
+    ]
+  },
+  "same_initialization": true,
+  "gradients": {
+    "pool": 0.9070906043052673,
+    "maxsim": 0.9236252307891846,
+    "flat": 0.8793216943740845,
+    "mixture": 0.9054607152938843,
+    "noassign": 0.8463191986083984,
+    "lex_only": 0.8382039666175842,
+    "r2": 0.8502741456031799
+  },
+  "toy_label_swap_and_node_permutation_checked": true,
+  "gpu": "Quadro RTX 8000",
+  "torch": "2.10.0+cu128",
+  "registration": "00dabcc5fa8f4df3960022aaac79825155904a3c9b78a56723e884b5d6dd8285"
+}

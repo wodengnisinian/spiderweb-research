@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-01T03:08:08.726800+00:00",
+  "checks": {
+    "positive_derivative": true,
+    "coincident_matches_distinguished": true,
+    "joint_window_permutation": true,
+    "candidate_permutation": true,
+    "short_block_slot_alignment": true,
+    "zero_residual": true,
+    "analytic_gradient": 1.745048550105821e-12
+  },
+  "access": {
+    "role": "selftest",
+    "stage": "",
+    "research_files": {},
+    "refused": []
+  }
+}

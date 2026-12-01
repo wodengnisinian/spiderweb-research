@@ -1,0 +1,26 @@
+2026-12-01T02:21:40.108540+00:00 start math
+
+2026-12-01T02:21:44.338042+00:00 end math
+2026-12-01T02:21:44.338169+00:00 start acquire_bank
+bank 107 3221
+2026-12-01T02:21:45.004918+00:00 end acquire_bank
+2026-12-01T02:21:45.005189+00:00 start acquire_readout
+readout 33 896
+2026-12-01T02:21:45.471521+00:00 end acquire_readout
+2026-12-01T02:21:45.471748+00:00 start train
+seed 4421 kkt 4.378757467726757e-09 R2 coefficient [0.1916605008812259]
+seed 4591 kkt 4.650641094450236e-09 R2 coefficient [0.15398629373400163]
+seed 4759 kkt 5.787061718720565e-09 R2 coefficient [0.19803253723322875]
+seed 4931 kkt 8.405417847856533e-08 R2 coefficient [0.16506585981509597]
+seed 5101 kkt 1.1836619406846438e-08 R2 coefficient [0.18455959453392726]
+2026-12-01T02:22:08.557653+00:00 end train
+2026-12-01T02:22:08.557769+00:00 start acquire_dev
+dev 27 700
+2026-12-01T02:22:09.023548+00:00 end acquire_dev
+2026-12-01T02:22:09.023771+00:00 start rank_dev
+dev sealed 5
+2026-12-01T02:22:17.212690+00:00 end rank_dev
+2026-12-01T02:22:17.212810+00:00 start score_dev
+dev {'documents': 27, 'questions': 700} {'coverage': False, 'core_bm25': False, 'core_base': False, 'core_pool': False, 'core_maxsim': False, 'core_reuse': False, 'general': False, 'neutral': True, 'wrong_history': False, 'same_body': False}
+2026-12-01T02:22:18.330403+00:00 end score_dev
+sealed {'dev': False} 57

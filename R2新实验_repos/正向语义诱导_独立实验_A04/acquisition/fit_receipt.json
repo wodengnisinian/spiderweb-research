@@ -1,0 +1,115 @@
+{
+  "utc": "2026-11-30T13:37:13.010420+00:00",
+  "split": "fit",
+  "documents": 240,
+  "queries": 2469,
+  "sections": 7874,
+  "by_title": {
+    "5": 15,
+    "7": 29,
+    "12": 29,
+    "15": 28,
+    "16": 28,
+    "20": 23,
+    "25": 21,
+    "29": 13,
+    "42": 28,
+    "49": 26
+  },
+  "reasons": {
+    "copied_10gram": 584,
+    "repeated_body": 32
+  },
+  "sources": [
+    {
+      "title": 5,
+      "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc05@119-149.zip",
+      "zip_sha256": "3e742d0400b7f80429955a804face5bfb03ff1c01b66d6c89a5aef4e29ebeeea",
+      "release": "119-149",
+      "eligible_by_size": 35,
+      "substantive_sections": 1068
+    },
+    {
+      "title": 7,
+      "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc07@119-149.zip",
+      "zip_sha256": "043e7d512202bcd7886d42cd12f32716ec3d4a96b46579f50bcc8f26b2adfc88",
+      "release": "119-149",
+      "eligible_by_size": 68,
+      "substantive_sections": 2321
+    },
+    {
+      "title": 12,
+      "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc12@119-149.zip",
+      "zip_sha256": "f29fe9f8313722853cebe2285843af39e88d7718cb7db4e062d53a4edb4cb734",
+      "release": "119-149",
+      "eligible_by_size": 37,
+      "substantive_sections": 1608
+    },
+    {
+      "title": 15,
+      "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc15@119-149.zip",
+      "zip_sha256": "ae57e034c8085d2afc65a847f8128b04b7638b84dea2366fa02eaa29fcba4ea2",
+      "release": "119-149",
+      "eligible_by_size": 79,
+      "substantive_sections": 2391
+    },
+    {
+      "title": 16,
+      "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc16@119-149.zip",
+      "zip_sha256": "f3abf814320d97feee8b317514b63f2d9eb9cc131321966053a171126f4a394b",
+      "release": "119-149",
+      "eligible_by_size": 81,
+      "substantive_sections": 4233
+    },
+    {
+      "title": 20,
+      "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc20@119-149.zip",
+      "zip_sha256": "95aa7f01368a0bef1e0335c1b5508ea1b3bd147810ceaed585e3ab935b1e959c",
+      "release": "119-149",
+      "eligible_by_size": 27,
+      "substantive_sections": 1484
+    },
+    {
+      "title": 25,
+      "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc25@119-149.zip",
+      "zip_sha256": "697d2668c302489878d03a5d0e221a45e50780def13735648f3739ab238342d5",
+      "release": "119-149",
+      "eligible_by_size": 37,
+      "substantive_sections": 1119
+    },
+    {
+      "title": 26,
+      "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc26@119-149.zip",
+      "zip_sha256": "80b4d2335a6246cf399cf6a61b57002797acbb700179210b4e4546ab2d099909",
+      "release": "119-149",
+      "eligible_by_size": 32,
+      "substantive_sections": 1837
+    },
+    {
+      "title": 29,
+      "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc29@119-149.zip",
+      "zip_sha256": "612fb280feb76769a10977642c09cc8aab7e285dcc746565d0bf2d9e3ba7c306",
+      "release": "119-149",
+      "eligible_by_size": 16,
+      "substantive_sections": 688
+    },
+    {
+      "title": 42,
+      "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc42@119-149.zip",
+      "zip_sha256": "af6d7dffd6f52f953e43c247631cf2248bfb2bd934606d8ff1ed4f1fa69b6830",
+      "release": "119-149",
+      "eligible_by_size": 88,
+      "substantive_sections": 6444
+    },
+    {
+      "title": 49,
+      "url": "https://uscode.house.gov/download/releasepoints/us/pl/119/149/xml_usc49@119-149.zip",
+      "zip_sha256": "8b77a0892d0c9541d15a23613a7b5fd9e88e78402ef0ea4041fda25eaf20ded3",
+      "release": "119-149",
+      "eligible_by_size": 49,
+      "substantive_sections": 1283
+    }
+  ],
+  "inputs": "041e116c87de47c07b87660d3d448a4a26a14dc4cde0a55f91e92220ebaec099",
+  "labels": "e410b4de88297f61ef095d880b431ed9d92e290a2fb6d2ab3dc25360f6686ba3"
+}

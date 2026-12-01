@@ -1,0 +1,510 @@
+{
+  "utc": "2026-12-01T03:36:07.490373+00:00",
+  "rows_selected_on_cross_device_disagreement": 14,
+  "matching_registered_full_order": {
+    "windows_cpu": 0,
+    "linux_cpu": 4,
+    "linux_gpu": 14
+  },
+  "pairwise_max_over_selected_rows": {
+    "windows_cpu__linux_gpu": {
+      "max_raw_window_response_delta_all_queries": 6.705522537231445e-08,
+      "max_raw_block_response_delta_all_queries": 6.705522537231445e-08,
+      "max_window_percentile_delta_all_queries": 0.0028818443804035088,
+      "max_block_percentile_delta_all_queries": 0.004347826086956497,
+      "max_final_score_delta_this_query": 0.003438070110226843
+    },
+    "linux_cpu__linux_gpu": {
+      "max_raw_window_response_delta_all_queries": 7.450580596923828e-08,
+      "max_raw_block_response_delta_all_queries": 7.450580596923828e-08,
+      "max_window_percentile_delta_all_queries": 0.0028818443804035088,
+      "max_block_percentile_delta_all_queries": 0.004347826086956497,
+      "max_final_score_delta_this_query": 0.0034380562973789774
+    },
+    "linux_cpu__windows_cpu": {
+      "max_raw_window_response_delta_all_queries": 5.960464477539063e-08,
+      "max_raw_block_response_delta_all_queries": 5.960464477539063e-08,
+      "max_window_percentile_delta_all_queries": 0.0002868617326449163,
+      "max_block_percentile_delta_all_queries": 0.0,
+      "max_final_score_delta_this_query": 3.1678503586984874e-07
+    }
+  },
+  "rows": [
+    {
+      "article": "18fe3959b231e0e55f635cd0",
+      "method": "rotate",
+      "seed": 5801,
+      "query": 0,
+      "matches_seal": {
+        "windows_cpu": false,
+        "linux_cpu": false,
+        "linux_gpu": true
+      },
+      "pairwise": {
+        "windows_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 5.960464477539063e-08,
+          "max_raw_block_response_delta_all_queries": 3.3527612686157227e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.004347826086956497,
+          "max_final_score_delta_this_query": 0.001633177188753443
+        },
+        "linux_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 5.960464477539063e-08,
+          "max_raw_block_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.004347826086956497,
+          "max_final_score_delta_this_query": 0.001633227426448336
+        },
+        "linux_cpu__windows_cpu": {
+          "max_raw_window_response_delta_all_queries": 5.960464477539063e-08,
+          "max_raw_block_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 8.402701956455871e-08
+        }
+      }
+    },
+    {
+      "article": "cdad59af1b5149e2cf299fbf",
+      "method": "donor",
+      "seed": 5801,
+      "query": 1,
+      "matches_seal": {
+        "windows_cpu": false,
+        "linux_cpu": true,
+        "linux_gpu": true
+      },
+      "pairwise": {
+        "windows_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_raw_block_response_delta_all_queries": 1.862645149230957e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 2.3450508823685823e-07
+        },
+        "linux_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_raw_block_response_delta_all_queries": 1.4901161193847656e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 1.514304193150906e-07
+        },
+        "linux_cpu__windows_cpu": {
+          "max_raw_window_response_delta_all_queries": 1.4901161193847656e-08,
+          "max_raw_block_response_delta_all_queries": 1.4901161193847656e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 2.880179215125622e-07
+        }
+      }
+    },
+    {
+      "article": "8aef6cdc06a0e531bd0cd322",
+      "method": "r2",
+      "seed": 6029,
+      "query": 1,
+      "matches_seal": {
+        "windows_cpu": false,
+        "linux_cpu": false,
+        "linux_gpu": true
+      },
+      "pairwise": {
+        "windows_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 6.705522537231445e-08,
+          "max_raw_block_response_delta_all_queries": 6.705522537231445e-08,
+          "max_window_percentile_delta_all_queries": 0.0028818443804035088,
+          "max_block_percentile_delta_all_queries": 0.0028818443804034533,
+          "max_final_score_delta_this_query": 0.0034272589674130827
+        },
+        "linux_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 7.450580596923828e-08,
+          "max_raw_block_response_delta_all_queries": 7.450580596923828e-08,
+          "max_window_percentile_delta_all_queries": 0.0028818443804035088,
+          "max_block_percentile_delta_all_queries": 0.0028818443804034533,
+          "max_final_score_delta_this_query": 0.0034272451545362403
+        },
+        "linux_cpu__windows_cpu": {
+          "max_raw_window_response_delta_all_queries": 1.4901161193847656e-08,
+          "max_raw_block_response_delta_all_queries": 7.450580596923828e-09,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 6.63669250666743e-08
+        }
+      }
+    },
+    {
+      "article": "8aef6cdc06a0e531bd0cd322",
+      "method": "rotate",
+      "seed": 6029,
+      "query": 1,
+      "matches_seal": {
+        "windows_cpu": false,
+        "linux_cpu": false,
+        "linux_gpu": true
+      },
+      "pairwise": {
+        "windows_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 6.705522537231445e-08,
+          "max_raw_block_response_delta_all_queries": 6.705522537231445e-08,
+          "max_window_percentile_delta_all_queries": 0.0028818443804035088,
+          "max_block_percentile_delta_all_queries": 0.0028818443804034533,
+          "max_final_score_delta_this_query": 0.003438070110226843
+        },
+        "linux_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 7.450580596923828e-08,
+          "max_raw_block_response_delta_all_queries": 7.450580596923828e-08,
+          "max_window_percentile_delta_all_queries": 0.0028818443804035088,
+          "max_block_percentile_delta_all_queries": 0.0028818443804034533,
+          "max_final_score_delta_this_query": 0.0034380562973789774
+        },
+        "linux_cpu__windows_cpu": {
+          "max_raw_window_response_delta_all_queries": 1.4901161193847656e-08,
+          "max_raw_block_response_delta_all_queries": 7.450580596923828e-09,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 6.636700924933514e-08
+        }
+      }
+    },
+    {
+      "article": "8aef6cdc06a0e531bd0cd322",
+      "method": "same_independent",
+      "seed": 6029,
+      "query": 1,
+      "matches_seal": {
+        "windows_cpu": false,
+        "linux_cpu": false,
+        "linux_gpu": true
+      },
+      "pairwise": {
+        "windows_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 6.705522537231445e-08,
+          "max_raw_block_response_delta_all_queries": 6.705522537231445e-08,
+          "max_window_percentile_delta_all_queries": 0.0028818443804035088,
+          "max_block_percentile_delta_all_queries": 0.0028818443804034533,
+          "max_final_score_delta_this_query": 0.0034328435708131377
+        },
+        "linux_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 7.450580596923828e-08,
+          "max_raw_block_response_delta_all_queries": 7.450580596923828e-08,
+          "max_window_percentile_delta_all_queries": 0.0028818443804035088,
+          "max_block_percentile_delta_all_queries": 0.0028818443804034533,
+          "max_final_score_delta_this_query": 0.0034328297579532263
+        },
+        "linux_cpu__windows_cpu": {
+          "max_raw_window_response_delta_all_queries": 1.4901161193847656e-08,
+          "max_raw_block_response_delta_all_queries": 7.450580596923828e-09,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 6.636696855966129e-08
+        }
+      }
+    },
+    {
+      "article": "820d3b28843325bfdeff458a",
+      "method": "independent",
+      "seed": 6257,
+      "query": 1,
+      "matches_seal": {
+        "windows_cpu": false,
+        "linux_cpu": true,
+        "linux_gpu": true
+      },
+      "pairwise": {
+        "windows_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 5.960464477539063e-08,
+          "max_raw_block_response_delta_all_queries": 5.960464477539063e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 4.405467155521592e-07
+        },
+        "linux_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 5.960464477539063e-08,
+          "max_raw_block_response_delta_all_queries": 5.960464477539063e-08,
+          "max_window_percentile_delta_all_queries": 0.0002868617326449163,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 2.4011517096855783e-07
+        },
+        "linux_cpu__windows_cpu": {
+          "max_raw_window_response_delta_all_queries": 5.960464477539063e-08,
+          "max_raw_block_response_delta_all_queries": 5.960464477539063e-08,
+          "max_window_percentile_delta_all_queries": 0.0002868617326449163,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 3.1678503586984874e-07
+        }
+      }
+    },
+    {
+      "article": "9f333717dc5691a0ce32258a",
+      "method": "maxsim",
+      "seed": 6257,
+      "query": 0,
+      "matches_seal": {
+        "windows_cpu": false,
+        "linux_cpu": false,
+        "linux_gpu": true
+      },
+      "pairwise": {
+        "windows_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_raw_block_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_window_percentile_delta_all_queries": 0.0007122507122506727,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 0.00025762304766030475
+        },
+        "linux_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_raw_block_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_window_percentile_delta_all_queries": 0.0007122507122506727,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 0.00025762304766030475
+        },
+        "linux_cpu__windows_cpu": {
+          "max_raw_window_response_delta_all_queries": 0.0,
+          "max_raw_block_response_delta_all_queries": 0.0,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 0.0
+        }
+      }
+    },
+    {
+      "article": "58f153df9d999c117a57a5ee",
+      "method": "independent",
+      "seed": 6257,
+      "query": 2,
+      "matches_seal": {
+        "windows_cpu": false,
+        "linux_cpu": false,
+        "linux_gpu": true
+      },
+      "pairwise": {
+        "windows_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 5.960464477539063e-08,
+          "max_raw_block_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 1.004978086305286e-07
+        },
+        "linux_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 5.960464477539063e-08,
+          "max_raw_block_response_delta_all_queries": 5.960464477539063e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 1.1253086995566264e-07
+        },
+        "linux_cpu__windows_cpu": {
+          "max_raw_window_response_delta_all_queries": 5.960464477539063e-08,
+          "max_raw_block_response_delta_all_queries": 5.960464477539063e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 1.265220284096813e-07
+        }
+      }
+    },
+    {
+      "article": "3fc45c06b1f6486011bb8e5e",
+      "method": "base",
+      "seed": 6473,
+      "query": 5,
+      "matches_seal": {
+        "windows_cpu": false,
+        "linux_cpu": false,
+        "linux_gpu": true
+      },
+      "pairwise": {
+        "windows_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_raw_block_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 1.41810200027237e-07
+        },
+        "linux_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_raw_block_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 1.41810200027237e-07
+        },
+        "linux_cpu__windows_cpu": {
+          "max_raw_window_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_raw_block_response_delta_all_queries": 1.4901161193847656e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 0.0
+        }
+      }
+    },
+    {
+      "article": "f01a0e0a1d5c90198345e0f9",
+      "method": "donor",
+      "seed": 6473,
+      "query": 3,
+      "matches_seal": {
+        "windows_cpu": false,
+        "linux_cpu": true,
+        "linux_gpu": true
+      },
+      "pairwise": {
+        "windows_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_raw_block_response_delta_all_queries": 1.4901161193847656e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 1.3535504495010287e-07
+        },
+        "linux_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_raw_block_response_delta_all_queries": 9.313225746154785e-09,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 1.207481434839508e-07
+        },
+        "linux_cpu__windows_cpu": {
+          "max_raw_window_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_raw_block_response_delta_all_queries": 1.4901161193847656e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 1.384763335110506e-07
+        }
+      }
+    },
+    {
+      "article": "a1b343476c08065681ab0ec9",
+      "method": "r2",
+      "seed": 6473,
+      "query": 1,
+      "matches_seal": {
+        "windows_cpu": false,
+        "linux_cpu": false,
+        "linux_gpu": true
+      },
+      "pairwise": {
+        "windows_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_raw_block_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 2.4648030105822727e-07
+        },
+        "linux_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_raw_block_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 2.4648030105822727e-07
+        },
+        "linux_cpu__windows_cpu": {
+          "max_raw_window_response_delta_all_queries": 0.0,
+          "max_raw_block_response_delta_all_queries": 0.0,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 8.881784197001252e-16
+        }
+      }
+    },
+    {
+      "article": "1c2c50a76744f99839db4af7",
+      "method": "local_sum",
+      "seed": 6473,
+      "query": 0,
+      "matches_seal": {
+        "windows_cpu": false,
+        "linux_cpu": false,
+        "linux_gpu": true
+      },
+      "pairwise": {
+        "windows_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_raw_block_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 1.3241401131125485e-07
+        },
+        "linux_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_raw_block_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 1.3243295882148232e-07
+        },
+        "linux_cpu__windows_cpu": {
+          "max_raw_window_response_delta_all_queries": 1.4901161193847656e-08,
+          "max_raw_block_response_delta_all_queries": 1.4901161193847656e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 1.4483437782430997e-09
+        }
+      }
+    },
+    {
+      "article": "6d211544c88ad5c15f073f6e",
+      "method": "pool",
+      "seed": 6719,
+      "query": 2,
+      "matches_seal": {
+        "windows_cpu": false,
+        "linux_cpu": true,
+        "linux_gpu": true
+      },
+      "pairwise": {
+        "windows_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_raw_block_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 9.435338377272728e-08
+        },
+        "linux_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_raw_block_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 1.8000443979815373e-07
+        },
+        "linux_cpu__windows_cpu": {
+          "max_raw_window_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_raw_block_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 2.0742925066485896e-07
+        }
+      }
+    },
+    {
+      "article": "cfe709f1f01cbd283793460d",
+      "method": "pool",
+      "seed": 6719,
+      "query": 0,
+      "matches_seal": {
+        "windows_cpu": false,
+        "linux_cpu": false,
+        "linux_gpu": true
+      },
+      "pairwise": {
+        "windows_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 5.960464477539063e-08,
+          "max_raw_block_response_delta_all_queries": 5.960464477539063e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 4.0107229004604505e-07
+        },
+        "linux_cpu__linux_gpu": {
+          "max_raw_window_response_delta_all_queries": 5.960464477539063e-08,
+          "max_raw_block_response_delta_all_queries": 5.960464477539063e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 4.0107229004604505e-07
+        },
+        "linux_cpu__windows_cpu": {
+          "max_raw_window_response_delta_all_queries": 2.9802322387695312e-08,
+          "max_raw_block_response_delta_all_queries": 2.2351741790771484e-08,
+          "max_window_percentile_delta_all_queries": 0.0,
+          "max_block_percentile_delta_all_queries": 0.0,
+          "max_final_score_delta_this_query": 0.0
+        }
+      }
+    }
+  ]
+}

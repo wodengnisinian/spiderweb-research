@@ -1,0 +1,154 @@
+{
+  "utc": "2026-12-01T01:53:21.807132+00:00",
+  "seconds": 26.067265724763274,
+  "seed_info": [
+    {
+      "seed": 2311,
+      "seconds": 2.9627474560402334,
+      "reload_max_error": 1.0408321948762733e-06,
+      "parameters": {
+        "beta": [
+          0.6576607817955348,
+          1.0
+        ],
+        "lambda": {
+          "pool": 0.17563573829656787,
+          "maxsim": 0.5994509491343155,
+          "free": 0.6201495246991204,
+          "hard": 0.6790014965531008,
+          "r2": 0.6258508106923223
+        }
+      }
+    },
+    {
+      "seed": 2539,
+      "seconds": 2.925390549004078,
+      "reload_max_error": 6.54261784416299e-07,
+      "parameters": {
+        "beta": [
+          0.6573091910631376,
+          1.0
+        ],
+        "lambda": {
+          "pool": 0.14639684079442206,
+          "maxsim": 0.5656420394964641,
+          "free": 0.5736073557781058,
+          "hard": 0.6181181918647477,
+          "r2": 0.5791089810776714
+        }
+      }
+    },
+    {
+      "seed": 2767,
+      "seconds": 2.928912764880806,
+      "reload_max_error": 1.374201058612634e-06,
+      "parameters": {
+        "beta": [
+          0.6582559225965868,
+          1.0
+        ],
+        "lambda": {
+          "pool": 0.174234220999078,
+          "maxsim": 0.5593153001471937,
+          "free": 0.6191178839039732,
+          "hard": 0.6174013328707681,
+          "r2": 0.6201908634334287
+        }
+      }
+    },
+    {
+      "seed": 2999,
+      "seconds": 2.918314198963344,
+      "reload_max_error": 7.391943237511356e-07,
+      "parameters": {
+        "beta": [
+          0.6592789346889637,
+          1.0
+        ],
+        "lambda": {
+          "pool": 0.148441635784039,
+          "maxsim": 0.49074693166373395,
+          "free": 0.6073954146766231,
+          "hard": 0.5662900206070899,
+          "r2": 0.61166432441708
+        }
+      }
+    },
+    {
+      "seed": 3203,
+      "seconds": 2.913144332356751,
+      "reload_max_error": 1.4423817402686723e-06,
+      "parameters": {
+        "beta": [
+          0.6549949501763478,
+          1.0
+        ],
+        "lambda": {
+          "pool": 0.16157700970197875,
+          "maxsim": 0.5148974553564482,
+          "free": 0.5920628307056431,
+          "hard": 0.5855232752881051,
+          "r2": 0.5936110773829094
+        }
+      }
+    }
+  ],
+  "compute": {
+    "device": "Quadro RTX 8000",
+    "calls": 2120,
+    "torch": "2.10.0+cu128",
+    "peak_cuda_allocated": 4577792
+  },
+  "vocabulary": 7000,
+  "training_pairs": 1267,
+  "supervised_rank": 40,
+  "versions": {
+    "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Mar 19 2026, 20:20:58) [GCC 14.3.0]",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "sklearn": "1.8.0"
+  },
+  "files": {
+    "2311.json": "7e18a702e3794ef198283c9b12ba155be0f6ab7c35eabbc22bc438f0ce4f1e1f",
+    "2311.npz": "8738e50dd6a71a2a29ef71dd0a054f927790809ff28679b906f782f77452047f",
+    "2539.json": "14f5bdcecd687aa2637a3e888563b2d69764b5b9bc919cc1c6c3d3f43aff9174",
+    "2539.npz": "1de2168913d24916f1160ac2d6b0c3a48d572bca4777598bb3fddbc81c4d5410",
+    "2767.json": "1c462c019e1ed1441be83248316d5d41f89744a55c1afd1d7956c1d3c0887865",
+    "2767.npz": "7c7107ee955a46052f7c1ac9fed736db7541ccc265dd52b9d5aa0d9d8b8e2b72",
+    "2999.json": "413853308944ee061bc7467e9ee00ed32de4e9fbb12b5b1f48d1270defd3bf65",
+    "2999.npz": "628c62f8dc05f8e0008c286e31f6fd42d75974a84d4d6cae669be0d55260605e",
+    "3203.json": "c9a3e7b041144b1351977c649737ae6eabd6a36d64a710964dfe645e8d9faa87",
+    "3203.npz": "86f1d67497d77c4e77ac48bbd4d6d86e5f02428662a8246f8d4f3f0cb2fdb7be",
+    "idf.npz": "874495dbefc3f706f4cdfe256c4f7d3c9f656e68b1488b54f5b78d404be53ffe",
+    "words.jsonl.gz": "3da98d221b4dcb0ba2a7003916fe70b4287ccf4f0e3db17a800657d06570d1c7"
+  },
+  "access": {
+    "phase": "train",
+    "stage": "",
+    "files": {
+      "samples/bank/visible.jsonl.gz": 1,
+      "samples/bank/gold.jsonl.gz": 1,
+      "samples/readout/visible.jsonl.gz": 1,
+      "samples/readout/gold.jsonl.gz": 1,
+      "weights/words.jsonl.gz.writing": 1,
+      "weights/idf.npz": 7,
+      "weights/2311.json.writing": 1,
+      "weights/2311.npz": 3,
+      "weights/words.jsonl.gz": 6,
+      "weights/2311.json": 2,
+      "weights/2539.json.writing": 1,
+      "weights/2539.npz": 3,
+      "weights/2539.json": 2,
+      "weights/2767.json.writing": 1,
+      "weights/2767.npz": 3,
+      "weights/2767.json": 2,
+      "weights/2999.json.writing": 1,
+      "weights/2999.npz": 3,
+      "weights/2999.json": 2,
+      "weights/3203.json.writing": 1,
+      "weights/3203.npz": 3,
+      "weights/3203.json": 2
+    },
+    "refused": []
+  }
+}

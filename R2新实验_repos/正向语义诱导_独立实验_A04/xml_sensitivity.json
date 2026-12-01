@@ -1,0 +1,30 @@
+{
+  "kind": "posthoc XML provenance sensitivity on archived rankings only",
+  "original_gate_changed": false,
+  "excluded_chapters": [
+    "/us/usc/t38/ptii/ch11"
+  ],
+  "kept_articles": 56,
+  "kept_queries": 632,
+  "top1": {
+    "pool": 0.3471952947845805,
+    "maxsim": 0.30006944444444444,
+    "uniform": 0.28135274943310656,
+    "additive": 0.3169947562358277,
+    "r2": 0.276265589569161,
+    "lex_only": 0.3890405328798186,
+    "r2_no_pair": 0.3852891156462585,
+    "r2_swap_dense": 0.27716340702947845,
+    "bm25": 0.40367772108843536
+  },
+  "r2_minus_control": {
+    "pool": -0.07092970521541953,
+    "maxsim": -0.02380385487528347,
+    "uniform": -0.0050871598639455895,
+    "additive": -0.040729166666666705,
+    "lex_only": -0.11277494331065763,
+    "r2_no_pair": -0.10902352607709753,
+    "r2_swap_dense": -0.0008978174603174738,
+    "bm25": -0.12741213151927439
+  }
+}

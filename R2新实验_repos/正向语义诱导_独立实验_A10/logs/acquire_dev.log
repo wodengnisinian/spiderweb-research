@@ -1,0 +1,1 @@
+{'stage': 'dev', 'probe': False, 'documents': 333, 'queries': 1204, 'documents_with_pairs': 256, 'documents_with_switches': 221, 'pair_categories': {'identical': 237, 'disjoint': 1105, 'nested': 169, 'overlap': 66}, 'queries_with_multiwindow_gold': 1202}

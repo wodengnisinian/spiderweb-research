@@ -1,0 +1,20 @@
+{
+  "utc": "2026-12-01T02:21:44.968375+00:00",
+  "stage": "bank",
+  "documents": 107,
+  "questions": 3221,
+  "domains": {
+    "va": 66,
+    "ssa": 41
+  },
+  "exclusions": {
+    "ambiguous_gold": 286,
+    "repeated_doc": 17
+  },
+  "source": "69f7945fbd232efff217fbb9d32d65c723943c54ec6af2169ed2180019cbd41e",
+  "files": {
+    "text": "61e9004b13d445ff530a4fd5430732ceaa129e579ff8941952201288632b8447",
+    "gold": "64bc31048c4164c8e72d36bd58471ed3d35c32be5514073f0cfd6708dd1bb324",
+    "origin": "c5f464bd28a75ea0ae188c7a7006d44302e5d39023094b8a11c53c0c8cc471b4"
+  }
+}

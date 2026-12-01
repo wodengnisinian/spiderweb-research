@@ -1,0 +1,458 @@
+{
+  "utc": "2026-11-30T15:08:15.584288+00:00",
+  "stage": "dev",
+  "cpu_torch": "2.13.0+cpu",
+  "per_seed": {
+    "89/pool": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "89/maxsim": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "89/flat": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "89/mixture": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "89/noassign": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "89/lex_only": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "89/r2": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "89/r2_collapse": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "89/r2_local_sigmoid": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "89/r2_donor": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "89/bm25": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "199/pool": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "199/maxsim": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "199/flat": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "199/mixture": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "199/noassign": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "199/lex_only": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "199/r2": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "199/r2_collapse": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "199/r2_local_sigmoid": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "199/r2_donor": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "199/bm25": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "313/pool": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "313/maxsim": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "313/flat": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "313/mixture": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "313/noassign": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "313/lex_only": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "313/r2": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "313/r2_collapse": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "313/r2_local_sigmoid": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "313/r2_donor": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "313/bm25": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "439/pool": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "439/maxsim": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "439/flat": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "439/mixture": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "439/noassign": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "439/lex_only": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "439/r2": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "439/r2_collapse": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "439/r2_local_sigmoid": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "439/r2_donor": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "439/bm25": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "577/pool": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "577/maxsim": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "577/flat": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "577/mixture": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "577/noassign": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "577/lex_only": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "577/r2": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "577/r2_collapse": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "577/r2_local_sigmoid": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "577/r2_donor": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    },
+    "577/bm25": {
+      "rankings": 337,
+      "entire_order_equal": 337,
+      "first_equal": 337,
+      "top_two_set_equal": 337,
+      "primary_outcome_different": 0,
+      "any_gold_position_different": 0
+    }
+  },
+  "report_kind": "independent device replay",
+  "summary": {
+    "rankings": 18535,
+    "entire_order_equal": 18535,
+    "first_equal": 18535,
+    "top_two_set_equal": 18535,
+    "primary_outcome_different": 0,
+    "any_gold_position_different": 0
+  },
+  "elapsed_seconds": 4.161439000000428,
+  "registered_results_untouched": true
+}

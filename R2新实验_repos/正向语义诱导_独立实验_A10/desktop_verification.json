@@ -1,0 +1,55 @@
+{
+  "utc": "2026-12-01T03:26:05.073008+00:00",
+  "manifest_files": 65,
+  "original_source": {
+    "bank": {
+      "articles": 1999,
+      "queries": 7492,
+      "validated_excerpts": 13840,
+      "eligible_pair_counts": {
+        "disjoint": 7842,
+        "nested": 1048,
+        "identical": 1410,
+        "overlap": 449
+      }
+    },
+    "readout": {
+      "articles": 612,
+      "queries": 2280,
+      "validated_excerpts": 4221,
+      "eligible_pair_counts": {
+        "identical": 465,
+        "disjoint": 2216,
+        "nested": 355,
+        "overlap": 136
+      }
+    },
+    "dev": {
+      "articles": 333,
+      "queries": 1204,
+      "validated_excerpts": 2192,
+      "eligible_pair_counts": {
+        "identical": 237,
+        "disjoint": 1105,
+        "nested": 169,
+        "overlap": 66
+      }
+    }
+  },
+  "metrics": {
+    "dev": {
+      "rankings_recomputed": 60200,
+      "max_metric_and_interval_error": 1.3010426069826053e-18
+    }
+  },
+  "cpu_checkpoint_replay": {
+    "dev": {
+      "rankings": 60200,
+      "full_order_identical": 60186,
+      "top1_identical": 60200,
+      "arm_swap_max_score_error_first_paper": 8.881784197001252e-16
+    }
+  },
+  "confirmation_opened": false,
+  "max_projected_gradient": 3.922576430337443e-08
+}

@@ -1,0 +1,22 @@
+{
+  "paths": [
+    "checkpoint_seal.json",
+    "checkpoints/association.json.gz",
+    "checkpoints/heads.json",
+    "data/dev/inputs.jsonl",
+    "data/dev/labels.jsonl",
+    "logs/dev_result.json",
+    "preanalysis_commitment.json",
+    "predictions/dev.jsonl.gz",
+    "predictions/dev_day_metrics.jsonl.gz",
+    "predictions/dev_prelabel_seal.json",
+    "protocol.md",
+    "source/collect.py",
+    "source/evaluate.py",
+    "source/features.py",
+    "source/pipeline.py",
+    "source/run.py"
+  ],
+  "denied": [],
+  "seconds": 8.295419564004987
+}

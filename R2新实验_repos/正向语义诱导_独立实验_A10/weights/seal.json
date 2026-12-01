@@ -1,0 +1,443 @@
+{
+  "utc": "2026-12-01T03:13:31.429783+00:00",
+  "seconds": 258.2009706841782,
+  "seeds": [
+    {
+      "seed": 5801,
+      "seconds": 33.295798257924616,
+      "ridge_residual": 1.2222466950214851e-15,
+      "reload_error": 0.0,
+      "params": {
+        "beta": [
+          0.64738135482398,
+          0.18334142905401665,
+          0.22658977258254975,
+          0.0,
+          0.46821041594270385,
+          0.7118596172528583
+        ],
+        "residual": {
+          "pool": [
+            0.17415510366689788,
+            0.02704350826059007,
+            0.0
+          ],
+          "maxsim": [
+            0.27603610548795793,
+            0.14680215905406366,
+            0.20002749539579667
+          ],
+          "independent": [
+            0.1964628234437493,
+            0.11108887940440466,
+            0.054885295867082524
+          ],
+          "local_sum": [
+            0.17293217921831763,
+            0.07324804237615651,
+            0.23817091529851755
+          ],
+          "r2": [
+            0.1874925271690477,
+            0.09342252785494455,
+            0.09287548093939335
+          ]
+        },
+        "checks": {
+          "base": {
+            "projected_gradient": 1.6806460889640107e-08,
+            "loss": 1.5883329267152813,
+            "iterations": 15
+          },
+          "pool": {
+            "projected_gradient": 1.2387913923828098e-09,
+            "loss": 1.5755572720532531,
+            "iterations": 8
+          },
+          "maxsim": {
+            "projected_gradient": 5.472225284020027e-09,
+            "loss": 1.5728015121878984,
+            "iterations": 9
+          },
+          "independent": {
+            "projected_gradient": 6.6050463987110675e-09,
+            "loss": 1.5738525083059292,
+            "iterations": 11
+          },
+          "local_sum": {
+            "projected_gradient": 1.9524313221719325e-08,
+            "loss": 1.5733282584747248,
+            "iterations": 9
+          },
+          "r2": {
+            "projected_gradient": 3.8655552092592416e-09,
+            "loss": 1.5735443791396335,
+            "iterations": 11
+          }
+        }
+      }
+    },
+    {
+      "seed": 6029,
+      "seconds": 34.84580570133403,
+      "ridge_residual": 1.3195285449186533e-15,
+      "reload_error": 0.0,
+      "params": {
+        "beta": [
+          0.6473623442890709,
+          0.17424341635677515,
+          0.2345407723767946,
+          0.0,
+          0.4673340902751577,
+          0.7087326095701625
+        ],
+        "residual": {
+          "pool": [
+            0.11604834271194651,
+            0.07010777860268498,
+            0.0
+          ],
+          "maxsim": [
+            0.26617958913365797,
+            0.14030493462373048,
+            0.19041187373823773
+          ],
+          "independent": [
+            0.18927397184597142,
+            0.11224834571731587,
+            0.051364116299125094
+          ],
+          "local_sum": [
+            0.1745186997519869,
+            0.07097657972377919,
+            0.22552911858484626
+          ],
+          "r2": [
+            0.1748679524791738,
+            0.09502847186215656,
+            0.09745367845027306
+          ]
+        },
+        "checks": {
+          "base": {
+            "projected_gradient": 2.9359544656548664e-08,
+            "loss": 1.5876844550069227,
+            "iterations": 16
+          },
+          "pool": {
+            "projected_gradient": 6.99878141552368e-10,
+            "loss": 1.5749972083842267,
+            "iterations": 11
+          },
+          "maxsim": {
+            "projected_gradient": 5.21962278954291e-09,
+            "loss": 1.5724449100490805,
+            "iterations": 9
+          },
+          "independent": {
+            "projected_gradient": 6.187083581576935e-09,
+            "loss": 1.5733329368270126,
+            "iterations": 11
+          },
+          "local_sum": {
+            "projected_gradient": 1.7589535383777388e-10,
+            "loss": 1.5728994426207128,
+            "iterations": 10
+          },
+          "r2": {
+            "projected_gradient": 1.6140404984765766e-09,
+            "loss": 1.5729433947012217,
+            "iterations": 11
+          }
+        }
+      }
+    },
+    {
+      "seed": 6257,
+      "seconds": 34.295196109917015,
+      "ridge_residual": 1.177400111326704e-15,
+      "reload_error": 0.0,
+      "params": {
+        "beta": [
+          0.6369766460038889,
+          0.18152039889935406,
+          0.23011737585080105,
+          0.0,
+          0.42527925198481303,
+          0.7478093921052449
+        ],
+        "residual": {
+          "pool": [
+            0.15415249943529277,
+            0.04648723845348612,
+            0.0
+          ],
+          "maxsim": [
+            0.2851699235129276,
+            0.1489636793063297,
+            0.19640114063799824
+          ],
+          "independent": [
+            0.18887919760087307,
+            0.138807764998189,
+            0.04039709038346192
+          ],
+          "local_sum": [
+            0.18311517027157526,
+            0.0598996538546645,
+            0.22658371440382316
+          ],
+          "r2": [
+            0.18641800601879102,
+            0.12675978844320637,
+            0.06735258693996986
+          ]
+        },
+        "checks": {
+          "base": {
+            "projected_gradient": 1.2753918005037335e-08,
+            "loss": 1.586717971233299,
+            "iterations": 16
+          },
+          "pool": {
+            "projected_gradient": 1.0595259808399149e-09,
+            "loss": 1.573398732712414,
+            "iterations": 10
+          },
+          "maxsim": {
+            "projected_gradient": 5.457146845522232e-09,
+            "loss": 1.5705995100674666,
+            "iterations": 9
+          },
+          "independent": {
+            "projected_gradient": 1.3064334059009752e-09,
+            "loss": 1.5715912264134533,
+            "iterations": 11
+          },
+          "local_sum": {
+            "projected_gradient": 2.8464203216671535e-10,
+            "loss": 1.5714114938202497,
+            "iterations": 10
+          },
+          "r2": {
+            "projected_gradient": 3.309706314569283e-09,
+            "loss": 1.5713478940460046,
+            "iterations": 11
+          }
+        }
+      }
+    },
+    {
+      "seed": 6473,
+      "seconds": 34.206362107768655,
+      "ridge_residual": 1.2878079894564753e-15,
+      "reload_error": 0.0,
+      "params": {
+        "beta": [
+          0.6477665056604229,
+          0.1778433274047815,
+          0.21475482053423098,
+          0.0,
+          0.47404123226990064,
+          0.7158174556241892
+        ],
+        "residual": {
+          "pool": [
+            0.12482323604048388,
+            0.04225007109846808,
+            0.0
+          ],
+          "maxsim": [
+            0.2593681871979081,
+            0.1331577289232206,
+            0.19355168845370954
+          ],
+          "independent": [
+            0.17461000575817834,
+            0.11317411803642623,
+            0.051023010429423726
+          ],
+          "local_sum": [
+            0.1507479084525739,
+            0.04812889323730088,
+            0.24360195171292115
+          ],
+          "r2": [
+            0.17846290620798805,
+            0.08702882839173152,
+            0.08233916962051709
+          ]
+        },
+        "checks": {
+          "base": {
+            "projected_gradient": 3.922576430337443e-08,
+            "loss": 1.5905701888518595,
+            "iterations": 17
+          },
+          "pool": {
+            "projected_gradient": 5.4636083851589134e-09,
+            "loss": 1.577835156950301,
+            "iterations": 9
+          },
+          "maxsim": {
+            "projected_gradient": 4.2923301579733675e-09,
+            "loss": 1.575177246440504,
+            "iterations": 9
+          },
+          "independent": {
+            "projected_gradient": 4.2815261891426815e-09,
+            "loss": 1.5761453091473066,
+            "iterations": 11
+          },
+          "local_sum": {
+            "projected_gradient": 9.082288254802506e-10,
+            "loss": 1.5756551853145584,
+            "iterations": 10
+          },
+          "r2": {
+            "projected_gradient": 4.9556146547447e-09,
+            "loss": 1.5759595965992168,
+            "iterations": 11
+          }
+        }
+      }
+    },
+    {
+      "seed": 6719,
+      "seconds": 35.17583300918341,
+      "ridge_residual": 1.3849961786902066e-15,
+      "reload_error": 0.0,
+      "params": {
+        "beta": [
+          0.6448136556843546,
+          0.18092746249051986,
+          0.21335646291364463,
+          0.0,
+          0.47458600624003827,
+          0.7186072177451165
+        ],
+        "residual": {
+          "pool": [
+            0.12318989244085708,
+            0.05015405147271008,
+            0.002571926940197655
+          ],
+          "maxsim": [
+            0.2783549587944824,
+            0.15423742805128104,
+            0.19711644497382733
+          ],
+          "independent": [
+            0.21512935626507781,
+            0.13546963995318448,
+            0.01831818228299268
+          ],
+          "local_sum": [
+            0.18679351989089382,
+            0.08233159573594687,
+            0.22614813674440007
+          ],
+          "r2": [
+            0.20943097026766946,
+            0.10644460031154963,
+            0.06915256246781518
+          ]
+        },
+        "checks": {
+          "base": {
+            "projected_gradient": 1.6620482767848443e-08,
+            "loss": 1.5913691652278878,
+            "iterations": 16
+          },
+          "pool": {
+            "projected_gradient": 3.069243331710325e-09,
+            "loss": 1.5785227213588677,
+            "iterations": 10
+          },
+          "maxsim": {
+            "projected_gradient": 6.097061910903534e-09,
+            "loss": 1.575523507914761,
+            "iterations": 9
+          },
+          "independent": {
+            "projected_gradient": 2.488828004798549e-09,
+            "loss": 1.5766169948699489,
+            "iterations": 11
+          },
+          "local_sum": {
+            "projected_gradient": 7.178147520825462e-10,
+            "loss": 1.5760973227207082,
+            "iterations": 10
+          },
+          "r2": {
+            "projected_gradient": 5.630618568619461e-09,
+            "loss": 1.5762964354437992,
+            "iterations": 11
+          }
+        }
+      }
+    }
+  ],
+  "window_model": {
+    "window_samples": 56749,
+    "positive_windows": 18931,
+    "iterations": 6,
+    "warnings": []
+  },
+  "outcome_terms": 6118,
+  "vocabulary": 16000,
+  "runtime": {
+    "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Mar 19 2026, 20:20:58) [GCC 14.3.0]",
+    "sklearn": "1.8.0",
+    "scipy": "1.17.1",
+    "numpy": "1.26.4"
+  },
+  "compute": {
+    "device": "Quadro RTX 8000",
+    "projection_calls": 3065,
+    "peak_cuda_allocated": 58851328
+  },
+  "files": {
+    "5801.json": "97ae5dd6bd0c4106d9f9144081cdcb03a4a819ecd5fb9f24df665580d2601201",
+    "5801.npz": "690ba0772be972cf3772385339c85607304138aaac28f7ebb1bb885abeeaa469",
+    "6029.json": "7bf8e28d4d551e5488b49bfa8c427985f288a5c44137556b5353eb4753d15ba5",
+    "6029.npz": "74174ef35f2ec93ada5bce4bd6551dff4885f9c580221d19603d54e9de6ee8ce",
+    "6257.json": "0eaa36e3e2229085a6adc998cea5911016eaf733b6cc03ecc834aeac0bf194af",
+    "6257.npz": "58256326a689184bd98cfa81f7a66afb6d4591f77e4c007dc87ede6e5235886e",
+    "6473.json": "1d57d0012a1708f4f1283c1194b4ed658cb929bb6369eb3375e8d85f8ee72df1",
+    "6473.npz": "b687b97a2ae3e8afe9938fb86b53fe1359e542384d65b84109134efb783d55bf",
+    "6719.json": "b796bc4c2d36c3dcf02b4db889fde5f3e79506498a52f339952f37ced570d2e8",
+    "6719.npz": "c715a9afe05fc09838c059d748347fef1fed6f7b6c9ffd94994654c3a64729ff",
+    "shared.npz": "88c0942455bc643104826635529ddb8cbdcd04c16ffd28851e7d482b9865b64c",
+    "terms.jsonl.gz": "18fa499add6b6e96714e4040a19e3042540345ee2b51174176df22de2de01d40"
+  },
+  "access": {
+    "role": "train",
+    "stage": "",
+    "research_files": {
+      "data/bank/input.jsonl.gz": 1,
+      "data/bank/labels.jsonl.gz": 1,
+      "data/readout/input.jsonl.gz": 1,
+      "data/readout/labels.jsonl.gz": 1,
+      "weights/terms.jsonl.gz.partial": 1,
+      "weights/shared.npz": 7,
+      "weights/5801.npz": 3,
+      "weights/5801.json.partial": 1,
+      "weights/terms.jsonl.gz": 6,
+      "weights/5801.json": 2,
+      "weights/6029.npz": 3,
+      "weights/6029.json.partial": 1,
+      "weights/6029.json": 2,
+      "weights/6257.npz": 3,
+      "weights/6257.json.partial": 1,
+      "weights/6257.json": 2,
+      "weights/6473.npz": 3,
+      "weights/6473.json.partial": 1,
+      "weights/6473.json": 2,
+      "weights/6719.npz": 3,
+      "weights/6719.json.partial": 1,
+      "weights/6719.json": 2
+    },
+    "refused": []
+  }
+}

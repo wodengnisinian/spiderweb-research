@@ -1,0 +1,19 @@
+{
+  "utc": "2026-12-01T01:33:06.425021+00:00",
+  "round": "A07",
+  "source": "fresh author ContractNLI release; official compressed members separately fingerprinted in source register",
+  "sha256": {
+    "protocol.md": "2c699de8d5b954fb6b96f4b16677c2fa64d80ea27f2268ad62c244a43933aa07",
+    "来源与许可.md": "2ae80591c38f813c007c10deb0fe03bd08e2b96c3740916bfb615a20f497266f",
+    "acquisition/source_register.json": "b22a8ad26349a12f36f7dd6090f94f79f362ea2ddb534329e2f2e2ed051fb0bb",
+    "acquisition/obtain_authors.py": "e9449b3e104c6f0f8a8912b237109d0f3ab6847168bd06c9aa1332cceb2a9626",
+    "acquisition/register.py": "54be784185c79f729afa189e73198bd6562c64140d4e6f9d6652eb64340b6df0",
+    "source/assessment.py": "df58302dd8911dc339fe9b3aa057f6c5fb845cf7839264e934feae5d71457865",
+    "source/common.py": "4844d1477cdb5b5adb1f577c7629f8763aefdfd51fe68335c12f580a65e083a8",
+    "source/corpus.py": "2fa1e388f8fe302e03a7c4c7b13b25d74ac2def117a276b7a32a0a1850429a52",
+    "source/guard.py": "6bf126af9bdc71591836a9b5f12ed78ecf8fb68b8d6f04fd2d89c283c6373fb5",
+    "source/pipeline.py": "772e661ddc786411a895c4b4fb398175f81895b0248ee217a52c23ae9a731806",
+    "source/retrieval.py": "19092f93d665bca7706938cce171f6bc0a7b5c237cca9eb57e0850b5fdfdfe62",
+    "source/worker.py": "f20d5be0f0851147e8cbb406f22803d7528c93bd2c0252eb163d1efc3e935a73"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-01T01:44:10.079946+00:00",
+  "url": "https://qasper-dataset.s3.us-west-2.amazonaws.com/qasper-train-dev-v0.3.tgz",
+  "archive_sha256": "a28fdf966db827bcee3d873107d6b6669864fb7ca8fbf73a192f5e39191bdb5a",
+  "archive_bytes": 10835856,
+  "members": {
+    "train": {
+      "name": "qasper-train-v0.3.json",
+      "bytes": 31969387,
+      "sha256": "9458bfe76074a8fa8d1685af02bcc73537aa6d338ad20591dfaff1946bc88bf4",
+      "gzip_sha256": "0be5825d9c4be4b25f31a93742eac44f122addd3005e1badf054f0c23726237a"
+    },
+    "dev": {
+      "name": "qasper-dev-v0.3.json",
+      "bytes": 11398686,
+      "sha256": "2ae7ee62a65b1c4225791c70de80c2aad4e8998cf1fd4f09a53103db4f21af93",
+      "gzip_sha256": "946dfdb6051f2f2bbf9f81c398e84bda069f27fe51d7bd3034855a727f4361bd"
+    }
+  },
+  "authors": "P. Dasigi et al. (NAACL 2021)",
+  "data_license": "CC BY 4.0"
+}

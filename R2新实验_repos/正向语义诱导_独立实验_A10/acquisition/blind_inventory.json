@@ -1,0 +1,48 @@
+{
+  "utc": "2026-12-01T02:51:33.725984+00:00",
+  "sources": {
+    "bank": {
+      "articles": 2028,
+      "articles_with_field_pairs": 1630,
+      "compressed_sha256": "9bbab3366ea716076883610af99cba8eb45cc54ef56828c9dcbc10ce31db4f88",
+      "bytes": 17434809
+    },
+    "readout": {
+      "articles": 617,
+      "articles_with_field_pairs": 497,
+      "compressed_sha256": "c32fc9b13c9e357a1723f542e4a75efcb71c1e3365adbf14ab163e6bfcfd1b7d",
+      "bytes": 5303669
+    },
+    "confirm_late": {
+      "articles": 94,
+      "articles_with_field_pairs": 71,
+      "compressed_sha256": "97a0274d0ea4a428d3a789720f0693b72e0e47c1a12c380a5820dca380db2fdb",
+      "bytes": 777327
+    },
+    "dev": {
+      "articles": 337,
+      "articles_with_field_pairs": 263,
+      "compressed_sha256": "7607516083773aa173acfb1c976f73a22126e90d10e27089966e8fbbda6c8827",
+      "bytes": 3014926
+    },
+    "confirm_early": {
+      "articles": 237,
+      "articles_with_field_pairs": 190,
+      "compressed_sha256": "d4859c59bd924bd95a5850dbe02b2d95326726966fdf474cc769dd35a3221078",
+      "bytes": 2012425
+    }
+  },
+  "articles_considered": 3336,
+  "author_flagged_prompt_ids": 106,
+  "cross_stage_articles_removed": {
+    "confirm_early": 2,
+    "train": 4,
+    "dev": 2
+  },
+  "within_stage_nonrepresentatives_removed": 15,
+  "identity_matches": {
+    "registry": 28,
+    "title": 1
+  },
+  "case_definition_sha256": "5a31b38e7d56ba3595f4934d28f891d7381a4e08a176c77178c5d6f6c30ad4ef"
+}

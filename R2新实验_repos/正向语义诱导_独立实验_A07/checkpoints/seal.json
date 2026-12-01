@@ -1,0 +1,434 @@
+{
+  "utc": "2026-12-01T01:36:47.894295+00:00",
+  "seconds": 71.0827846149914,
+  "files": {
+    "1091.json": "0c2825250a73675d4e313193097df48df11e0e3ab1396e7b261d0fd61cc8bc69",
+    "1091.npz": "df736e931aff02ff77d58e07b104e46fd064eb614654b78597cc82508b2a23a4",
+    "1289.json": "12689a507822b19bf2628e2ee0b04afc73df46c08004cb8bf10a70aacdf94f8b",
+    "1289.npz": "8596bb7f6158431497477d9818f5bf1cd1c8183680a15ea63e419e317d902ef0",
+    "1451.json": "1413f4f259de99bc7ffe8783c3757b35efc6961bb0285cef801546a27909f46c",
+    "1451.npz": "f5ef27c2341373317681d433f8901466b6fc419d6e1eb424741fe093cb4835fd",
+    "1697.json": "a5246ac4f6eb8e1f242ca00906e4bc68d9b4dc4c4ac7a155c213433f70eed056",
+    "1697.npz": "ee3dd2a21634ab4fe9c6fb477c17acee2443bc039789f2f2b33df1fb24edf437",
+    "1879.json": "2d66f78bacc6ebe0db65529d191bd557d16185145b2f0a3b2d00a973f89149f2",
+    "1879.npz": "7a1fbb70f7cf100404205e5fce50cd774a9092615dc0ce10e1892c77b9343bce",
+    "shared.npz": "5370bcd2582f4efb5d10b69ea2ded85b417ea87f6bd403d95c42ff5429ad8f27",
+    "vocabulary.jsonl.gz": "9e223fa493756356c6601206e895ab7a801a7646ef83bf0b13d2d09bb1aebee7"
+  },
+  "compute": {
+    "device": "cuda",
+    "runtime": {
+      "torch": "2.10.0+cu128",
+      "cuda_build": "12.8",
+      "gpu": "Quadro RTX 8000"
+    },
+    "fallback": "",
+    "project_calls": 930,
+    "peak_cuda_bytes": 15735296
+  },
+  "software": {
+    "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Mar 19 2026, 20:20:58) [GCC 14.3.0]",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "sklearn": "1.8.0"
+  },
+  "topic_evidence": [
+    {
+      "topic": "Agreement shall not grant Receiving Party any right to Confidential Information.",
+      "documents": 172,
+      "unique_gold": 325,
+      "positive_occurrences": 335,
+      "linear_iterations": 8,
+      "linear_convergence_warning": false
+    },
+    {
+      "topic": "Confidential Information may include verbally conveyed information.",
+      "documents": 141,
+      "unique_gold": 220,
+      "positive_occurrences": 222,
+      "linear_iterations": 8,
+      "linear_convergence_warning": false
+    },
+    {
+      "topic": "Confidential Information shall only include technical information.",
+      "documents": 177,
+      "unique_gold": 347,
+      "positive_occurrences": 354,
+      "linear_iterations": 8,
+      "linear_convergence_warning": false
+    },
+    {
+      "topic": "Receiving Party may acquire information similar to Confidential Information from a third party.",
+      "documents": 168,
+      "unique_gold": 381,
+      "positive_occurrences": 396,
+      "linear_iterations": 8,
+      "linear_convergence_warning": false
+    },
+    {
+      "topic": "Receiving Party may retain some Confidential Information even after the return or destruction of Confidential Information.",
+      "documents": 164,
+      "unique_gold": 273,
+      "positive_occurrences": 280,
+      "linear_iterations": 8,
+      "linear_convergence_warning": false
+    },
+    {
+      "topic": "Receiving Party may share some Confidential Information with some of Receiving Party's employees.",
+      "documents": 183,
+      "unique_gold": 332,
+      "positive_occurrences": 335,
+      "linear_iterations": 8,
+      "linear_convergence_warning": false
+    },
+    {
+      "topic": "Receiving Party may share some Confidential Information with some third-parties (including consultants, agents and professional advisors).",
+      "documents": 189,
+      "unique_gold": 363,
+      "positive_occurrences": 366,
+      "linear_iterations": 8,
+      "linear_convergence_warning": false
+    },
+    {
+      "topic": "Receiving Party shall destroy or return some Confidential Information upon the termination of Agreement.",
+      "documents": 98,
+      "unique_gold": 169,
+      "positive_occurrences": 177,
+      "linear_iterations": 8,
+      "linear_convergence_warning": false
+    },
+    {
+      "topic": "Receiving Party shall not disclose the fact that Agreement was agreed or negotiated.",
+      "documents": 84,
+      "unique_gold": 151,
+      "positive_occurrences": 154,
+      "linear_iterations": 8,
+      "linear_convergence_warning": false
+    },
+    {
+      "topic": "Receiving Party shall not reverse engineer any objects which embody Disclosing Party's Confidential Information.",
+      "documents": 33,
+      "unique_gold": 45,
+      "positive_occurrences": 47,
+      "linear_iterations": 7,
+      "linear_convergence_warning": false
+    },
+    {
+      "topic": "Receiving Party shall not solicit some of Disclosing Party's representatives.",
+      "documents": 54,
+      "unique_gold": 132,
+      "positive_occurrences": 132,
+      "linear_iterations": 7,
+      "linear_convergence_warning": false
+    },
+    {
+      "topic": "Receiving Party shall not use any Confidential Information for any purpose other than the purposes stated in Agreement.",
+      "documents": 195,
+      "unique_gold": 358,
+      "positive_occurrences": 364,
+      "linear_iterations": 8,
+      "linear_convergence_warning": false
+    },
+    {
+      "topic": "Receiving Party shall notify Disclosing Party in case Receiving Party is required by law, regulation or judicial process to disclose any Confidential Information.",
+      "documents": 142,
+      "unique_gold": 244,
+      "positive_occurrences": 253,
+      "linear_iterations": 8,
+      "linear_convergence_warning": false
+    },
+    {
+      "topic": "Some obligations of Agreement may survive termination of Agreement.",
+      "documents": 167,
+      "unique_gold": 265,
+      "positive_occurrences": 274,
+      "linear_iterations": 8,
+      "linear_convergence_warning": false
+    }
+  ],
+  "base_objective": 1.2453206962421144,
+  "seeds": [
+    {
+      "seed": 1091,
+      "lambda": {
+        "pool": 0.2656105573288947,
+        "maxsim": 0.28498850363029005,
+        "uniform": 0.3305489487061148,
+        "raw": 0.1384589365549622,
+        "no_style": 0.28458514086855285,
+        "r2": 0.2863537552805411
+      },
+      "beta": [
+        0.20595871722740725,
+        1.1920418178542638
+      ],
+      "reference_counts": [
+        1824,
+        1536,
+        1824,
+        1560,
+        1896,
+        2160,
+        2136,
+        960,
+        912,
+        408,
+        456,
+        2112,
+        1632,
+        1728
+      ],
+      "kmeans_iterations": [
+        19,
+        10,
+        10,
+        18,
+        6,
+        10,
+        17,
+        4,
+        5,
+        2,
+        4,
+        21,
+        5,
+        9
+      ],
+      "reloaded_max_error": 4.801608408655511e-07,
+      "seconds": 17.52
+    },
+    {
+      "seed": 1289,
+      "lambda": {
+        "pool": 0.2656105573288947,
+        "maxsim": 0.27668616642643423,
+        "uniform": 0.29886409542314923,
+        "raw": 0.13722597330342606,
+        "no_style": 0.27740074170038753,
+        "r2": 0.27897513088963827
+      },
+      "beta": [
+        0.20595871722740725,
+        1.1920418178542638
+      ],
+      "reference_counts": [
+        1824,
+        1536,
+        1824,
+        1560,
+        1896,
+        2160,
+        2136,
+        960,
+        912,
+        408,
+        456,
+        2112,
+        1632,
+        1728
+      ],
+      "kmeans_iterations": [
+        7,
+        8,
+        14,
+        12,
+        4,
+        9,
+        10,
+        8,
+        9,
+        2,
+        7,
+        17,
+        11,
+        6
+      ],
+      "reloaded_max_error": 8.150894448277768e-07,
+      "seconds": 12.24
+    },
+    {
+      "seed": 1451,
+      "lambda": {
+        "pool": 0.2656105573288947,
+        "maxsim": 0.33080279838649657,
+        "uniform": 0.3278624247960175,
+        "raw": 0.13976063199830507,
+        "no_style": 0.31509154303827897,
+        "r2": 0.31731193789811424
+      },
+      "beta": [
+        0.20595871722740725,
+        1.1920418178542638
+      ],
+      "reference_counts": [
+        1824,
+        1536,
+        1824,
+        1560,
+        1896,
+        2160,
+        2136,
+        960,
+        912,
+        408,
+        456,
+        2112,
+        1632,
+        1728
+      ],
+      "kmeans_iterations": [
+        12,
+        12,
+        7,
+        8,
+        12,
+        11,
+        8,
+        6,
+        8,
+        4,
+        6,
+        11,
+        13,
+        7
+      ],
+      "reloaded_max_error": 8.125301915740124e-07,
+      "seconds": 12.22
+    },
+    {
+      "seed": 1697,
+      "lambda": {
+        "pool": 0.2656105573288947,
+        "maxsim": 0.31815277636440864,
+        "uniform": 0.3211060062512025,
+        "raw": 0.14335126014432087,
+        "no_style": 0.2935225279991725,
+        "r2": 0.2956158761505108
+      },
+      "beta": [
+        0.20595871722740725,
+        1.1920418178542638
+      ],
+      "reference_counts": [
+        1824,
+        1536,
+        1824,
+        1560,
+        1896,
+        2160,
+        2136,
+        960,
+        912,
+        408,
+        456,
+        2112,
+        1632,
+        1728
+      ],
+      "kmeans_iterations": [
+        16,
+        5,
+        9,
+        8,
+        8,
+        13,
+        16,
+        13,
+        12,
+        2,
+        3,
+        18,
+        6,
+        11
+      ],
+      "reloaded_max_error": 4.957749242251452e-07,
+      "seconds": 12.02
+    },
+    {
+      "seed": 1879,
+      "lambda": {
+        "pool": 0.2656105573288947,
+        "maxsim": 0.31831387930112603,
+        "uniform": 0.34895767378318404,
+        "raw": 0.1566894746596235,
+        "no_style": 0.32125216511024035,
+        "r2": 0.3213236888812141
+      },
+      "beta": [
+        0.20595871722740725,
+        1.1920418178542638
+      ],
+      "reference_counts": [
+        1824,
+        1536,
+        1824,
+        1560,
+        1896,
+        2160,
+        2136,
+        960,
+        912,
+        408,
+        456,
+        2112,
+        1632,
+        1728
+      ],
+      "kmeans_iterations": [
+        10,
+        12,
+        9,
+        7,
+        11,
+        14,
+        13,
+        7,
+        6,
+        3,
+        4,
+        12,
+        9,
+        11
+      ],
+      "reloaded_max_error": 1.737209494034886e-07,
+      "seconds": 12.02
+    }
+  ],
+  "access": {
+    "role": "fit",
+    "stage": null,
+    "opened_round_paths": {
+      "checkpoints/1091.json": 2,
+      "checkpoints/1091.json.writing": 1,
+      "checkpoints/1091.npz": 2,
+      "checkpoints/1091.npz.writing": 1,
+      "checkpoints/1289.json": 2,
+      "checkpoints/1289.json.writing": 1,
+      "checkpoints/1289.npz": 2,
+      "checkpoints/1289.npz.writing": 1,
+      "checkpoints/1451.json": 2,
+      "checkpoints/1451.json.writing": 1,
+      "checkpoints/1451.npz": 2,
+      "checkpoints/1451.npz.writing": 1,
+      "checkpoints/1697.json": 2,
+      "checkpoints/1697.json.writing": 1,
+      "checkpoints/1697.npz": 2,
+      "checkpoints/1697.npz.writing": 1,
+      "checkpoints/1879.json": 2,
+      "checkpoints/1879.json.writing": 1,
+      "checkpoints/1879.npz": 2,
+      "checkpoints/1879.npz.writing": 1,
+      "checkpoints/shared.npz": 6,
+      "checkpoints/shared.npz.writing": 1,
+      "checkpoints/vocabulary.jsonl.gz": 6,
+      "checkpoints/vocabulary.jsonl.gz.writing": 1,
+      "data/bank/inputs.jsonl.gz": 1,
+      "data/bank/labels.jsonl.gz": 1,
+      "data/readout/inputs.jsonl.gz": 1,
+      "data/readout/labels.jsonl.gz": 1,
+      "data/reference/inputs.jsonl.gz": 1,
+      "data/reference/labels.jsonl.gz": 1
+    },
+    "denied": []
+  }
+}

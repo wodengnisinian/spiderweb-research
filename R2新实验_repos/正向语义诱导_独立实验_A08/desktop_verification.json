@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-01T01:56:37.815723+00:00",
+  "manifest_files": 55,
+  "author_ground_truth_and_stage_isolation": {
+    "bank": {
+      "papers": 411,
+      "questions": 1267
+    },
+    "readout": {
+      "papers": 105,
+      "questions": 276
+    },
+    "dev": {
+      "papers": 179,
+      "questions": 560
+    }
+  },
+  "metric_replay": {
+    "dev": {
+      "rankings": 28000,
+      "maximum_numeric_difference": 1.3877787807814457e-17
+    }
+  },
+  "cpu_checkpoint_replay": {
+    "dev": {
+      "rankings": 28000,
+      "entire_order_identical": 27740,
+      "top1_identical": 28000
+    }
+  },
+  "confirmation_opened": false
+}

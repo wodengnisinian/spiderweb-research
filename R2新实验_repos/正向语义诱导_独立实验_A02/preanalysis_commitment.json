@@ -1,0 +1,11 @@
+{
+  "utc": "2026-11-30T12:33:40.674188+00:00",
+  "phase": "before external fit scores and before opening A01 per-arm scores",
+  "files": {
+    "protocol.md": "ddfd4b9232c555beaf33c425ab2e6274b3ecc699cd24732ed0b8079cfb041860",
+    "scoring_plan.md": "ce0aa85955c25ffa7b4506f8236f63897a7e61006cfe024cdcc9af3d1f2c0ab2",
+    "source/prepare.py": "4084a28b6b23fa690aa737807f80fb4ef7785344b71426488b44678b023df163",
+    "source/ranker.py": "b4e197f198c269105f118e523d6a81da0f7a4eeb98a0a7fa0fd8c9cd2276e382",
+    "source/run.py": "d72921a0f102a3047e819b27fd93636931caaa392efb81c08850e6d8e482b3a9"
+  }
+}

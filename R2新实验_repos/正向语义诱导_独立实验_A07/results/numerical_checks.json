@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-01T01:33:58.861888+00:00",
+  "checks": {
+    "background_monotone": true,
+    "positive_finite_difference": true,
+    "different_questions_switch_first_node": true,
+    "permutation_equivariant": true,
+    "zero_increment": true
+  },
+  "compute": {
+    "device": "cuda",
+    "runtime": {
+      "torch": "2.10.0+cu128",
+      "cuda_build": "12.8",
+      "gpu": "Quadro RTX 8000"
+    },
+    "fallback": "",
+    "project_calls": 0,
+    "peak_cuda_bytes": 6144
+  },
+  "access": {
+    "role": "check",
+    "stage": null,
+    "opened_round_paths": {},
+    "denied": []
+  }
+}

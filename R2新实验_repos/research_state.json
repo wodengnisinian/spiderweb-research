@@ -1,0 +1,254 @@
+{
+  "updated_beijing": "2026-12-01T11:40:02.360911+08:00",
+  "current_round": "A10",
+  "state": "A10 完成后按用户指令收尾，总目标尚未获得独立确认",
+  "verified_rounds": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10"
+  ],
+  "in_progress": [],
+  "active_formula": "A10 同一窗口内的结局响应与结果报告语言正向耦合（最后一次检验）",
+  "best_confirmed_formula": null,
+  "research_endpoint": "正向语义诱导具有独立、稳定的证据定位价值",
+  "phase_decisions": [
+    {
+      "round": "A01",
+      "phase": "dev",
+      "gate": false,
+      "articles_or_documents": 160,
+      "queries": 480,
+      "primary_metric": "top1",
+      "r2_primary": 0.9895833333333338,
+      "reference": "uniform_multi",
+      "reference_primary": 0.99625
+    },
+    {
+      "round": "A02",
+      "phase": "confirm_1",
+      "gate": false,
+      "articles_or_documents": 40,
+      "queries": 51,
+      "primary_metric": "top1",
+      "r2_primary": 0.5,
+      "reference": "uniform_multi",
+      "reference_primary": 0.4875
+    },
+    {
+      "round": "A02",
+      "phase": "confirm_2",
+      "gate": false,
+      "articles_or_documents": 40,
+      "queries": 51,
+      "primary_metric": "top1",
+      "r2_primary": 0.4,
+      "reference": "uniform_multi",
+      "reference_primary": 0.4
+    },
+    {
+      "round": "A03",
+      "phase": "dev",
+      "gate": false,
+      "articles_or_documents": 161,
+      "queries": 1897,
+      "primary_metric": "top1",
+      "r2_primary": 0.6810066168399503,
+      "reference": "maxsim",
+      "reference_primary": 0.6871589367422699
+    },
+    {
+      "round": "A04",
+      "phase": "dev",
+      "gate": false,
+      "articles_or_documents": 57,
+      "queries": 646,
+      "primary_metric": "top1",
+      "r2_primary": 0.27868699526594276,
+      "reference": "bm25",
+      "reference_primary": 0.40536758563074377
+    },
+    {
+      "round": "A05",
+      "phase": "dev",
+      "gate": false,
+      "articles_or_documents": 65,
+      "queries": 2080,
+      "primary_metric": "top1",
+      "r2_primary": 0.8105769230769231,
+      "reference": "maxsim",
+      "reference_primary": 0.8090384615384615
+    },
+    {
+      "round": "A06",
+      "phase": "dev",
+      "gate": false,
+      "articles_or_documents": 60,
+      "queries": 337,
+      "primary_metric": "complete_at_2",
+      "r2_primary": 0.15383629920215286,
+      "reference": "bm25",
+      "reference_primary": 0.26936447698642846
+    },
+    {
+      "round": "A07",
+      "phase": "dev",
+      "gate": false,
+      "articles_or_documents": 60,
+      "queries": 562,
+      "source_groups": 60,
+      "primary_metric": "MAP",
+      "r2_primary": 0.795360675159595,
+      "reference": "base",
+      "reference_primary": 0.7962283422849826
+    },
+    {
+      "round": "A08",
+      "phase": "dev",
+      "gate": false,
+      "articles_or_documents": 179,
+      "queries": 560,
+      "primary_metric": "MAP",
+      "r2_primary": 0.36763168733822643,
+      "reference": "free",
+      "reference_primary": 0.36750027691798964
+    },
+    {
+      "round": "A09",
+      "phase": "dev",
+      "gate": false,
+      "articles_or_documents": 27,
+      "queries": 700,
+      "primary_metric": "MAP",
+      "r2_primary": 0.2642460718043001,
+      "reference": "maxsim",
+      "reference_primary": 0.2722185391190594
+    },
+    {
+      "round": "A10",
+      "phase": "dev",
+      "gate": false,
+      "articles_or_documents": 333,
+      "questions": 1204,
+      "primary_metric": "MAP",
+      "r2_primary": 0.6757395598813367,
+      "reference": "independent",
+      "reference_primary": 0.6756337905230639,
+      "paired_difference": {
+        "delta": 0.00010576935827319628,
+        "ci95": [
+          -0.0003656436652488514,
+          0.0005824423109422943
+        ],
+        "seeds": [
+          0.000497854592099457,
+          0.000740614556728739,
+          2.3470066108179526e-05,
+          -0.0002565236558724818,
+          -0.0004765687676979124
+        ]
+      }
+    },
+    {
+      "round": "A10",
+      "phase": "dev-自然问题对",
+      "gate": false,
+      "articles_or_documents": 221,
+      "natural_pairs": 1171,
+      "primary_metric": "方向判别率",
+      "r2_primary": 0.9252475849794185,
+      "reference": "independent",
+      "reference_primary": 0.9248431009590176,
+      "paired_difference": {
+        "delta": 0.0004044840204009755,
+        "ci95": [
+          -0.0023378703188391774,
+          0.003116478292948881
+        ],
+        "seeds": [
+          -8.814714697067616e-05,
+          0.0015082956259426848,
+          -0.00524792393304504,
+          0.005681246857717445,
+          0.00016894869836046357
+        ]
+      }
+    }
+  ],
+  "observed_limits": [
+    "A01 强基线开发成绩接近上限",
+    "A02 两个独立确认批未稳定超过强对照",
+    "A03 窗口干预近零",
+    "A04 训练优势在独立编上逆转",
+    "A05 相对条件 MaxSim 只有小幅开发差异，关闭软最小值没有降低首位命中",
+    "A06 完整恢复双金句的比例低于 BM25",
+    "A07 增量相对监督底分的 MAP 差为 −0.09 个百分点。",
+    "A08 相对可复用位置的平滑分配只高 0.013 个百分点。监督底分第二系数的训练梯度未收敛，原成绩全部保留。",
+    "A09 去重后仅 27 份文档，未达到 40 份要求。五种子上的 MAP 均低于条件 MaxSim。",
+    "A10 文档及问题对覆盖均达标，相对分别匹配窗口的全文 MAP 差为 +0.011 个百分点，方向判别率差为 +0.040 个百分点。两项区间均跨零。桌面复算的 14 条较低位次差异未改变任何一题 AP 或问题对判分。"
+  ],
+  "known_timed_stages": {
+    "A01": {
+      "timed_seconds": 32.43915923777968,
+      "scope": "正式执行程序"
+    },
+    "A02": {
+      "timed_seconds": 4.243329946883023,
+      "scope": "仅盲评评分程序"
+    },
+    "A03": {
+      "timed_seconds": 114.46284962398931,
+      "scope": "正式流水线"
+    },
+    "A04": {
+      "timed_seconds": 690.5966776949354,
+      "scope": "正式流水线"
+    },
+    "A05": {
+      "timed_seconds": 369.27659368515015,
+      "scope": "训练"
+    },
+    "A06": {
+      "timed_seconds": 466.1546251773834,
+      "scope": "训练"
+    },
+    "A07": {
+      "timed_seconds": 71.0827846149914,
+      "scope": "完成的五种子拟合，不含库初始化错误、评估与闲置"
+    },
+    "A08": {
+      "timed_seconds": 26.067265724763274,
+      "scope": "五种子训练和读出拟合"
+    },
+    "A09": {
+      "timed_seconds": 18.522232842165977,
+      "scope": "成功的五种子训练和有界读出"
+    },
+    "A10": {
+      "timed_seconds": 258.2009706841782,
+      "scope": "从本轮训练数据拟合共享表示、五种子投影和全部有界读出，不包括采集、评分和归档"
+    }
+  },
+  "sum_of_nonoverlapping_reported_seconds": 2051.0464892322198,
+  "historical_H1_H2_H3": "全新材料与随机初始化，历史模型未作为输入，未作历史权重一致性复验",
+  "midnight_cutoff_beijing": "2026-12-01T00:00:00+08:00",
+  "midnight_receipt_present": true,
+  "next": "本次系列已收尾。A11 仅留有材料准备记录。",
+  "previous_midnight_pause": "恢复前状态见 独立实验运行控制_20261201/恢复前索引。12 月 1 日按用户新指令恢复。",
+  "program_status": "paused_by_user_after_A10",
+  "server_status_at_closeout": {
+    "source": "正向语义诱导_独立实验_A10/desktop/closeout_server.json",
+    "research_workers": 0,
+    "gpu_compute_processes": 0,
+    "ssh": "按用户要求保留，实例运行"
+  },
+  "pending_confirmations_at_closeout": {
+    "A10": "开发未过门槛，两个保留队列均未上传和评分"
+  }
+}

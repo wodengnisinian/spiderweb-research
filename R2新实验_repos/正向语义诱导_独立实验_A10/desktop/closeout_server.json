@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-01T03:36:17.509584+00:00",
+  "registered_files": 65,
+  "sha256_verified": 65,
+  "exit_codes": {
+    "registered_run": 0,
+    "postrank_gpu_trace": 0,
+    "postrank_cpu_trace": 0
+  },
+  "research_workers_excluding_this_read_only_check": [],
+  "server_confirmation_files": [],
+  "pending_transfers_or_runs": [],
+  "A11_run_directory_present": false,
+  "gpu_name_used_MiB_utilization_percent": "Quadro RTX 8000, 0, 0",
+  "gpu_compute_processes_reported": 0
+}

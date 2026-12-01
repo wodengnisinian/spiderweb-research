@@ -1,0 +1,21 @@
+{
+  "stage": "dev",
+  "utc": "2026-12-01T01:53:31.338515+00:00",
+  "member": "dev",
+  "authors_member_sha256": "2ae7ee62a65b1c4225791c70de80c2aad4e8998cf1fd4f09a53103db4f21af93",
+  "papers": 179,
+  "questions": 560,
+  "removed": {
+    "assigned_papers": 281,
+    "no_text_annotation": 72,
+    "nonunique_or_nontext_evidence": 193,
+    "short_or_repeated_question": 104,
+    "fewer_than_two_eligible_questions": 102,
+    "cross_stage_evidence_match": 1
+  },
+  "hashes": {
+    "visible": "873d0ef365e80d4bc02ac919e4f6257813b81e1c464195dfe66923f26d67fa65",
+    "gold": "d2eff5d6914fddc8397116f1b40b245f0d6a6c94ad1b96678c8acb43009c26d0",
+    "origin": "2454ad2ca10a826f83b49593cd4240e3be5ce85330460fb608ec18def5ce00a5"
+  }
+}

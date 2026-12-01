@@ -1,0 +1,26 @@
+{
+  "utc": "2026-12-01T01:36:52.364248+00:00",
+  "stage": "dev",
+  "member": "dev",
+  "original_sha256": "310af7d661d2ab50ee3700169cef524c75f39fb296bbf5a515c229eb0f42e68e",
+  "documents": 60,
+  "groups": 60,
+  "queries": 562,
+  "cold_questions": 74,
+  "cold_keys": [
+    "nda-1",
+    "nda-12",
+    "nda-17"
+  ],
+  "exclusions": {
+    "assigned": 61,
+    "previous_gold_exact": 41,
+    "previous_gold_near": 5,
+    "near_document": 1
+  },
+  "files": {
+    "inputs": "69f63361fc1175940294469d4d4ae6a1befaf82516fe69bd064c3b73bbdec23d",
+    "labels": "67e046e2cfd4d27bae01b0416c8a5be7d3274b5406eeb155e0d4dcdad39cb38d",
+    "provenance": "9b82e618a87ecdc982b0c0f52286cf88bca82b781ce604da14fbdfb95a8ab3d4"
+  }
+}

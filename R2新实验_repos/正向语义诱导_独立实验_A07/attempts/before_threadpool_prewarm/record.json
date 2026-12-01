@@ -1,0 +1,20 @@
+{
+  "utc": "2026-12-01T01:35:32.494841+00:00",
+  "training_failure": "threadpoolctl attempted system library discovery after guard installation",
+  "action": "resolve runtime threadpool before entering unchanged fit function; rerun same predetermined seeds on same training split",
+  "original_fit_log": "6af43b943bef0ec4ed9a77bdb4c2ac75c492e7e747c227a8ea6c7bca31ea0684",
+  "unopened": [
+    "dev",
+    "confirm_a",
+    "confirm_b"
+  ],
+  "partial_files": {
+    "vocabulary.jsonl.gz": "9c2b98ddc09383606f84fd16695c3fe1b21dbe05567ca210ddadbc16153bdd9c",
+    "shared.npz": "5370bcd2582f4efb5d10b69ea2ded85b417ea87f6bd403d95c42ff5429ad8f27"
+  },
+  "amended_code": {
+    "resume_environment.py": "ff9216402f01b20987e306dba2a0a5e84f3417b111e0ed698aaded49e12b847a",
+    "runtime_bootstrap.py": "86ae86cf4d6bb1ece81a8153ad0a142e0f80e2f0020d67c898b95e7bb108362f"
+  },
+  "original_commitment": "21e2079ea5a36ba33c515df324ffe35d9941d2d6d922a3f54afacee876a3c678"
+}

@@ -1,0 +1,24 @@
+{
+  "utc": "2026-11-30T14:35:30.860989+00:00",
+  "stage": "fit",
+  "official": {
+    "utc": "2026-11-30T14:35:02.158826+00:00",
+    "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/train-v1.1.json",
+    "bytes": 30288272,
+    "sha256": "3527663986b8295af4f7fcdff1ba1ff3f72d07d61a20f487cb238a6ef92fd955",
+    "transport": "authors' HTTPS endpoint on desktop, SHA-256 verified on remote"
+  },
+  "title_partition_before_eligibility": 299,
+  "counts": {
+    "articles": 220,
+    "queries": 7032,
+    "paragraphs": 9210
+  },
+  "exclusions": {
+    "answer_in_multiple_paragraphs": 12226,
+    "article_size": 2,
+    "article_exact_overlap": 2
+  },
+  "inputs_sha256": "9e831d12fdd90de0f4ecba620f5ce57017e7c6dcfc67f2f942d6238be74aa72c",
+  "labels_sha256": "2ed14094f0d2e5c181d3d7692a27d77ba5ae16e8518792bd181cbe152b9d561b"
+}

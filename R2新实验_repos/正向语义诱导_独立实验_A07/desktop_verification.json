@@ -1,0 +1,39 @@
+{
+  "utc": "2026-12-01T01:41:30.585648+00:00",
+  "server_manifest_files": 75,
+  "source_and_fit_signatures_verified": true,
+  "reconstructed_from_author_offsets": {
+    "bank": {
+      "author_documents": 222,
+      "questions": 1967,
+      "source_groups": 218,
+      "distinct_gold_spans_near_checked": 2520
+    },
+    "reference": {
+      "author_documents": 103,
+      "questions": 881,
+      "source_groups": 102,
+      "distinct_gold_spans_near_checked": 1123
+    },
+    "readout": {
+      "author_documents": 85,
+      "questions": 691,
+      "source_groups": 82,
+      "distinct_gold_spans_near_checked": 855
+    },
+    "dev": {
+      "author_documents": 60,
+      "questions": 562,
+      "source_groups": 60,
+      "distinct_gold_spans_near_checked": 704
+    }
+  },
+  "verification": {
+    "dev": {
+      "full_rankings_recomputed": 56200,
+      "max_metric_or_interval_error": 1.1102230246251565e-16
+    }
+  },
+  "training_and_prediction_access_verified": true,
+  "confirmation_opened": false
+}

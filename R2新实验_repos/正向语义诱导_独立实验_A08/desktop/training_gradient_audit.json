@@ -1,0 +1,69 @@
+{
+  "utc": "2026-12-01T01:57:27.542463+00:00",
+  "partition": "original readout training only",
+  "per_seed": [
+    {
+      "seed": 2311,
+      "frozen_beta": [
+        0.6576607817955348,
+        1.0
+      ],
+      "analytic_gradient": [
+        -8.292825598756048e-07,
+        0.014628754157534462
+      ],
+      "finite_difference_second_central_1e-4": 0.014628753817191864
+    },
+    {
+      "seed": 2539,
+      "frozen_beta": [
+        0.6573091910631376,
+        1.0
+      ],
+      "analytic_gradient": [
+        -8.513458797541548e-07,
+        0.019199319849860445
+      ],
+      "finite_difference_second_central_1e-4": 0.01919931951421816
+    },
+    {
+      "seed": 2767,
+      "frozen_beta": [
+        0.6582559225965868,
+        1.0
+      ],
+      "analytic_gradient": [
+        -8.915035490508066e-07,
+        0.014890822850823474
+      ],
+      "finite_difference_second_central_1e-4": 0.01489082251948659
+    },
+    {
+      "seed": 2999,
+      "frozen_beta": [
+        0.6592789346889637,
+        1.0
+      ],
+      "analytic_gradient": [
+        -8.118750613132081e-07,
+        0.018128765577381526
+      ],
+      "finite_difference_second_central_1e-4": 0.018128765244540546
+    },
+    {
+      "seed": 3203,
+      "frozen_beta": [
+        0.6549949501763478,
+        1.0
+      ],
+      "analytic_gradient": [
+        -8.749093532468832e-07,
+        0.015158030359683014
+      ],
+      "finite_difference_second_central_1e-4": 0.015158030022277558
+    }
+  ],
+  "weights_or_rankings_modified": false,
+  "heldout_data_access": false,
+  "execution_numpy": "2.5.0"
+}

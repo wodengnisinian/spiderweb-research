@@ -1,0 +1,63 @@
+{
+  "phase": "posthoc_fit_only",
+  "utc": "2026-11-30T14:03:11.422252+00:00",
+  "documents": 240,
+  "queries": 2469,
+  "weights": "frozen A04 only",
+  "per_seed": {
+    "79": {
+      "r2_top1": 0.9934203945100307,
+      "without_pair_top1": 0.8177938669919967,
+      "rotated_dense_top1": 0.5882902722805738,
+      "bm25_top1": 0.4169829435956975,
+      "adding_pair_breaks_correct_top1": 0.002490651762733857,
+      "adding_pair_fixes_top1": 0.17811719269181292,
+      "pair_unary_within_question_pearson_median": 0.9820936322212219
+    },
+    "193": {
+      "r2_top1": 0.9898663267493248,
+      "without_pair_top1": 0.8151039933164914,
+      "rotated_dense_top1": 0.6012031466389696,
+      "bm25_top1": 0.4169829435956975,
+      "adding_pair_breaks_correct_top1": 0.0013993818933765094,
+      "adding_pair_fixes_top1": 0.1761617289856076,
+      "pair_unary_within_question_pearson_median": 0.9806363582611084
+    },
+    "283": {
+      "r2_top1": 0.9910168660183748,
+      "without_pair_top1": 0.818056104456385,
+      "rotated_dense_top1": 0.5696519930846989,
+      "bm25_top1": 0.4169829435956975,
+      "adding_pair_breaks_correct_top1": 0.0010788690609236558,
+      "adding_pair_fixes_top1": 0.1740396436614295,
+      "pair_unary_within_question_pearson_median": 0.9816223382949829
+    },
+    "409": {
+      "r2_top1": 0.9922574537495772,
+      "without_pair_top1": 0.8114332367976507,
+      "rotated_dense_top1": 0.5762390416115523,
+      "bm25_top1": 0.4169829435956975,
+      "adding_pair_breaks_correct_top1": 0.0010416666666666667,
+      "adding_pair_fixes_top1": 0.18186589730903507,
+      "pair_unary_within_question_pearson_median": 0.9807563424110413
+    },
+    "521": {
+      "r2_top1": 0.9925903675456842,
+      "without_pair_top1": 0.8300102610141039,
+      "rotated_dense_top1": 0.5558672837913037,
+      "bm25_top1": 0.4169829435956975,
+      "adding_pair_breaks_correct_top1": 0.0011284722325702508,
+      "adding_pair_fixes_top1": 0.16370859183371067,
+      "pair_unary_within_question_pearson_median": 0.9810876250267029
+    }
+  },
+  "summary": {
+    "r2_top1": 0.9918302817145983,
+    "without_pair_top1": 0.8184794925153257,
+    "rotated_dense_top1": 0.5782503474814197,
+    "bm25_top1": 0.41698294359569743,
+    "adding_pair_breaks_correct_top1": 0.0014278083232541878,
+    "adding_pair_fixes_top1": 0.17477861089631913,
+    "pair_unary_within_question_pearson_median": 0.9812392592430115
+  }
+}

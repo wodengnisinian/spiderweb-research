@@ -1,0 +1,316 @@
+{
+  "mode": "dev",
+  "utc": "2026-11-30T15:00:08.807912+00:00",
+  "cpu_torch": "2.13.0+cpu",
+  "elapsed_seconds": 8.735619999999471,
+  "articles": 65,
+  "queries": 2080,
+  "per_seed": {
+    "83/pool": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "83/maxsim": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "83/uniform": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "83/mean": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "83/lex_only": {
+      "query_rankings": 2080,
+      "complete_order_equal": 1996,
+      "first_equal": 2080,
+      "gold_rank_different": 1
+    },
+    "83/r2": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "83/r2_no_balance": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "83/r2_shift_windows": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2079,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "83/r2_donor_dense": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "83/bm25": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "197/pool": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "197/maxsim": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "197/uniform": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "197/mean": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "197/lex_only": {
+      "query_rankings": 2080,
+      "complete_order_equal": 1989,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "197/r2": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "197/r2_no_balance": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "197/r2_shift_windows": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "197/r2_donor_dense": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "197/bm25": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "311/pool": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2079,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "311/maxsim": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "311/uniform": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "311/mean": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "311/lex_only": {
+      "query_rankings": 2080,
+      "complete_order_equal": 1995,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "311/r2": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "311/r2_no_balance": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "311/r2_shift_windows": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "311/r2_donor_dense": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "311/bm25": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "433/pool": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "433/maxsim": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "433/uniform": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "433/mean": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "433/lex_only": {
+      "query_rankings": 2080,
+      "complete_order_equal": 1992,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "433/r2": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "433/r2_no_balance": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "433/r2_shift_windows": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "433/r2_donor_dense": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "433/bm25": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "569/pool": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "569/maxsim": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "569/uniform": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "569/mean": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "569/lex_only": {
+      "query_rankings": 2080,
+      "complete_order_equal": 1989,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "569/r2": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "569/r2_no_balance": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "569/r2_shift_windows": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "569/r2_donor_dense": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    },
+    "569/bm25": {
+      "query_rankings": 2080,
+      "complete_order_equal": 2080,
+      "first_equal": 2080,
+      "gold_rank_different": 0
+    }
+  },
+  "summary": {
+    "query_rankings": 104000,
+    "complete_order_equal": 103559,
+    "first_equal": 104000,
+    "gold_rank_different": 1
+  }
+}

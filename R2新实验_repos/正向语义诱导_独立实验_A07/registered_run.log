@@ -1,0 +1,31 @@
+2026-12-01T01:33:53.512227+00:00 start numerical
+/tmp/spiderweb_prospective_20261201_A07_e591a37c/source/retrieval.py:71: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:49.)
+  test = torch.eye(2, dtype=torch.float32, device="cuda").to_sparse_csr()
+compute {'device': 'cuda', 'runtime': {'torch': '2.10.0+cu128', 'cuda_build': '12.8', 'gpu': 'Quadro RTX 8000'}, 'fallback': '', 'project_calls': 0, 'peak_cuda_bytes': 6144}
+2026-12-01T01:34:00.098713+00:00 end numerical
+2026-12-01T01:34:00.098968+00:00 start collect_bank
+bank {'documents': 222, 'groups': 218, 'queries': 1967, 'cold_questions': 0}
+2026-12-01T01:34:02.170650+00:00 end collect_bank
+2026-12-01T01:34:02.170895+00:00 start collect_reference
+reference {'documents': 103, 'groups': 102, 'queries': 881, 'cold_questions': 0}
+2026-12-01T01:34:04.995066+00:00 end collect_reference
+2026-12-01T01:34:04.995306+00:00 start collect_readout
+readout {'documents': 85, 'groups': 82, 'queries': 691, 'cold_questions': 0}
+2026-12-01T01:34:08.620864+00:00 end collect_readout
+2026-12-01T01:34:08.621161+00:00 start fit
+    return _os.fsdecode(_gettempdir())
+                        ^^^^^^^^^^^^^
+  File "/data/miniconda/envs/torch/lib/python3.12/tempfile.py", line 308, in _gettempdir
+    tempdir = _get_default_tempdir()
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/miniconda/envs/torch/lib/python3.12/tempfile.py", line 223, in _get_default_tempdir
+    raise FileNotFoundError(_errno.ENOENT,
+FileNotFoundError: [Errno 2] No usable temporary directory found in ['/tmp', '/var/tmp', '/usr/tmp', '/tmp/spiderweb_prospective_20261201_A07_e591a37c']
+Traceback (most recent call last):
+  File "/tmp/spiderweb_prospective_20261201_A07_e591a37c/source/pipeline.py", line 62, in <module>
+    run()
+  File "/tmp/spiderweb_prospective_20261201_A07_e591a37c/source/pipeline.py", line 39, in run
+    launch("fit","worker.py",["fit"])
+  File "/tmp/spiderweb_prospective_20261201_A07_e591a37c/source/pipeline.py", line 20, in launch
+    raise RuntimeError(f"{label} failed {p.returncode}")
+RuntimeError: fit failed 1

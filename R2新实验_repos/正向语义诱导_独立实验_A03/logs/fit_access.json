@@ -1,0 +1,20 @@
+{
+  "paths": [
+    "checkpoint_seal.json",
+    "checkpoints/association.json.gz",
+    "checkpoints/heads.json",
+    "data/fit/inputs.jsonl",
+    "data/fit/labels.jsonl",
+    "logs/fit_loss.json",
+    "logs/numerical_checks.json",
+    "preanalysis_commitment.json",
+    "protocol.md",
+    "source/collect.py",
+    "source/evaluate.py",
+    "source/features.py",
+    "source/pipeline.py",
+    "source/run.py"
+  ],
+  "denied": [],
+  "seconds": 34.32566215284169
+}

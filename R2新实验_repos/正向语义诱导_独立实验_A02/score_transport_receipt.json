@@ -1,0 +1,12 @@
+{
+  "archive_sha256": "c22265055222d3fd49155462d92ebf3d20130c1b4c93ff4a3abd7d8acc1bcedd",
+  "remote_root": "/tmp/spiderweb_prospective_20261130_A02_b31d6972",
+  "files": [
+    "results.json",
+    "metrics.csv",
+    "predictions",
+    "score_access_audit.json",
+    "score_console.log",
+    "score_exit.txt"
+  ]
+}
